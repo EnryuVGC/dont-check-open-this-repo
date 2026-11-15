@@ -4,7 +4,7 @@ Every image the Eclipse bot sends or draws lives here, and nowhere else.
 The bot serves them through a CDN from a **tagged release**:
 
 ```
-https://cdn.statically.io/gh/EnryuVGC/dont-check-open-this-repo/<tag>/<path>
+https://cdn.jsdelivr.net/gh/EnryuVGC/dont-check-open-this-repo@<tag>/<path>
 ```
 
 A tag never changes once it's published, so the CDN can cache every file permanently.
