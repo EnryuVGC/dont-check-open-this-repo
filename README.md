@@ -1,0 +1,67 @@
+# Eclipse image repository
+
+Every image the Eclipse bot sends or draws lives here, and nowhere else.
+The bot serves them through a CDN from a **tagged release**:
+
+```
+https://cdn.statically.io/gh/EnryuVGC/dont-check-open-this-repo/<tag>/<path>
+```
+
+A tag never changes once it's published, so the CDN can cache every file permanently.
+To change an image, publish a new tag and point the bot at it.
+
+## Layout
+
+| Folder | Contents | Key format |
+|---|---|---|
+| `pokemon/normal/` | Default artwork | `pokemon/normal/<id>` |
+| `pokemon/shiny/` | Shiny artwork | `pokemon/shiny/<id>` |
+| `pokemon/<variant>/` | Variant artwork: `pink`, `crystal`, `lunar`, `tidal`, `galactic`, `eclipse`, `almian`, `vampiric`, `monsoon-water`, `monsoon-ghost`, `monsoon-electric` | `pokemon/<variant>/<id>` |
+| `skins/` | Signature skins and their mega, mega-Z and G-Max art | `skins/<name>[-mega\|-mega-z\|-gmax]` |
+| `guess/` | Guess-the-Pokémon images | `guess/<dex>` |
+| `items/mega-stones/` | Mega stone cards | `items/mega-stones/<stone>` |
+| `items/orbs/` | Orb cards, by Pokédex id | `items/orbs/<id>` |
+| `gyms/<region>/` | Gym leader cards | `gyms/<region>/<leader>` |
+| `league/<region>/` | League member cards | `league/<region>/<member>` |
+| `badges/<region>/` | Badge images, plus `case` for the empty badge case | `badges/<region>/<badge>` |
+| `cards/templates/` | Trainer card templates | `cards/templates/<key>` |
+| `battle/backgrounds/` | Battle scene backgrounds | `battle/backgrounds/<n>` |
+| `raids/` | World raid bosses | `raids/<boss>` |
+| `events/` | Event-specific art | `events/<event>/<name>` |
+| `ui/` | Menus, banners and screens (`ui/gyms/`, `ui/league/`, `ui/banners/`, `ui/tutor-drop/`, ...) | `ui/...` |
+
+`<id>` is the bot's Pokédex or form id (`25`, `10034`), never zero-padded.
+
+## Rules
+
+- Paths are lowercase letters, digits and hyphens only: no spaces, no underscores, no leading zeros.
+- Files keep their original bytes. Nothing is re-encoded or compressed; the format is whatever the source was (`.png` or `.jpg`).
+- Every file is listed in `manifest.json`, and every manifest entry has a file.
+- No file over 20 MB.
+
+## manifest.json
+
+The bot looks images up by **key** (the path without its extension) and never guesses an extension.
+
+```json
+{
+ "version": 1,
+ "images": {
+  "pokemon/normal/25": {"path": "pokemon/normal/25.jpg", "bytes": 21034, "sha256": "…", "source": "https://t.me/eclipseimage/26"}
+ },
+ "legacy": {
+  "https://t.me/eclipseimage/26": "pokemon/normal/25"
+ }
+}
+```
+
+- `images`: key → file path, size, SHA-256, and where the file originally came from.
+- `legacy`: old URL → key. Some old URLs are stored in the bot's database (signature skins), so the bot uses this map to find their new location without a data migration.
+
+## Adding or replacing an image
+
+1. Put the file at its path, following the rules above.
+2. Run `python3 tools/manifest.py` to update `manifest.json`.
+3. Run `python3 tools/validate.py` (CI runs it on every push too).
+4. Commit, push, and tag a new release (`v2`, `v3`, ...).
+5. Set the bot's image ref to the new tag.
