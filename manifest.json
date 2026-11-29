@@ -11257,6 +11257,48 @@
    "sha256": "b90f7df5f8a37b30a1590ec0eeb7f844991e8d9b0e29b917e1bd58abd32f7209",
    "source": "https://t.me/Hexaassets/282"
   },
+  "pokemon/custom/10058": {
+   "path": "pokemon/custom/10058.png",
+   "bytes": 678677,
+   "sha256": "5708806f9c167f6307dcb59e59cb7a390c8cb5df8676114a48b9de91bf531f26",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp-mega.png"
+  },
+  "pokemon/custom/10076": {
+   "path": "pokemon/custom/10076.jpg",
+   "bytes": 131933,
+   "sha256": "9083e30a1833b3383970418aa03efd7973d2a07047abd5a5402bc1274069a810",
+   "source": "https://t.me/HeXaAssets/632"
+  },
+  "pokemon/custom/10293": {
+   "path": "pokemon/custom/10293.jpg",
+   "bytes": 127726,
+   "sha256": "43697a86c49241484a755dcb21c03c8a946ddab262ddddca0ffbe694830b1411",
+   "source": "https://t.me/EclipseSpecialPokemons/585"
+  },
+  "pokemon/custom/10309": {
+   "path": "pokemon/custom/10309.png",
+   "bytes": 767191,
+   "sha256": "33eb0aa2d520e45e2cdfd3daf03dcb4930a604a6479f853f93140bfa7e434ec3",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp-mega-z.png"
+  },
+  "pokemon/custom/376": {
+   "path": "pokemon/custom/376.jpg",
+   "bytes": 111054,
+   "sha256": "e91c236a86e6328d009296b648b4600bfe79a958d2b78dff9f658f725ae564a8",
+   "source": "https://t.me/HeXaAssets/633"
+  },
+  "pokemon/custom/445": {
+   "path": "pokemon/custom/445.png",
+   "bytes": 905605,
+   "sha256": "e1e9735b367ddcc3d101edc9f6d105367ac9e8d37c5c79f5c0229fdceb044871",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp.png"
+  },
+  "pokemon/custom/655": {
+   "path": "pokemon/custom/655.jpg",
+   "bytes": 94394,
+   "sha256": "60eac9a692126a81cf051d04711eaa092c1cf1fe29f7a1325ec8776619b5a1a2",
+   "source": "https://t.me/EclipseSpecialPokemons/586"
+  },
   "pokemon/eclipse/10037": {
    "path": "pokemon/eclipse/10037.jpg",
    "bytes": 74709,
@@ -12390,6 +12432,48 @@
    "bytes": 310211,
    "sha256": "2c2b3ebd65005d50b36adea6fd7d32a760e188f528ea2b4f77b38d0ad40747ce",
    "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/galactic/493.png"
+  },
+  "pokemon/halloween/10038": {
+   "path": "pokemon/halloween/10038.jpg",
+   "bytes": 85562,
+   "sha256": "3da3f9356a3b8cb701038dfd6c830b4cbe9a2004c268e0a87a1d17eeb1b48557",
+   "source": "https://t.me/HeXaAssets/629"
+  },
+  "pokemon/halloween/10202": {
+   "path": "pokemon/halloween/10202.jpg",
+   "bytes": 90939,
+   "sha256": "c96f5a26156277dfed503dff70f72608ed64499241448b037ff83b2e035be980",
+   "source": "https://t.me/HeXaAssets/630"
+  },
+  "pokemon/halloween/10293": {
+   "path": "pokemon/halloween/10293.jpg",
+   "bytes": 112078,
+   "sha256": "70ca7129bc76226a7e9c7e332487fcd4b2082b98f6981a9f8ab11da0496c2c35",
+   "source": "https://t.me/HeXaAssets/610"
+  },
+  "pokemon/halloween/25": {
+   "path": "pokemon/halloween/25.jpg",
+   "bytes": 97754,
+   "sha256": "5f60bf73a621445826139ba6fdbbd5bc88bf143ead9e02eac50cdc9b3d20fe7c",
+   "source": "https://t.me/HeXaAssets/611"
+  },
+  "pokemon/halloween/655": {
+   "path": "pokemon/halloween/655.jpg",
+   "bytes": 126531,
+   "sha256": "0e52754f80073006c1daa5d5eb3cc22e0c82fb295e2b40f40120a1de27dbc794",
+   "source": "https://t.me/HeXaAssets/609"
+  },
+  "pokemon/halloween/778": {
+   "path": "pokemon/halloween/778.jpg",
+   "bytes": 124915,
+   "sha256": "e632664f40bcdf576e3da999f6030847f175e1b0983d5a48393eb419a3d1be88",
+   "source": "https://t.me/HeXaAssets/608"
+  },
+  "pokemon/halloween/94": {
+   "path": "pokemon/halloween/94.jpg",
+   "bytes": 89632,
+   "sha256": "e30c13536326d62eeca7afee61f75de9a83aab5a8b39092ef3f6023ffdb0d5d5",
+   "source": "https://t.me/HeXaAssets/628"
   },
   "pokemon/lunar/1000": {
    "path": "pokemon/lunar/1000.png",
@@ -27277,6 +27361,132 @@
    "sha256": "2e0c6e8adf25a125c4f183e090da8a6308813323f0038e4924f1797d0f3c4fd7",
    "source": "https://t.me/Hexaassets/322"
   },
+  "pokemon/prism/131": {
+   "path": "pokemon/prism/131.png",
+   "bytes": 1561300,
+   "sha256": "d89388be3f93797895ffe52b5339bb2f3d357e0657400d990fe1551fe821642d",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/lapras.png"
+  },
+  "pokemon/prism/134": {
+   "path": "pokemon/prism/134.png",
+   "bytes": 1422371,
+   "sha256": "435c308adfb099f9ea3e3238586f16ff46be877bd1b585d0c63973f0d13ad386",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/vaporeon.png"
+  },
+  "pokemon/prism/135": {
+   "path": "pokemon/prism/135.png",
+   "bytes": 1528481,
+   "sha256": "38b2d3d5a7b184082f18d8e91c672957d01eaff9f7505ec64527151e07ec4161",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/jolteon.png"
+  },
+  "pokemon/prism/136": {
+   "path": "pokemon/prism/136.png",
+   "bytes": 1329489,
+   "sha256": "96929f008ce36fe86e1e8830914b1f6221e5c358afdec7711a71321e3738959c",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/flareon.png"
+  },
+  "pokemon/prism/196": {
+   "path": "pokemon/prism/196.png",
+   "bytes": 1456149,
+   "sha256": "7137727ec30d516bfaa2fd0ed9e82432a3238a284e3c800a44da3410ddc4ece2",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/espeon.png"
+  },
+  "pokemon/prism/197": {
+   "path": "pokemon/prism/197.png",
+   "bytes": 1303364,
+   "sha256": "cc190e633ca590aa077256dde6c0a1787b53fb84a1d31485c772ba61e6232ca3",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/umbreon.png"
+  },
+  "pokemon/prism/243": {
+   "path": "pokemon/prism/243.png",
+   "bytes": 1596501,
+   "sha256": "bfb7a4424e13fe5b7024014de406ff55ea819cff54297c52a1be29d5031d1142",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/raikou.png"
+  },
+  "pokemon/prism/244": {
+   "path": "pokemon/prism/244.png",
+   "bytes": 1773586,
+   "sha256": "97992d9f78da8727718326e154a8e77b4a0486bc607c5d18639ff4efe4336aa2",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/entei.png"
+  },
+  "pokemon/prism/245": {
+   "path": "pokemon/prism/245.png",
+   "bytes": 1848920,
+   "sha256": "82f67981b246061980e40489796e38e52a0341203ae5d0106a12fdf6858c1fc7",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/suicune.png"
+  },
+  "pokemon/prism/330": {
+   "path": "pokemon/prism/330.png",
+   "bytes": 1328205,
+   "sha256": "215c7343247ec715330de5b7df99e317d376bb3be17080b135ef089a167ee822",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/flygon.png"
+  },
+  "pokemon/prism/350": {
+   "path": "pokemon/prism/350.png",
+   "bytes": 1739163,
+   "sha256": "4ade12b109dafb0bf7c976799ff1cd1290a483cb34566a6608dc2b86cea484e9",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/milotic.png"
+  },
+  "pokemon/prism/38": {
+   "path": "pokemon/prism/38.png",
+   "bytes": 1912892,
+   "sha256": "90c0b103ae2a8a7dc35f665713132e93942c7c33614d76d615be4698b874ee24",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/ninetales.png"
+  },
+  "pokemon/prism/392": {
+   "path": "pokemon/prism/392.png",
+   "bytes": 1713419,
+   "sha256": "82d7c667a29cdc20b34f46836375668513fed988bbf7f451c92d92be515526d0",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/infernape.png"
+  },
+  "pokemon/prism/395": {
+   "path": "pokemon/prism/395.png",
+   "bytes": 1388396,
+   "sha256": "29610afd6460aee7a3447082dbb76d99335449ae2ec70b459cf629f0283b9361",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/empoleon.png"
+  },
+  "pokemon/prism/470": {
+   "path": "pokemon/prism/470.png",
+   "bytes": 1487751,
+   "sha256": "20d560a89eab8212917ac50ef804a988b423bcc40d838c8ac2707920067ae026",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/leafeon.png"
+  },
+  "pokemon/prism/471": {
+   "path": "pokemon/prism/471.png",
+   "bytes": 1150062,
+   "sha256": "8e61c9475c4b62aef0ac6500cc68074c2e3264f77c341ffccc10a74a75a9035e",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/glaceon.png"
+  },
+  "pokemon/prism/700": {
+   "path": "pokemon/prism/700.png",
+   "bytes": 1233637,
+   "sha256": "947b5d3f8e51ba156053dec151f6c820ee01f5f51d12bc4a8e1d3960a232805b",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/sylveon.png"
+  },
+  "pokemon/prism/730": {
+   "path": "pokemon/prism/730.png",
+   "bytes": 1279733,
+   "sha256": "0c9f23c253d3fe59bf4488254e329187ce23b90b106e1ee9377dbbcec4e9ca86",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/primarina.png"
+  },
+  "pokemon/prism/887": {
+   "path": "pokemon/prism/887.png",
+   "bytes": 1523335,
+   "sha256": "86a28792e0d42c5a1184d9bb28e90865434cecceffe85d05611aa1cbeddf1e4d",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/dragapult.png"
+  },
+  "pokemon/prism/908": {
+   "path": "pokemon/prism/908.png",
+   "bytes": 1549435,
+   "sha256": "aa6e24a8200f1d569c63a96e9ca13376e099af62f1a853a66f304a5db076d74d",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/meowscarada.png"
+  },
+  "pokemon/prism/979": {
+   "path": "pokemon/prism/979.png",
+   "bytes": 1383025,
+   "sha256": "6224b7a3347ec93662998756295b6904bad6471ffbda06b2575fc41ae6b79ffb",
+   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/annihilape.png"
+  },
   "pokemon/shiny/1": {
    "path": "pokemon/shiny/1.png",
    "bytes": 214708,
@@ -39319,216 +39529,6 @@
    "sha256": "dfe9e6933aa1618948ab14ac633d2e2d224f5b92f56aadc8e7688d2b7eb05af1",
    "source": "https://t.me/EclipseSpecialPokemons/584"
   },
-  "skins/delphox-mega": {
-   "path": "skins/delphox-mega.jpg",
-   "bytes": 127726,
-   "sha256": "43697a86c49241484a755dcb21c03c8a946ddab262ddddca0ffbe694830b1411",
-   "source": "https://t.me/EclipseSpecialPokemons/585"
-  },
-  "skins/delphox": {
-   "path": "skins/delphox.jpg",
-   "bytes": 94394,
-   "sha256": "60eac9a692126a81cf051d04711eaa092c1cf1fe29f7a1325ec8776619b5a1a2",
-   "source": "https://t.me/EclipseSpecialPokemons/586"
-  },
-  "skins/event-annihilape": {
-   "path": "skins/event-annihilape.png",
-   "bytes": 1383025,
-   "sha256": "6224b7a3347ec93662998756295b6904bad6471ffbda06b2575fc41ae6b79ffb",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/annihilape.png"
-  },
-  "skins/event-dragapult": {
-   "path": "skins/event-dragapult.png",
-   "bytes": 1523335,
-   "sha256": "86a28792e0d42c5a1184d9bb28e90865434cecceffe85d05611aa1cbeddf1e4d",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/dragapult.png"
-  },
-  "skins/event-empoleon": {
-   "path": "skins/event-empoleon.png",
-   "bytes": 1388396,
-   "sha256": "29610afd6460aee7a3447082dbb76d99335449ae2ec70b459cf629f0283b9361",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/empoleon.png"
-  },
-  "skins/event-entei": {
-   "path": "skins/event-entei.png",
-   "bytes": 1773586,
-   "sha256": "97992d9f78da8727718326e154a8e77b4a0486bc607c5d18639ff4efe4336aa2",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/entei.png"
-  },
-  "skins/event-espeon": {
-   "path": "skins/event-espeon.png",
-   "bytes": 1456149,
-   "sha256": "7137727ec30d516bfaa2fd0ed9e82432a3238a284e3c800a44da3410ddc4ece2",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/espeon.png"
-  },
-  "skins/event-flareon": {
-   "path": "skins/event-flareon.png",
-   "bytes": 1329489,
-   "sha256": "96929f008ce36fe86e1e8830914b1f6221e5c358afdec7711a71321e3738959c",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/flareon.png"
-  },
-  "skins/event-flygon": {
-   "path": "skins/event-flygon.png",
-   "bytes": 1328205,
-   "sha256": "215c7343247ec715330de5b7df99e317d376bb3be17080b135ef089a167ee822",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/flygon.png"
-  },
-  "skins/event-glaceon": {
-   "path": "skins/event-glaceon.png",
-   "bytes": 1150062,
-   "sha256": "8e61c9475c4b62aef0ac6500cc68074c2e3264f77c341ffccc10a74a75a9035e",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/glaceon.png"
-  },
-  "skins/event-infernape": {
-   "path": "skins/event-infernape.png",
-   "bytes": 1713419,
-   "sha256": "82d7c667a29cdc20b34f46836375668513fed988bbf7f451c92d92be515526d0",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/infernape.png"
-  },
-  "skins/event-jolteon": {
-   "path": "skins/event-jolteon.png",
-   "bytes": 1528481,
-   "sha256": "38b2d3d5a7b184082f18d8e91c672957d01eaff9f7505ec64527151e07ec4161",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/jolteon.png"
-  },
-  "skins/event-lapras": {
-   "path": "skins/event-lapras.png",
-   "bytes": 1561300,
-   "sha256": "d89388be3f93797895ffe52b5339bb2f3d357e0657400d990fe1551fe821642d",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/lapras.png"
-  },
-  "skins/event-leafeon": {
-   "path": "skins/event-leafeon.png",
-   "bytes": 1487751,
-   "sha256": "20d560a89eab8212917ac50ef804a988b423bcc40d838c8ac2707920067ae026",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/leafeon.png"
-  },
-  "skins/event-meowscarada": {
-   "path": "skins/event-meowscarada.png",
-   "bytes": 1549435,
-   "sha256": "aa6e24a8200f1d569c63a96e9ca13376e099af62f1a853a66f304a5db076d74d",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/meowscarada.png"
-  },
-  "skins/event-milotic": {
-   "path": "skins/event-milotic.png",
-   "bytes": 1739163,
-   "sha256": "4ade12b109dafb0bf7c976799ff1cd1290a483cb34566a6608dc2b86cea484e9",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/milotic.png"
-  },
-  "skins/event-ninetales": {
-   "path": "skins/event-ninetales.png",
-   "bytes": 1912892,
-   "sha256": "90c0b103ae2a8a7dc35f665713132e93942c7c33614d76d615be4698b874ee24",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/ninetales.png"
-  },
-  "skins/event-primarina": {
-   "path": "skins/event-primarina.png",
-   "bytes": 1279733,
-   "sha256": "0c9f23c253d3fe59bf4488254e329187ce23b90b106e1ee9377dbbcec4e9ca86",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/primarina.png"
-  },
-  "skins/event-raikou": {
-   "path": "skins/event-raikou.png",
-   "bytes": 1596501,
-   "sha256": "bfb7a4424e13fe5b7024014de406ff55ea819cff54297c52a1be29d5031d1142",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/raikou.png"
-  },
-  "skins/event-suicune": {
-   "path": "skins/event-suicune.png",
-   "bytes": 1848920,
-   "sha256": "82f67981b246061980e40489796e38e52a0341203ae5d0106a12fdf6858c1fc7",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/suicune.png"
-  },
-  "skins/event-sylveon": {
-   "path": "skins/event-sylveon.png",
-   "bytes": 1233637,
-   "sha256": "947b5d3f8e51ba156053dec151f6c820ee01f5f51d12bc4a8e1d3960a232805b",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/sylveon.png"
-  },
-  "skins/event-umbreon": {
-   "path": "skins/event-umbreon.png",
-   "bytes": 1303364,
-   "sha256": "cc190e633ca590aa077256dde6c0a1787b53fb84a1d31485c772ba61e6232ca3",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/umbreon.png"
-  },
-  "skins/event-vaporeon": {
-   "path": "skins/event-vaporeon.png",
-   "bytes": 1422371,
-   "sha256": "435c308adfb099f9ea3e3238586f16ff46be877bd1b585d0c63973f0d13ad386",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/vaporeon.png"
-  },
-  "skins/garchomp-mega-z": {
-   "path": "skins/garchomp-mega-z.png",
-   "bytes": 767191,
-   "sha256": "33eb0aa2d520e45e2cdfd3daf03dcb4930a604a6479f853f93140bfa7e434ec3",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp-mega-z.png"
-  },
-  "skins/garchomp-mega": {
-   "path": "skins/garchomp-mega.png",
-   "bytes": 678677,
-   "sha256": "5708806f9c167f6307dcb59e59cb7a390c8cb5df8676114a48b9de91bf531f26",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp-mega.png"
-  },
-  "skins/garchomp": {
-   "path": "skins/garchomp.png",
-   "bytes": 905605,
-   "sha256": "e1e9735b367ddcc3d101edc9f6d105367ac9e8d37c5c79f5c0229fdceb044871",
-   "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp.png"
-  },
-  "skins/halloween-mimikyu": {
-   "path": "skins/halloween-mimikyu.jpg",
-   "bytes": 124915,
-   "sha256": "e632664f40bcdf576e3da999f6030847f175e1b0983d5a48393eb419a3d1be88",
-   "source": "https://t.me/HeXaAssets/608"
-  },
-  "skins/halloween-pikachu": {
-   "path": "skins/halloween-pikachu.jpg",
-   "bytes": 97754,
-   "sha256": "5f60bf73a621445826139ba6fdbbd5bc88bf143ead9e02eac50cdc9b3d20fe7c",
-   "source": "https://t.me/HeXaAssets/611"
-  },
-  "skins/metagross-mega": {
-   "path": "skins/metagross-mega.jpg",
-   "bytes": 131933,
-   "sha256": "9083e30a1833b3383970418aa03efd7973d2a07047abd5a5402bc1274069a810",
-   "source": "https://t.me/HeXaAssets/632"
-  },
-  "skins/metagross": {
-   "path": "skins/metagross.jpg",
-   "bytes": 111054,
-   "sha256": "e91c236a86e6328d009296b648b4600bfe79a958d2b78dff9f658f725ae564a8",
-   "source": "https://t.me/HeXaAssets/633"
-  },
-  "skins/special-delphox-mega": {
-   "path": "skins/special-delphox-mega.jpg",
-   "bytes": 112078,
-   "sha256": "70ca7129bc76226a7e9c7e332487fcd4b2082b98f6981a9f8ab11da0496c2c35",
-   "source": "https://t.me/HeXaAssets/610"
-  },
-  "skins/special-delphox": {
-   "path": "skins/special-delphox.jpg",
-   "bytes": 126531,
-   "sha256": "0e52754f80073006c1daa5d5eb3cc22e0c82fb295e2b40f40120a1de27dbc794",
-   "source": "https://t.me/HeXaAssets/609"
-  },
-  "skins/special-gengar-gmax": {
-   "path": "skins/special-gengar-gmax.jpg",
-   "bytes": 90939,
-   "sha256": "c96f5a26156277dfed503dff70f72608ed64499241448b037ff83b2e035be980",
-   "source": "https://t.me/HeXaAssets/630"
-  },
-  "skins/special-gengar-mega": {
-   "path": "skins/special-gengar-mega.jpg",
-   "bytes": 85562,
-   "sha256": "3da3f9356a3b8cb701038dfd6c830b4cbe9a2004c268e0a87a1d17eeb1b48557",
-   "source": "https://t.me/HeXaAssets/629"
-  },
-  "skins/special-gengar": {
-   "path": "skins/special-gengar.jpg",
-   "bytes": 89632,
-   "sha256": "e30c13536326d62eeca7afee61f75de9a83aab5a8b39092ef3f6023ffdb0d5d5",
-   "source": "https://t.me/HeXaAssets/628"
-  },
   "ui/arrest": {
    "path": "ui/arrest.jpg",
    "bytes": 149251,
@@ -41106,30 +41106,30 @@
   "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/orbs/urshifu_rapid_strike_orb.jpg": "items/orbs/10191",
   "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/orbs/urshifu_single_strike_orb.jpg": "items/orbs/892",
   "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/orbs/venusaur_orb.jpg": "items/orbs/3",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/annihilape.png": "skins/event-annihilape",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/dragapult.png": "skins/event-dragapult",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/empoleon.png": "skins/event-empoleon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/entei.png": "skins/event-entei",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/espeon.png": "skins/event-espeon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/flareon.png": "skins/event-flareon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/flygon.png": "skins/event-flygon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/glaceon.png": "skins/event-glaceon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/infernape.png": "skins/event-infernape",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/jolteon.png": "skins/event-jolteon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/lapras.png": "skins/event-lapras",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/leafeon.png": "skins/event-leafeon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/meowscarada.png": "skins/event-meowscarada",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/milotic.png": "skins/event-milotic",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/ninetales.png": "skins/event-ninetales",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/primarina.png": "skins/event-primarina",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/raikou.png": "skins/event-raikou",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/suicune.png": "skins/event-suicune",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/sylveon.png": "skins/event-sylveon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/umbreon.png": "skins/event-umbreon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/vaporeon.png": "skins/event-vaporeon",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp-mega-z.png": "skins/garchomp-mega-z",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp-mega.png": "skins/garchomp-mega",
-  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp.png": "skins/garchomp",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/annihilape.png": "pokemon/prism/979",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/dragapult.png": "pokemon/prism/887",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/empoleon.png": "pokemon/prism/395",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/entei.png": "pokemon/prism/244",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/espeon.png": "pokemon/prism/196",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/flareon.png": "pokemon/prism/136",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/flygon.png": "pokemon/prism/330",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/glaceon.png": "pokemon/prism/471",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/infernape.png": "pokemon/prism/392",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/jolteon.png": "pokemon/prism/135",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/lapras.png": "pokemon/prism/131",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/leafeon.png": "pokemon/prism/470",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/meowscarada.png": "pokemon/prism/908",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/milotic.png": "pokemon/prism/350",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/ninetales.png": "pokemon/prism/38",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/primarina.png": "pokemon/prism/730",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/raikou.png": "pokemon/prism/243",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/suicune.png": "pokemon/prism/245",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/sylveon.png": "pokemon/prism/700",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/umbreon.png": "pokemon/prism/197",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/event/vaporeon.png": "pokemon/prism/134",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp-mega-z.png": "pokemon/custom/10309",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp-mega.png": "pokemon/custom/10058",
+  "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/skins/garchomp.png": "pokemon/custom/445",
   "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/tidal/1.png": "pokemon/tidal/1",
   "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/tidal/10.png": "pokemon/tidal/10",
   "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/tidal/100.png": "pokemon/tidal/100",
@@ -43636,8 +43636,8 @@
   "https://t.me/EclipseSpecialPokemons/582": "pokemon/almian/473",
   "https://t.me/EclipseSpecialPokemons/583": "pokemon/almian/468",
   "https://t.me/EclipseSpecialPokemons/584": "skins/584",
-  "https://t.me/EclipseSpecialPokemons/585": "skins/delphox-mega",
-  "https://t.me/EclipseSpecialPokemons/586": "skins/delphox",
+  "https://t.me/EclipseSpecialPokemons/585": "pokemon/custom/10293",
+  "https://t.me/EclipseSpecialPokemons/586": "pokemon/custom/655",
   "https://t.me/EclipseSpecialPokemons/59": "pokemon/almian/57",
   "https://t.me/EclipseSpecialPokemons/6": "pokemon/almian/4",
   "https://t.me/EclipseSpecialPokemons/60": "pokemon/almian/58",
@@ -43925,17 +43925,17 @@
   "https://t.me/HeXaAssets/592": "gyms/unova/roxie",
   "https://t.me/HeXaAssets/593": "gyms/unova/marlon",
   "https://t.me/HeXaAssets/594": "gyms/unova/drayden",
-  "https://t.me/HeXaAssets/608": "skins/halloween-mimikyu",
-  "https://t.me/HeXaAssets/609": "skins/special-delphox",
-  "https://t.me/HeXaAssets/610": "skins/special-delphox-mega",
-  "https://t.me/HeXaAssets/611": "skins/halloween-pikachu",
+  "https://t.me/HeXaAssets/608": "pokemon/halloween/778",
+  "https://t.me/HeXaAssets/609": "pokemon/halloween/655",
+  "https://t.me/HeXaAssets/610": "pokemon/halloween/10293",
+  "https://t.me/HeXaAssets/611": "pokemon/halloween/25",
   "https://t.me/HeXaAssets/622": "raids/alucard",
   "https://t.me/HeXaAssets/624": "raids/pumpkin",
-  "https://t.me/HeXaAssets/628": "skins/special-gengar",
-  "https://t.me/HeXaAssets/629": "skins/special-gengar-mega",
-  "https://t.me/HeXaAssets/630": "skins/special-gengar-gmax",
-  "https://t.me/HeXaAssets/632": "skins/metagross-mega",
-  "https://t.me/HeXaAssets/633": "skins/metagross",
+  "https://t.me/HeXaAssets/628": "pokemon/halloween/94",
+  "https://t.me/HeXaAssets/629": "pokemon/halloween/10038",
+  "https://t.me/HeXaAssets/630": "pokemon/halloween/10202",
+  "https://t.me/HeXaAssets/632": "pokemon/custom/10076",
+  "https://t.me/HeXaAssets/633": "pokemon/custom/376",
   "https://t.me/Hexaassets/280": "pokemon/crystal/10072",
   "https://t.me/Hexaassets/281": "pokemon/crystal/208",
   "https://t.me/Hexaassets/282": "pokemon/crystal/95",

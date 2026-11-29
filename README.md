@@ -16,8 +16,8 @@ To change an image, publish a new tag and point the bot at it.
 |---|---|---|
 | `pokemon/normal/` | Default artwork | `pokemon/normal/<id>` |
 | `pokemon/shiny/` | Shiny artwork | `pokemon/shiny/<id>` |
-| `pokemon/<variant>/` | Variant artwork: `pink`, `crystal`, `lunar`, `tidal`, `galactic`, `eclipse`, `almian`, `vampiric`, `monsoon-water`, `monsoon-ghost`, `monsoon-electric` | `pokemon/<variant>/<id>` |
-| `skins/` | Signature skins and their mega, mega-Z and G-Max art | `skins/<name>[-mega\|-mega-z\|-gmax]` |
+| `pokemon/<variant>/` | Variant artwork: `pink`, `crystal`, `lunar`, `tidal`, `galactic`, `eclipse`, `almian`, `vampiric`, `monsoon-water`, `monsoon-ghost`, `monsoon-electric`, `prism`, `halloween`, `custom`. Mega, Mega-Z and G-Max art uses that form's own Pokédex id | `pokemon/<variant>/<id>` |
+| `skins/` | Old skin art no longer used by the game, kept because old database records may still link to it | `skins/<id>` |
 | `guess/` | Guess-the-Pokémon images | `guess/<dex>` |
 | `items/mega-stones/` | Mega stone cards | `items/mega-stones/<stone>` |
 | `items/orbs/` | Orb cards, by Pokédex id | `items/orbs/<id>` |
@@ -56,7 +56,7 @@ The bot looks images up by **key** (the path without its extension) and never gu
 ```
 
 - `images`: key → file path, size, SHA-256, and where the file originally came from.
-- `legacy`: old URL → key. Some old URLs are stored in the bot's database (signature skins), so the bot uses this map to find their new location without a data migration.
+- `legacy`: old URL → key. Some old URLs are stored in the bot's database (skins, now the `prism`, `halloween` and `custom` variants), so the bot uses this map to find their new location without a data migration.
 
 ## Adding or replacing an image
 
