@@ -9,7 +9,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-IMAGE_DIRS = ("pokemon", "skins", "guess", "items", "gyms", "league", "badges", "cards", "battle", "raids", "events", "ui")
+IMAGE_DIRS = ("pokemon", "skins", "guess", "items", "gyms", "league", "badges", "cards", "battle", "raids", "events", "ui", "icons")
 PATH_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*(?:/[a-z0-9]+(?:-[a-z0-9]+)*)*\.(png|jpg|webp|gif)")
 MAX_BYTES = 20_000_000
 MAGIC = {"png": (b"\x89PNG",), "jpg": (b"\xff\xd8",), "gif": (b"GIF87a", b"GIF89a"), "webp": (b"RIFF",)}
