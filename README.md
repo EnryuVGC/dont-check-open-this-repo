@@ -25,7 +25,7 @@ To change an image, publish a new tag and point the bot at it.
 | `league/<region>/` | League member cards | `league/<region>/<member>` |
 | `badges/<region>/` | Badge images, plus `case` for the empty badge case | `badges/<region>/<badge>` |
 | `cards/templates/` | Trainer card templates | `cards/templates/<key>` |
-| `battle/backgrounds/` | Battle scene backgrounds | `battle/backgrounds/<n>` |
+| `battle/backgrounds/` | Battle scene backgrounds: Pokémon Showdown's pixel-art battlefields, named by place (`forest`, `ice-cave`) | `battle/backgrounds/<place>` |
 | `battle/sprites/` | Battle sprites, Pokémon Showdown's gen5 style: `front`, `back`, `front-shiny`, `back-shiny`. A form Showdown has no sprite for uses its base species' sprite. Fetched by `tools/battle_sprites.py` | `battle/sprites/<view>/<id>` |
 | `raids/` | World raid bosses | `raids/<boss>` |
 | `events/` | Event-specific art | `events/<event>/<name>` |

@@ -319,53 +319,95 @@
    "sha256": "f950afe011f4892461f6f23146e5683f40e2445d0af09c78839839042fe9d1d8",
    "source": "gamedata/gyms/badges/unova/wave.png"
   },
-  "battle/backgrounds/1": {
-   "path": "battle/backgrounds/1.jpg",
-   "bytes": 30035,
-   "sha256": "61c4f0e8a961f3eeecaa15769392c639fc76b9a071c082e51ec7dff1ab695a7f",
-   "source": "assets/battle/photo_2026-04-11_15-47-47.jpg"
+  "battle/backgrounds/beach-shore": {
+   "path": "battle/backgrounds/beach-shore.png",
+   "bytes": 5010,
+   "sha256": "7d49da4c1fb34e56c6e96f2388897fa2b8bfb99825db66739cf8efc7a9faaf1b",
+   "source": "https://play.pokemonshowdown.com/fx/bg-beachshore.png"
   },
-  "battle/backgrounds/2": {
-   "path": "battle/backgrounds/2.jpg",
-   "bytes": 32775,
-   "sha256": "15b04b1eb4180ab7301b42cab4dec9e4a74755ca3cd18e5942f1fd7ab7943a3f",
-   "source": "assets/battle/photo_2026-04-11_15-47-57.jpg"
+  "battle/backgrounds/beach": {
+   "path": "battle/backgrounds/beach.png",
+   "bytes": 6491,
+   "sha256": "dc12c0b12b326f75f1f0394a283c3801d12a2ade1c8340d5a19f6405a126dcd9",
+   "source": "https://play.pokemonshowdown.com/fx/bg-beach.png"
   },
-  "battle/backgrounds/3": {
-   "path": "battle/backgrounds/3.jpg",
-   "bytes": 23496,
-   "sha256": "98fc33d2d4b7068fc0cff5cabebed63e00bf21e9cfa236866afc8da401c018b8",
-   "source": "assets/battle/photo_2026-04-11_15-48-02.jpg"
+  "battle/backgrounds/city": {
+   "path": "battle/backgrounds/city.png",
+   "bytes": 5578,
+   "sha256": "7d0340b918d4848881e6d7cb31801ecde8453c71de0ea6998e04e07d42879bfd",
+   "source": "https://play.pokemonshowdown.com/fx/bg-city.png"
   },
-  "battle/backgrounds/4": {
-   "path": "battle/backgrounds/4.jpg",
-   "bytes": 21594,
-   "sha256": "32082c128382a5c9d937d0bcf7cd470e30ee981b2d864d8ba4d2aff0db2d9bf2",
-   "source": "assets/battle/photo_2026-04-11_15-48-06.jpg"
+  "battle/backgrounds/damp-cave": {
+   "path": "battle/backgrounds/damp-cave.png",
+   "bytes": 6810,
+   "sha256": "4273e1f66032aa14f40ca95a590e179dda3789107b75df12ae8e0879d8020b1b",
+   "source": "https://play.pokemonshowdown.com/fx/bg-dampcave.png"
   },
-  "battle/backgrounds/5": {
-   "path": "battle/backgrounds/5.jpg",
-   "bytes": 38776,
-   "sha256": "e19b360b74de6946f757a41351cf368c87642adeab7dfd8f32f81067f340590d",
-   "source": "assets/battle/photo_2026-04-11_15-48-09c.jpg"
+  "battle/backgrounds/deep-sea": {
+   "path": "battle/backgrounds/deep-sea.png",
+   "bytes": 5791,
+   "sha256": "73014e52567904fa36a75fc80e9850c7609e0a8f393928eb15ee4ff0d8017adb",
+   "source": "https://play.pokemonshowdown.com/fx/bg-deepsea.png"
   },
-  "battle/backgrounds/6": {
-   "path": "battle/backgrounds/6.jpg",
-   "bytes": 36543,
-   "sha256": "3f30bbed98c6198167a0e871beb25c741a297f27cc32e01b1d0448bb811a3aec",
-   "source": "assets/battle/photo_2026-04-11_15-48-13.jpg"
+  "battle/backgrounds/desert": {
+   "path": "battle/backgrounds/desert.png",
+   "bytes": 6215,
+   "sha256": "879a0779da8ecf7b4af9faa4ebd73e367f34d9c1fee938c7a5240c1a61be453e",
+   "source": "https://play.pokemonshowdown.com/fx/bg-desert.png"
   },
-  "battle/backgrounds/7": {
-   "path": "battle/backgrounds/7.jpg",
-   "bytes": 34860,
-   "sha256": "75a46705a3552ec371a95d75e6b0fb75848c63d490d9dc311468b93b33e39b15",
-   "source": "assets/battle/photo_2026-04-11_15-48-16.jpg"
+  "battle/backgrounds/earthy-cave": {
+   "path": "battle/backgrounds/earthy-cave.png",
+   "bytes": 7012,
+   "sha256": "1cd08a705a1e92783fb59fe1cdc1934c63942dae09f3aae9feab68243ee2b50f",
+   "source": "https://play.pokemonshowdown.com/fx/bg-earthycave.png"
   },
-  "battle/backgrounds/8": {
-   "path": "battle/backgrounds/8.jpg",
-   "bytes": 46470,
-   "sha256": "cebdec7ddded7335b013ffaa369274b4d3da9cc702b401c0ffe330a5db27fba7",
-   "source": "assets/battle/photo_2026-04-11_15-48-20.jpg"
+  "battle/backgrounds/forest": {
+   "path": "battle/backgrounds/forest.png",
+   "bytes": 7970,
+   "sha256": "74e5e57e3d1fae7d5091ca3d08ff68f62ecda15fd4616cfde4e403677cc367ed",
+   "source": "https://play.pokemonshowdown.com/fx/bg-forest.png"
+  },
+  "battle/backgrounds/ice-cave": {
+   "path": "battle/backgrounds/ice-cave.png",
+   "bytes": 8421,
+   "sha256": "b1e550d728add34f34244c830fd85726686813af4bc0fd1daced3b05cd132f03",
+   "source": "https://play.pokemonshowdown.com/fx/bg-icecave.png"
+  },
+  "battle/backgrounds/meadow": {
+   "path": "battle/backgrounds/meadow.png",
+   "bytes": 10255,
+   "sha256": "974c416c848609de5d2996d042f733bb110e285975797a5e5179464b92efe398",
+   "source": "https://play.pokemonshowdown.com/fx/bg-meadow.png"
+  },
+  "battle/backgrounds/mountain": {
+   "path": "battle/backgrounds/mountain.png",
+   "bytes": 8463,
+   "sha256": "b98928fa15afed7b99b3412aa2fb8108d1e2c7598088e6f62d6a4ada493a8f35",
+   "source": "https://play.pokemonshowdown.com/fx/bg-mountain.png"
+  },
+  "battle/backgrounds/river": {
+   "path": "battle/backgrounds/river.png",
+   "bytes": 8333,
+   "sha256": "ab22d6dbcd7ebf9c760ca3f68b4d82e69532cbe1e8fe107dafcf3e6c32714d35",
+   "source": "https://play.pokemonshowdown.com/fx/bg-river.png"
+  },
+  "battle/backgrounds/route": {
+   "path": "battle/backgrounds/route.png",
+   "bytes": 9475,
+   "sha256": "fab0c6c5dfa663b73562fd4097e743c3977c37354f743c1911f0c76cac7b1ad3",
+   "source": "https://play.pokemonshowdown.com/fx/bg-route.png"
+  },
+  "battle/backgrounds/thunder-plains": {
+   "path": "battle/backgrounds/thunder-plains.png",
+   "bytes": 7950,
+   "sha256": "4c55d72f0cf4bb21ec31ad19afd586e1a459b5a9096579d60498e0c4e8104785",
+   "source": "https://play.pokemonshowdown.com/fx/bg-thunderplains.png"
+  },
+  "battle/backgrounds/volcano-cave": {
+   "path": "battle/backgrounds/volcano-cave.png",
+   "bytes": 8488,
+   "sha256": "75980183fff71fcf1c2462b8544f2b8f7bc97f49c628f865ba7530f75d8beeea",
+   "source": "https://play.pokemonshowdown.com/fx/bg-volcanocave.png"
   },
   "battle/sprites/back-shiny/1": {
    "path": "battle/sprites/back-shiny/1.png",
@@ -82089,14 +82131,6 @@
   }
  },
  "legacy": {
-  "assets/battle/photo_2026-04-11_15-47-47.jpg": "battle/backgrounds/1",
-  "assets/battle/photo_2026-04-11_15-47-57.jpg": "battle/backgrounds/2",
-  "assets/battle/photo_2026-04-11_15-48-02.jpg": "battle/backgrounds/3",
-  "assets/battle/photo_2026-04-11_15-48-06.jpg": "battle/backgrounds/4",
-  "assets/battle/photo_2026-04-11_15-48-09c.jpg": "battle/backgrounds/5",
-  "assets/battle/photo_2026-04-11_15-48-13.jpg": "battle/backgrounds/6",
-  "assets/battle/photo_2026-04-11_15-48-16.jpg": "battle/backgrounds/7",
-  "assets/battle/photo_2026-04-11_15-48-20.jpg": "battle/backgrounds/8",
   "gamedata/gyms/badges/hoenn/Balance.png": "badges/hoenn/balance",
   "gamedata/gyms/badges/hoenn/Dynamo.png": "badges/hoenn/dynamo",
   "gamedata/gyms/badges/hoenn/Feather.png": "badges/hoenn/feather",
