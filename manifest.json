@@ -409,6 +409,78 @@
    "sha256": "75980183fff71fcf1c2462b8544f2b8f7bc97f49c628f865ba7530f75d8beeea",
    "source": "https://play.pokemonshowdown.com/fx/bg-volcanocave.png"
   },
+  "battle/effects/electric-terrain": {
+   "path": "battle/effects/electric-terrain.png",
+   "bytes": 86019,
+   "sha256": "b11bdd8be2b2fcb6cd9381a7fa0f34ba92a0ddb4b7c81b151a245d1c532d9b4e",
+   "source": "https://play.pokemonshowdown.com/fx/weather-electricterrain.png"
+  },
+  "battle/effects/grassy-terrain": {
+   "path": "battle/effects/grassy-terrain.png",
+   "bytes": 90761,
+   "sha256": "8b43dfeeb82796ecb7954e08f073245471895178caa888d3fd0e911fb424e9af",
+   "source": "https://play.pokemonshowdown.com/fx/weather-grassyterrain.png"
+  },
+  "battle/effects/gravity": {
+   "path": "battle/effects/gravity.png",
+   "bytes": 4616,
+   "sha256": "d94609c8916d8edc4f73dd06682625f81fdfffe24e2f1169f3339fe719dc4143",
+   "source": "https://play.pokemonshowdown.com/fx/weather-gravity.png"
+  },
+  "battle/effects/hail": {
+   "path": "battle/effects/hail.png",
+   "bytes": 72125,
+   "sha256": "b7a7b05293072b0b0bc6b572118c3fde7952562582a0c3acd65399567cfbc543",
+   "source": "https://play.pokemonshowdown.com/fx/weather-hail.png"
+  },
+  "battle/effects/magic-room": {
+   "path": "battle/effects/magic-room.png",
+   "bytes": 4704,
+   "sha256": "55202676f97e92d574101ec03d8528394af37cf5948735a8585a311620072f43",
+   "source": "https://play.pokemonshowdown.com/fx/weather-magicroom.png"
+  },
+  "battle/effects/misty-terrain": {
+   "path": "battle/effects/misty-terrain.png",
+   "bytes": 69224,
+   "sha256": "756c1ce1b0509d89de92af076debfd7e90282e79eb7acda89f82a1fcb723c902",
+   "source": "https://play.pokemonshowdown.com/fx/weather-mistyterrain.png"
+  },
+  "battle/effects/psychic-terrain": {
+   "path": "battle/effects/psychic-terrain.png",
+   "bytes": 36187,
+   "sha256": "965e78483e5b2e8b334b47d4efbf1cc514a7557367a8fa26f086b7499c6f4d62",
+   "source": "https://play.pokemonshowdown.com/fx/weather-psychicterrain.png"
+  },
+  "battle/effects/rain": {
+   "path": "battle/effects/rain.jpg",
+   "bytes": 50009,
+   "sha256": "3428b21efff6e4952e95f224a70bdf8581435d598f31be629182a41206ff7351",
+   "source": "https://play.pokemonshowdown.com/fx/weather-raindance.jpg"
+  },
+  "battle/effects/sandstorm": {
+   "path": "battle/effects/sandstorm.png",
+   "bytes": 104599,
+   "sha256": "cfa39418df954a0cb2404bdb04a2318f1a84277458f9ac854ecda312da818afa",
+   "source": "https://play.pokemonshowdown.com/fx/weather-sandstorm.png"
+  },
+  "battle/effects/sun": {
+   "path": "battle/effects/sun.jpg",
+   "bytes": 24355,
+   "sha256": "0e9a3d94d3c13148c16566b75bfbf8734cdca0ef9981c04c77df73d2c2a4c641",
+   "source": "https://play.pokemonshowdown.com/fx/weather-sunnyday.jpg"
+  },
+  "battle/effects/trick-room": {
+   "path": "battle/effects/trick-room.png",
+   "bytes": 18473,
+   "sha256": "a1d445801d1071298683dc40427caa144b451257399bfa2e1e6e857c9d01d0fe",
+   "source": "https://play.pokemonshowdown.com/fx/weather-trickroom.png"
+  },
+  "battle/effects/wonder-room": {
+   "path": "battle/effects/wonder-room.png",
+   "bytes": 4715,
+   "sha256": "53de67772acd51aa697e905e985bc69cf3e64535b63b918337d3d8d10a59064f",
+   "source": "https://play.pokemonshowdown.com/fx/weather-wonderroom.png"
+  },
   "battle/platforms/cave/far": {
    "path": "battle/platforms/cave/far.png",
    "bytes": 1741,
