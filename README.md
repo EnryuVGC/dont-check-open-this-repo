@@ -26,6 +26,10 @@ To change an image, publish a new tag and point the bot at it.
 | `badges/<region>/` | Badge images, plus `case` for the empty badge case | `badges/<region>/<badge>` |
 | `cards/templates/` | Trainer card templates | `cards/templates/<key>` |
 | `battle/backgrounds/` | Battle scene backgrounds: Pokémon Showdown's pixel-art battlefields, named by place (`forest`, `ice-cave`) | `battle/backgrounds/<place>` |
+| `battle/sprites/<view>-female/` | Female battle sprites, for the species that look different when female (`<view>` is `front`, `back`, `front-shiny`, `back-shiny`). Fetched by `tools/battle_extras.py` | `battle/sprites/<view>-female/<id>` |
+| `battle/sprites/forms/<view>/` | Battle sprites of cosmetic forms the Pokédex doesn't list (Gastrodon East, Vivillon patterns), by Showdown ID | `battle/sprites/forms/<view>/<showdown-id>` |
+| `battle/sprites/substitute/` | The substitute doll, `front` and `back` | `battle/sprites/substitute/<view>` |
+| `battle/hazards/` | Entry hazards drawn on the field: `stealth-rock-1` to `-3`, `spikes`, `toxic-spikes`, `sticky-web` | `battle/hazards/<name>` |
 | `battle/effects/` | Weather, terrain and room overlays drawn over a battlefield, from Pokémon Showdown: `rain`, `sun`, `sandstorm`, `hail`, `electric-terrain`, `grassy-terrain`, `misty-terrain`, `psychic-terrain`, `trick-room`, `wonder-room`, `magic-room`, `gravity` | `battle/effects/<effect>` |
 | `battle/platforms/` | Battle pads the Pokémon stand on, from Pokémon Platinum (daytime): `far` (the opponent's, a whole oval) and `near` (the player's, cut off at the bottom) per terrain | `battle/platforms/<terrain>/<far\|near>` |
 | `battle/sprites/` | Battle sprites, Pokémon Showdown's gen5 style: `front`, `back`, `front-shiny`, `back-shiny`. A form Showdown has no sprite for uses its base species' sprite. Fetched by `tools/battle_sprites.py` | `battle/sprites/<view>/<id>` |
