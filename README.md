@@ -20,6 +20,7 @@ To change an image, publish a new tag and point the bot at it.
 | `skins/` | Old skin art no longer used by the game, kept because old database records may still link to it | `skins/<id>` |
 | `guess/` | Guess-the-Pokémon images | `guess/<dex>` |
 | `items/mega-stones/` | Mega stone cards | `items/mega-stones/<stone>` |
+| `items/z-crystals/` | Z-Crystal cards, by item name (`fairium-z`, `pikanium-z`): the 18 type crystals, the 17 signature ones, and Stellarium Z (`stellarium-z`, `stellarium-z-2`) | `items/z-crystals/<crystal>` |
 | `items/orbs/` | Orb cards, by Pokédex id | `items/orbs/<id>` |
 | `gyms/<region>/` | Gym leader cards | `gyms/<region>/<leader>` |
 | `league/<region>/` | League member cards | `league/<region>/<member>` |

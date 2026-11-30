@@ -54619,6 +54619,228 @@
    "sha256": "f52f63efe5a5c88764bfdd49a5d3e50eff1dceb4d7dc786a8c9e737c2d16ef52",
    "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/orbs/kingler_orb.jpg"
   },
+  "items/z-crystals/aloraichium-z": {
+   "path": "items/z-crystals/aloraichium-z.jpg",
+   "bytes": 23999,
+   "sha256": "5aabf790da1b523552f00d135b70a503352f3199f40beee858a2cbd6177dc705",
+   "source": "https://t.me/HeXaAssets/510"
+  },
+  "items/z-crystals/buginium-z": {
+   "path": "items/z-crystals/buginium-z.jpg",
+   "bytes": 24552,
+   "sha256": "929a88fdac747808e6c95079c26bedcaad06d85bcfcc2b9c55e57adddb8fcc1e",
+   "source": "https://t.me/HeXaAssets/498"
+  },
+  "items/z-crystals/darkinium-z": {
+   "path": "items/z-crystals/darkinium-z.jpg",
+   "bytes": 18729,
+   "sha256": "0d3d7d28bf34811a4ead225a1886f3efeacacb749d78d82b48f53eadb1a86b19",
+   "source": "https://t.me/HeXaAssets/499"
+  },
+  "items/z-crystals/decidium-z": {
+   "path": "items/z-crystals/decidium-z.jpg",
+   "bytes": 23285,
+   "sha256": "356bdec054c3cac3fc467224639717c9849bf17f87cee3be08ea8bb3a2e97b76",
+   "source": "https://t.me/HeXaAssets/511"
+  },
+  "items/z-crystals/dragonium-z": {
+   "path": "items/z-crystals/dragonium-z.jpg",
+   "bytes": 22507,
+   "sha256": "fd1663f8f2000196252bb0eb25cba3a61baa14662ba17175d3affe7a460bbb53",
+   "source": "https://t.me/HeXaAssets/501"
+  },
+  "items/z-crystals/eevium-z": {
+   "path": "items/z-crystals/eevium-z.jpg",
+   "bytes": 20583,
+   "sha256": "218e8b1536c759371e968b81d43cd3753e4d02ff9dac968336bcfa4da1017b54",
+   "source": "https://t.me/HeXaAssets/506"
+  },
+  "items/z-crystals/electrium-z": {
+   "path": "items/z-crystals/electrium-z.jpg",
+   "bytes": 20769,
+   "sha256": "7b3276f864813b17b8d804710cc839e76aafd31f9e887a75e8823c715cea07c2",
+   "source": "https://t.me/HeXaAssets/496"
+  },
+  "items/z-crystals/fairium-z": {
+   "path": "items/z-crystals/fairium-z.jpg",
+   "bytes": 20873,
+   "sha256": "d3785f6a900a2f31a06c4a1568a593fb10d3789da0c250d492c679cf7b8146ef",
+   "source": "https://t.me/HeXaAssets/502"
+  },
+  "items/z-crystals/fightinium-z": {
+   "path": "items/z-crystals/fightinium-z.jpg",
+   "bytes": 24773,
+   "sha256": "44a44dcae8b120418086ed56ea89e86c37f25001fcc693c3adfbaaf87481aac8",
+   "source": "https://t.me/HeXaAssets/489"
+  },
+  "items/z-crystals/firium-z": {
+   "path": "items/z-crystals/firium-z.jpg",
+   "bytes": 21477,
+   "sha256": "06c500f2f9edc00d6d01d0e664d0ef3fd11bbe802e838ae52363426d4d841d85",
+   "source": "https://t.me/HeXaAssets/492"
+  },
+  "items/z-crystals/flyinium-z": {
+   "path": "items/z-crystals/flyinium-z.jpg",
+   "bytes": 23351,
+   "sha256": "3da2fa80072435ffb3e909e98727ca865801e4486f338e24c68c87d961a9567f",
+   "source": "https://t.me/HeXaAssets/490"
+  },
+  "items/z-crystals/ghostium-z": {
+   "path": "items/z-crystals/ghostium-z.jpg",
+   "bytes": 20491,
+   "sha256": "47ff05858ef7b1fc23f69e8b7e9942f1c7125acf21eac6e8637c4d1598303666",
+   "source": "https://t.me/HeXaAssets/497"
+  },
+  "items/z-crystals/grassium-z": {
+   "path": "items/z-crystals/grassium-z.jpg",
+   "bytes": 23440,
+   "sha256": "d2f0e2a66985b91ca0b89260f554a531bef4135c8d438c7ba429d57cef6af6db",
+   "source": "https://t.me/HeXaAssets/493"
+  },
+  "items/z-crystals/groundium-z": {
+   "path": "items/z-crystals/groundium-z.jpg",
+   "bytes": 21067,
+   "sha256": "40f51b00b2caf893327c646e64bc8bc925f3c23847d99780eb77177969fecce5",
+   "source": "https://t.me/HeXaAssets/503"
+  },
+  "items/z-crystals/icium-z": {
+   "path": "items/z-crystals/icium-z.jpg",
+   "bytes": 24595,
+   "sha256": "a6b8a5f9ed8ecb4c3ed51ac3b9e046bae1056110073aeff897ff9d5616f76937",
+   "source": "https://t.me/HeXaAssets/504"
+  },
+  "items/z-crystals/incinium-z": {
+   "path": "items/z-crystals/incinium-z.jpg",
+   "bytes": 25101,
+   "sha256": "0c6fc98be2814847808ac983b9aaed6fb913494a2a91e1cbd003e6f9fbb7274e",
+   "source": "https://t.me/HeXaAssets/513"
+  },
+  "items/z-crystals/kommonium-z": {
+   "path": "items/z-crystals/kommonium-z.jpg",
+   "bytes": 28422,
+   "sha256": "e2a348efda6aa4bc3a93e36eb8fcefbe6b1d0e42c8ff1110f4630736675ae4c9",
+   "source": "https://t.me/HeXaAssets/518"
+  },
+  "items/z-crystals/lunalium-z": {
+   "path": "items/z-crystals/lunalium-z.jpg",
+   "bytes": 21924,
+   "sha256": "9a33884429d3c44e664e18f48484612eca6758f5c229c97efc459f3c1502f596",
+   "source": "https://t.me/HeXaAssets/521"
+  },
+  "items/z-crystals/lycanium-z": {
+   "path": "items/z-crystals/lycanium-z.jpg",
+   "bytes": 26589,
+   "sha256": "2f88e847a8d5929263129823272441891b622e492747a030d14d96da8af4bab9",
+   "source": "https://t.me/HeXaAssets/517"
+  },
+  "items/z-crystals/marshadium-z": {
+   "path": "items/z-crystals/marshadium-z.jpg",
+   "bytes": 22936,
+   "sha256": "625b8c35be983dc5fccd9d4b10e5aedaf17646af6f58173bf19e13c5d410af88",
+   "source": "https://t.me/HeXaAssets/512"
+  },
+  "items/z-crystals/mewnium-z": {
+   "path": "items/z-crystals/mewnium-z.jpg",
+   "bytes": 19257,
+   "sha256": "d927e4c3db90e0bc627f361a7877680ce66b8df8ab4b4c4d32adb26812f7a95a",
+   "source": "https://t.me/HeXaAssets/514"
+  },
+  "items/z-crystals/mimikium-z": {
+   "path": "items/z-crystals/mimikium-z.jpg",
+   "bytes": 28063,
+   "sha256": "00973861dfc78a6f5903a9c2c31ce904bbbfad6b166380f8a54304885a0a7547",
+   "source": "https://t.me/HeXaAssets/519"
+  },
+  "items/z-crystals/normalium-z": {
+   "path": "items/z-crystals/normalium-z.jpg",
+   "bytes": 21825,
+   "sha256": "636a19a1d6321fdff83042326cd15754f65e4d831c8ce41f99e658dd0e17f8f6",
+   "source": "https://t.me/HeXaAssets/488"
+  },
+  "items/z-crystals/pikanium-z": {
+   "path": "items/z-crystals/pikanium-z.jpg",
+   "bytes": 24371,
+   "sha256": "07b176d21d6ebfdb327b7bb19086bda9d28bfcf380819d23bf509a7d722dda4f",
+   "source": "https://t.me/HeXaAssets/509"
+  },
+  "items/z-crystals/pikashunium-z": {
+   "path": "items/z-crystals/pikashunium-z.jpg",
+   "bytes": 28031,
+   "sha256": "e9ffcb6fc27628110c16e2bb6da47bbc8af8c8aaa8d83e93df7ea7c26b782cb6",
+   "source": "https://t.me/HeXaAssets/524"
+  },
+  "items/z-crystals/poisonium-z": {
+   "path": "items/z-crystals/poisonium-z.jpg",
+   "bytes": 20790,
+   "sha256": "f9ed417ddfa41198c69d9cacd1d65f110eb7661c22ee1a7a8adc555161777d41",
+   "source": "https://t.me/HeXaAssets/505"
+  },
+  "items/z-crystals/primarium-z": {
+   "path": "items/z-crystals/primarium-z.jpg",
+   "bytes": 25176,
+   "sha256": "206ef39dc4004c1d05d1f5ee31c11939a2e666adc140db5c53135e521ea5d641",
+   "source": "https://t.me/HeXaAssets/508"
+  },
+  "items/z-crystals/psychium-z": {
+   "path": "items/z-crystals/psychium-z.jpg",
+   "bytes": 22928,
+   "sha256": "b548f82d54a368cd9e2b1308362304f2424959c84d05d761b1fda5668acff25a",
+   "source": "https://t.me/HeXaAssets/500"
+  },
+  "items/z-crystals/rockium-z": {
+   "path": "items/z-crystals/rockium-z.jpg",
+   "bytes": 21671,
+   "sha256": "88ac421a1e16a41f82e050324597e9d57dd763e7408cd3044eb46711a3d92067",
+   "source": "https://t.me/HeXaAssets/494"
+  },
+  "items/z-crystals/snorlium-z": {
+   "path": "items/z-crystals/snorlium-z.jpg",
+   "bytes": 20298,
+   "sha256": "f588e16f07ec045055f64493078aefd12e7e0e764bf836e91017397a9a5263bf",
+   "source": "https://t.me/HeXaAssets/507"
+  },
+  "items/z-crystals/solganium-z": {
+   "path": "items/z-crystals/solganium-z.jpg",
+   "bytes": 26745,
+   "sha256": "8471f7a03bb395864b2ff686e6041efd4193391298e737066cf986b7b0ca2090",
+   "source": "https://t.me/HeXaAssets/520"
+  },
+  "items/z-crystals/steelium-z": {
+   "path": "items/z-crystals/steelium-z.jpg",
+   "bytes": 18010,
+   "sha256": "c84e6b24cd039f14f907b77fb2768dc9a00be270101b589040a14637469abd21",
+   "source": "https://t.me/HeXaAssets/495"
+  },
+  "items/z-crystals/stellarium-z-2": {
+   "path": "items/z-crystals/stellarium-z-2.jpg",
+   "bytes": 30816,
+   "sha256": "5b1a1ffb8a6c65ced10c43eaa5c2e2ca48d42bb80ec6a7bf151d230ccb8a0738",
+   "source": "https://t.me/HeXaAssets/523"
+  },
+  "items/z-crystals/stellarium-z": {
+   "path": "items/z-crystals/stellarium-z.jpg",
+   "bytes": 25333,
+   "sha256": "c374b021b4c19b8f314ee039f16fd2d38989881ce685ec9571f983500875e32d",
+   "source": "https://t.me/HeXaAssets/516"
+  },
+  "items/z-crystals/tapunium-z": {
+   "path": "items/z-crystals/tapunium-z.jpg",
+   "bytes": 28760,
+   "sha256": "ae2e5dcf7ed4c707c67b769d21746199d1b5c01765b2cf8b8a08ca0551e59c4b",
+   "source": "https://t.me/HeXaAssets/515"
+  },
+  "items/z-crystals/ultranecrozium-z": {
+   "path": "items/z-crystals/ultranecrozium-z.jpg",
+   "bytes": 24896,
+   "sha256": "6d8c63b29c03bfc645fb15f0b5ccd17a388259c0479140aaf2122519922010e7",
+   "source": "https://t.me/HeXaAssets/522"
+  },
+  "items/z-crystals/waterium-z": {
+   "path": "items/z-crystals/waterium-z.jpg",
+   "bytes": 23223,
+   "sha256": "8f9d826e84c1aadfc998b7f0e4a6daf9bb40c0171c045803c735b7c6fe44fddc",
+   "source": "https://t.me/HeXaAssets/491"
+  },
   "league/hoenn/drake": {
    "path": "league/hoenn/drake.jpg",
    "bytes": 133809,
@@ -90879,6 +91101,43 @@
   "https://t.me/HeXaAssets/483": "gyms/sinnoh/candice",
   "https://t.me/HeXaAssets/484": "gyms/sinnoh/volkner",
   "https://t.me/HeXaAssets/485": "ui/gyms/sinnoh",
+  "https://t.me/HeXaAssets/488": "items/z-crystals/normalium-z",
+  "https://t.me/HeXaAssets/489": "items/z-crystals/fightinium-z",
+  "https://t.me/HeXaAssets/490": "items/z-crystals/flyinium-z",
+  "https://t.me/HeXaAssets/491": "items/z-crystals/waterium-z",
+  "https://t.me/HeXaAssets/492": "items/z-crystals/firium-z",
+  "https://t.me/HeXaAssets/493": "items/z-crystals/grassium-z",
+  "https://t.me/HeXaAssets/494": "items/z-crystals/rockium-z",
+  "https://t.me/HeXaAssets/495": "items/z-crystals/steelium-z",
+  "https://t.me/HeXaAssets/496": "items/z-crystals/electrium-z",
+  "https://t.me/HeXaAssets/497": "items/z-crystals/ghostium-z",
+  "https://t.me/HeXaAssets/498": "items/z-crystals/buginium-z",
+  "https://t.me/HeXaAssets/499": "items/z-crystals/darkinium-z",
+  "https://t.me/HeXaAssets/500": "items/z-crystals/psychium-z",
+  "https://t.me/HeXaAssets/501": "items/z-crystals/dragonium-z",
+  "https://t.me/HeXaAssets/502": "items/z-crystals/fairium-z",
+  "https://t.me/HeXaAssets/503": "items/z-crystals/groundium-z",
+  "https://t.me/HeXaAssets/504": "items/z-crystals/icium-z",
+  "https://t.me/HeXaAssets/505": "items/z-crystals/poisonium-z",
+  "https://t.me/HeXaAssets/506": "items/z-crystals/eevium-z",
+  "https://t.me/HeXaAssets/507": "items/z-crystals/snorlium-z",
+  "https://t.me/HeXaAssets/508": "items/z-crystals/primarium-z",
+  "https://t.me/HeXaAssets/509": "items/z-crystals/pikanium-z",
+  "https://t.me/HeXaAssets/510": "items/z-crystals/aloraichium-z",
+  "https://t.me/HeXaAssets/511": "items/z-crystals/decidium-z",
+  "https://t.me/HeXaAssets/512": "items/z-crystals/marshadium-z",
+  "https://t.me/HeXaAssets/513": "items/z-crystals/incinium-z",
+  "https://t.me/HeXaAssets/514": "items/z-crystals/mewnium-z",
+  "https://t.me/HeXaAssets/515": "items/z-crystals/tapunium-z",
+  "https://t.me/HeXaAssets/516": "items/z-crystals/stellarium-z",
+  "https://t.me/HeXaAssets/517": "items/z-crystals/lycanium-z",
+  "https://t.me/HeXaAssets/518": "items/z-crystals/kommonium-z",
+  "https://t.me/HeXaAssets/519": "items/z-crystals/mimikium-z",
+  "https://t.me/HeXaAssets/520": "items/z-crystals/solganium-z",
+  "https://t.me/HeXaAssets/521": "items/z-crystals/lunalium-z",
+  "https://t.me/HeXaAssets/522": "items/z-crystals/ultranecrozium-z",
+  "https://t.me/HeXaAssets/523": "items/z-crystals/stellarium-z-2",
+  "https://t.me/HeXaAssets/524": "items/z-crystals/pikashunium-z",
   "https://t.me/HeXaAssets/526": "items/mega-stones/blue-orb",
   "https://t.me/HeXaAssets/527": "items/mega-stones/red-orb",
   "https://t.me/HeXaAssets/533": "league/hoenn/steven",
