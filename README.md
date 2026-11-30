@@ -31,6 +31,7 @@ To change an image, publish a new tag and point the bot at it.
 | `battle/sprites/forms/<view>/` | Battle sprites of cosmetic forms the Pokédex doesn't list (Gastrodon East, Vivillon patterns), by Showdown ID | `battle/sprites/forms/<view>/<showdown-id>` |
 | `battle/sprites/substitute/` | The substitute doll, `front` and `back` | `battle/sprites/substitute/<view>` |
 | `battle/hazards/` | Entry hazards drawn on the field: `stealth-rock-1` to `-3`, `spikes`, `toxic-spikes`, `sticky-web` | `battle/hazards/<name>` |
+| `battle/tera-crowns/` | Tera Jewel crowns for the Terastallization card, by type (`fire`, `dragon`), on a white background the bot cuts away. So far: Normal, Fire, Ice, Fighting, Poison, Rock, Bug, Dragon, Dark, Grass | `battle/tera-crowns/<type>` |
 | `battle/effects/` | Weather, terrain and room overlays drawn over a battlefield, from Pokémon Showdown: `rain`, `sun`, `sandstorm`, `hail`, `electric-terrain`, `grassy-terrain`, `misty-terrain`, `psychic-terrain`, `trick-room`, `wonder-room`, `magic-room`, `gravity` | `battle/effects/<effect>` |
 | `battle/platforms/` | Battle pads the Pokémon stand on, from Pokémon Platinum (daytime): `far` (the opponent's, a whole oval) and `near` (the player's, cut off at the bottom) per terrain | `battle/platforms/<terrain>/<far\|near>` |
 | `battle/sprites/` | Battle sprites, Pokémon Showdown's gen5 style: `front`, `back`, `front-shiny`, `back-shiny`. A form Showdown has no sprite for uses its base species' sprite. Fetched by `tools/battle_sprites.py` | `battle/sprites/<view>/<id>` |

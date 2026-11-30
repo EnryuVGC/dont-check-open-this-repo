@@ -38905,6 +38905,66 @@
    "sha256": "321908092fde242e3b329b79b8790e401a0c41a123e4aa55b5ccfa15d170203c",
    "source": "https://play.pokemonshowdown.com/sprites/substitutes/gen5/substitute.png"
   },
+  "battle/tera-crowns/bug": {
+   "path": "battle/tera-crowns/bug.png",
+   "bytes": 18752,
+   "sha256": "0b2c4224c25e1b6e23be2d6c695d21a8b00569751a04e052e06509c3d7c66c60",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/dark": {
+   "path": "battle/tera-crowns/dark.png",
+   "bytes": 31030,
+   "sha256": "6b6be06efe35d41c19f969786fbaeec174e75267a0654256b17ab70937c8e5bc",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/dragon": {
+   "path": "battle/tera-crowns/dragon.png",
+   "bytes": 26894,
+   "sha256": "d3238b8802ef90565e3f83b4006c207ee46f52c8236c58c68a4e99845f29e1f5",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/fighting": {
+   "path": "battle/tera-crowns/fighting.png",
+   "bytes": 15928,
+   "sha256": "85072a4ff23b0d8bda19d0f8d2387b8ac77b8aa4792676dc03db3d7e5b6e7747",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/fire": {
+   "path": "battle/tera-crowns/fire.png",
+   "bytes": 15353,
+   "sha256": "8c151aee5f4237b8005d6050ecc37c3ea74d3571c8c8b7ac9def1685de48f27a",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/grass": {
+   "path": "battle/tera-crowns/grass.png",
+   "bytes": 40243,
+   "sha256": "48fbfae078be360ae91a17e7384413466a2ec9fca536f5258e130eccd1667797",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/ice": {
+   "path": "battle/tera-crowns/ice.png",
+   "bytes": 9404,
+   "sha256": "477655e3b5d6d2b358c15119277fb2db5141b1021d8e36445e41b08ffa8c89d6",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/normal": {
+   "path": "battle/tera-crowns/normal.png",
+   "bytes": 21493,
+   "sha256": "07b8ef0df90d196a61accb6fcad33593907de496335623ab04a1160063e6e924",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/poison": {
+   "path": "battle/tera-crowns/poison.png",
+   "bytes": 22456,
+   "sha256": "a70fddd1b5772fb72133e9257d0f94c4ab52c0ae4fc36aa2c845bbd22516aefc",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
+  "battle/tera-crowns/rock": {
+   "path": "battle/tera-crowns/rock.png",
+   "bytes": 26524,
+   "sha256": "150099854c708b9e425e51825e0bb98b21a9de31b2d97a897ba261ddfd852ded",
+   "source": "Tera Jewel crown sheet supplied by the bot owner (Pokémon Scarlet/Violet)"
+  },
   "cards/templates/1": {
    "path": "cards/templates/1.png",
    "bytes": 514552,
