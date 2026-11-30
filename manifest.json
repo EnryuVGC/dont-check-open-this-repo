@@ -58765,6 +58765,120 @@
    "sha256": "fb203cb11eb1caa3d13fd86f29be087c885de5b85aac046e8f2ee7681ec9a1dc",
    "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/eclipse/937.png"
   },
+  "pokemon/forms/vivillonarchipelago": {
+   "path": "pokemon/forms/vivillonarchipelago.jpg",
+   "bytes": 77763,
+   "sha256": "65a1d03fcd045d004faeebfc5030afd06e65bc0efb7ef541d255cc72257e1c21",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivilloncontinental": {
+   "path": "pokemon/forms/vivilloncontinental.jpg",
+   "bytes": 79173,
+   "sha256": "58ae9d9144d6aebf64e10b6ea46619e6376349a99d999fcd84239e1e0955fa7f",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonelegant": {
+   "path": "pokemon/forms/vivillonelegant.jpg",
+   "bytes": 70250,
+   "sha256": "9282658f39126fa507ad106b41de5d234bc18856b1710e849b528ac7ed89b675",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonfancy": {
+   "path": "pokemon/forms/vivillonfancy.jpg",
+   "bytes": 75981,
+   "sha256": "efc8c6d0e00438aba8c83b342c9ac686b1b08456d544a2bece41786cc4794e92",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillongarden": {
+   "path": "pokemon/forms/vivillongarden.jpg",
+   "bytes": 75023,
+   "sha256": "28f6ecb9cf8db74cd0cd1f90a37638f0794a062f62e96916b74131db2f11e53d",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonhighplains": {
+   "path": "pokemon/forms/vivillonhighplains.jpg",
+   "bytes": 80690,
+   "sha256": "738258d3c76d1b2d64dfc4669f51fe8bd6d5ecce31670c7cfa652936c0b3999c",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonicysnow": {
+   "path": "pokemon/forms/vivillonicysnow.jpg",
+   "bytes": 55862,
+   "sha256": "f4cc81727f78fc568cb4cf0a2f77c0c9acdacf695c28adb03c87873832fedb9a",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonjungle": {
+   "path": "pokemon/forms/vivillonjungle.jpg",
+   "bytes": 63892,
+   "sha256": "18f29e2543c960270453d024f0b6b071d4799210726c206cd2540805299f5956",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonmarine": {
+   "path": "pokemon/forms/vivillonmarine.jpg",
+   "bytes": 74904,
+   "sha256": "c1a1c5db301574088592a19ca990e224c62c07f3cc41cc456aef593ab2c0305e",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonmodern": {
+   "path": "pokemon/forms/vivillonmodern.jpg",
+   "bytes": 81851,
+   "sha256": "3a5228cea0dcf1aaf9245ce20d16d01616ed06009a2032805ab9d24f511fab1c",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonmonsoon": {
+   "path": "pokemon/forms/vivillonmonsoon.jpg",
+   "bytes": 65844,
+   "sha256": "53f3d58177fd093c95af751e141f7bc6ac58f74c450aa6740d694f4495d86588",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonocean": {
+   "path": "pokemon/forms/vivillonocean.jpg",
+   "bytes": 85066,
+   "sha256": "b50888e2b7ce5268ebf5a0037b0ce07be7f32b567e249eb5b726bf9273a9ade3",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonpokeball": {
+   "path": "pokemon/forms/vivillonpokeball.jpg",
+   "bytes": 75599,
+   "sha256": "c90894fd280e5ba116fcb31f672cb89f202010cc9f66d6f0518b328287623ec4",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonpolar": {
+   "path": "pokemon/forms/vivillonpolar.jpg",
+   "bytes": 73732,
+   "sha256": "0c5e9ae02e94bc466434a3d355da901b4bf7bb25301f0ae211053c98ee586bf0",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonriver": {
+   "path": "pokemon/forms/vivillonriver.jpg",
+   "bytes": 71986,
+   "sha256": "9f10c434d10742166d6c7f5832de2709e93921857b94e9068abd3847437d36c4",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonsandstorm": {
+   "path": "pokemon/forms/vivillonsandstorm.jpg",
+   "bytes": 72436,
+   "sha256": "d4598fdfe6542ec3b225b41d8b21b51965741a32a1b07330aefd002142e6d415",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonsavanna": {
+   "path": "pokemon/forms/vivillonsavanna.jpg",
+   "bytes": 89755,
+   "sha256": "b823e8ad2bbb9539b18c6a1d2c0be22b75bc788fe9e38516f3c3cf20339d9af9",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillonsun": {
+   "path": "pokemon/forms/vivillonsun.jpg",
+   "bytes": 79133,
+   "sha256": "bee3e6637a90a37dd88b9ee79e26af5b1494a29586ed71eb84718cbc12c55cf6",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/forms/vivillontundra": {
+   "path": "pokemon/forms/vivillontundra.jpg",
+   "bytes": 74204,
+   "sha256": "b00d6762a63205a676a573540b3feacdcaa21a1556a8a8ba50ae2a2d80667e3b",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
   "pokemon/galactic/10004": {
    "path": "pokemon/galactic/10004.png",
    "bytes": 337991,
@@ -69522,6 +69636,108 @@
    "bytes": 114291,
    "sha256": "a21399f95e3eb4b712e952c851c4474b72a76a1da45013c8cae596344e443c3c",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/300.png"
+  },
+  "pokemon/normal/30001": {
+   "path": "pokemon/normal/30001.jpg",
+   "bytes": 74974,
+   "sha256": "611f8ca4af65e5815f64db7a38bd44e0837b169fdf29c99387db7e82c89a1ebc",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30002": {
+   "path": "pokemon/normal/30002.jpg",
+   "bytes": 74191,
+   "sha256": "c739154a7522d34ab291d5ba338c3353e988eeb5dc19385d69de995e39bf4129",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30003": {
+   "path": "pokemon/normal/30003.jpg",
+   "bytes": 75703,
+   "sha256": "139a7cc0ac6a42b2fee310ee723cb2960e16898510971a90ef428821d5007119",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30004": {
+   "path": "pokemon/normal/30004.jpg",
+   "bytes": 73446,
+   "sha256": "17890b2d9bc9b68c41f29e5cef33f1e02619dc792eaa5ae5765692e2bf801a3a",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30005": {
+   "path": "pokemon/normal/30005.jpg",
+   "bytes": 72992,
+   "sha256": "2334ce9bc1d969bd59b725fd461e5466b35f1f8dfd9c940806d854589d8ba859",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30006": {
+   "path": "pokemon/normal/30006.jpg",
+   "bytes": 75071,
+   "sha256": "dfe43946173dd3eaa264e78cd673afcbafa682725940010384198d18888712ca",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30007": {
+   "path": "pokemon/normal/30007.jpg",
+   "bytes": 73991,
+   "sha256": "bbeb13a69081c1b62eb4a1ca94c3eec1875716a0725ef902b09103f983f89a5d",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30008": {
+   "path": "pokemon/normal/30008.jpg",
+   "bytes": 73848,
+   "sha256": "c44f1c9dcf6233b32dd7755be8f76969f38ccf163d0fac403fa859df2c15f626",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30009": {
+   "path": "pokemon/normal/30009.jpg",
+   "bytes": 74829,
+   "sha256": "c630f6fc79f8523d3dc7ee23fe35cd6ca0ecddd0d25fa87fb40e9596ee8dd9cd",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30010": {
+   "path": "pokemon/normal/30010.jpg",
+   "bytes": 75066,
+   "sha256": "b2a4f6d9af1fd1f769a08f93e2c5b086af87475efdd96e9456ddca5f58b1ae91",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30011": {
+   "path": "pokemon/normal/30011.jpg",
+   "bytes": 73737,
+   "sha256": "91f3d3140eb50803d24922085b9f7c07bfa7d7600cc2a38203fbab495ea441f6",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30012": {
+   "path": "pokemon/normal/30012.jpg",
+   "bytes": 71103,
+   "sha256": "30ba6f06adf246cf2a3cccd18e704ed468ad18e996ed31512174c46b5ffcdfbf",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30013": {
+   "path": "pokemon/normal/30013.jpg",
+   "bytes": 72541,
+   "sha256": "c2fbc377828cc1b2bc612f6cb69c098f0377a6187c0aa6e0407b6d81d68c3981",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30014": {
+   "path": "pokemon/normal/30014.jpg",
+   "bytes": 74427,
+   "sha256": "cc580e866aef050997d63d5e4492bd5baadc2e0abeffe453a15f2d696d3fa299",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30015": {
+   "path": "pokemon/normal/30015.jpg",
+   "bytes": 68600,
+   "sha256": "3332915492440387c168f88077d70c1341e4028548bf92862346b2d41f635f1b",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30016": {
+   "path": "pokemon/normal/30016.jpg",
+   "bytes": 72254,
+   "sha256": "79de0321765a7ae2f628ad646fb4676f1cef7336d838c184faa23d8d876b9197",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
+  },
+  "pokemon/normal/30017": {
+   "path": "pokemon/normal/30017.jpg",
+   "bytes": 72827,
+   "sha256": "3a5609fa41f53b096184310092bb1ee79f3af7d6b7c01da5608fffb968840c4d",
+   "source": "EnryuVGC/hexamonxbot assets/forms"
   },
   "pokemon/normal/301": {
    "path": "pokemon/normal/301.png",
