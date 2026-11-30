@@ -69739,6 +69739,168 @@
    "sha256": "3a5609fa41f53b096184310092bb1ee79f3af7d6b7c01da5608fffb968840c4d",
    "source": "EnryuVGC/hexamonxbot assets/forms"
   },
+  "pokemon/normal/30018": {
+   "path": "pokemon/normal/30018.png",
+   "bytes": 79846,
+   "sha256": "10955c03673edd7cdfa8c48dcddaac4c21b1776a0cb678c41e1a0d2e16864591",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-b.png"
+  },
+  "pokemon/normal/30019": {
+   "path": "pokemon/normal/30019.png",
+   "bytes": 109274,
+   "sha256": "4a8fd68a7b288a321948d16d2584e3e8f770bd3469c1ca453869226de4e167bb",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-c.png"
+  },
+  "pokemon/normal/30020": {
+   "path": "pokemon/normal/30020.png",
+   "bytes": 93761,
+   "sha256": "66ebb040ed77d1f53537b84bc5b0078abad6144b6a8120f430c6a1736bb2ae19",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-d.png"
+  },
+  "pokemon/normal/30021": {
+   "path": "pokemon/normal/30021.png",
+   "bytes": 84291,
+   "sha256": "4ffaaae47237f35c0879223f968f0bc1ea2c4875d95f171c300ea933eb173b55",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-e.png"
+  },
+  "pokemon/normal/30022": {
+   "path": "pokemon/normal/30022.png",
+   "bytes": 96518,
+   "sha256": "ddb0b31fc19ce39a773c239d329891a81e79f1c91fd29b727671fe835b2edd7c",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-f.png"
+  },
+  "pokemon/normal/30023": {
+   "path": "pokemon/normal/30023.png",
+   "bytes": 73299,
+   "sha256": "db9a56e25983d50db0958cb10709b3c526aa0af4c8eca3572af82eba7dfa9ba7",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-g.png"
+  },
+  "pokemon/normal/30024": {
+   "path": "pokemon/normal/30024.png",
+   "bytes": 129527,
+   "sha256": "2153feaa6b45709e2f6ddd4e94013769335f3233484321c624e2659c0e67e0e3",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-h.png"
+  },
+  "pokemon/normal/30025": {
+   "path": "pokemon/normal/30025.png",
+   "bytes": 61305,
+   "sha256": "631ddc45464a21b436d2e11e3110b92a65dbf3fbd30f4b19416e7c8fd4eab8ef",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-i.png"
+  },
+  "pokemon/normal/30026": {
+   "path": "pokemon/normal/30026.png",
+   "bytes": 77510,
+   "sha256": "bb0224cf17aa07369d3d1d4a9b54fa9f9f48820590596b662ab8f4648f50a9ae",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-j.png"
+  },
+  "pokemon/normal/30027": {
+   "path": "pokemon/normal/30027.png",
+   "bytes": 73274,
+   "sha256": "b317561106feaf32ad2d0e924d986c163d0ca1a29510baeb43b0940d5190a601",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-k.png"
+  },
+  "pokemon/normal/30028": {
+   "path": "pokemon/normal/30028.png",
+   "bytes": 72828,
+   "sha256": "40dc436e5e5b4f86d622a81f86c05a725d8d80332edba189b45263dafee60839",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-l.png"
+  },
+  "pokemon/normal/30029": {
+   "path": "pokemon/normal/30029.png",
+   "bytes": 123726,
+   "sha256": "fc22e24f2a4c9f3f984e9be5c679a8d471b958b96ef192edeb2eebe4d4338650",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-m.png"
+  },
+  "pokemon/normal/30030": {
+   "path": "pokemon/normal/30030.png",
+   "bytes": 110219,
+   "sha256": "d2b8c7e53c72f8f88db46cc2ab385d139224b63d3d6d395415596a8839e92f6d",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-n.png"
+  },
+  "pokemon/normal/30031": {
+   "path": "pokemon/normal/30031.png",
+   "bytes": 126894,
+   "sha256": "85a866f007fa14457cbbb35ebab2e644347908f70d668c48da2e5f40684ffbec",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-o.png"
+  },
+  "pokemon/normal/30032": {
+   "path": "pokemon/normal/30032.png",
+   "bytes": 73948,
+   "sha256": "c1c5c61e433597c06671a9c4da03be73f82e5b2aee16cd348985c6221c4e4040",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-p.png"
+  },
+  "pokemon/normal/30033": {
+   "path": "pokemon/normal/30033.png",
+   "bytes": 90251,
+   "sha256": "ff45887f0a8a80646ba8865ea106c8ccb0d31d3bcc4b5c227c0e639559d6ecf7",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-q.png"
+  },
+  "pokemon/normal/30034": {
+   "path": "pokemon/normal/30034.png",
+   "bytes": 82451,
+   "sha256": "e54ca2137194cc98c6f1d0a21033f26c32b41bdd6ce5f35d4b1d12e9706edfb1",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-r.png"
+  },
+  "pokemon/normal/30035": {
+   "path": "pokemon/normal/30035.png",
+   "bytes": 77624,
+   "sha256": "fa615e2ec9101019073aafff0767bde9619f34be7d3af0f38e7cde19727cd9cb",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-s.png"
+  },
+  "pokemon/normal/30036": {
+   "path": "pokemon/normal/30036.png",
+   "bytes": 80157,
+   "sha256": "6440e3b97ab56d1d1453c20bdca35720b0392efb67871d3110036e54ca938b1f",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-t.png"
+  },
+  "pokemon/normal/30037": {
+   "path": "pokemon/normal/30037.png",
+   "bytes": 109831,
+   "sha256": "d264d5d62d30b98bb8d042054e0720d310aa6ad724d51dda310964e3710ded26",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-u.png"
+  },
+  "pokemon/normal/30038": {
+   "path": "pokemon/normal/30038.png",
+   "bytes": 94792,
+   "sha256": "77f5d083c900dde4e73e0b5d702bebd9df3f41b4fa317e51e75e9db7583bf8f9",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-v.png"
+  },
+  "pokemon/normal/30039": {
+   "path": "pokemon/normal/30039.png",
+   "bytes": 95659,
+   "sha256": "a5413cc3f936f2133ccc917b4c3c18e4373c26bcc19a6368d8d12939261a0e47",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-w.png"
+  },
+  "pokemon/normal/30040": {
+   "path": "pokemon/normal/30040.png",
+   "bytes": 110856,
+   "sha256": "38d6780fabce4b71816d3582b440203d7e66aebbfb34052eae616b45d6dec065",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-x.png"
+  },
+  "pokemon/normal/30041": {
+   "path": "pokemon/normal/30041.png",
+   "bytes": 79098,
+   "sha256": "d73323f054b3327e768e097021f8ee9ff7e0cad00c68280a7b06f59d6334ad1a",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-y.png"
+  },
+  "pokemon/normal/30042": {
+   "path": "pokemon/normal/30042.png",
+   "bytes": 78182,
+   "sha256": "9d969d98ed68a040d9c7c744b6fc6f25443d33ad7f99173b80e7e3b519262759",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-z.png"
+  },
+  "pokemon/normal/30043": {
+   "path": "pokemon/normal/30043.png",
+   "bytes": 62907,
+   "sha256": "bccad7e5c65e3661825ff7f0e3ea05ec65118a82c50ff44fd7b6cbfa51f7f781",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-exclamation.png"
+  },
+  "pokemon/normal/30044": {
+   "path": "pokemon/normal/30044.png",
+   "bytes": 69279,
+   "sha256": "c852f7cd2e9083a47e6d92fb1cdfd4869e36411d2ceadefa0e37c247f95db74d",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/201-question.png"
+  },
   "pokemon/normal/301": {
    "path": "pokemon/normal/301.png",
    "bytes": 137345,
@@ -75109,6 +75271,12 @@
    "sha256": "260c6b6f23492e679864dd81f392b8e0ac458d62ff66808f2badd6a3f21e80ea",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10024.png"
   },
+  "pokemon/shiny/10025": {
+   "path": "pokemon/shiny/10025.png",
+   "bytes": 134604,
+   "sha256": "fb9944b899556e1ca83608dc3175340e80196a3614729d3ae27f02aa773c9128",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10025.png"
+  },
   "pokemon/shiny/10026": {
    "path": "pokemon/shiny/10026.png",
    "bytes": 175264,
@@ -75883,11 +76051,23 @@
    "sha256": "3c25e2406b5f8dd6f1da35878d14f1be66d561145e3d30fcfaa5d5a443ed8d2d",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10142.png"
   },
+  "pokemon/shiny/10143": {
+   "path": "pokemon/shiny/10143.png",
+   "bytes": 90438,
+   "sha256": "93d85c580f29792ca2e5213ebba87096b78cc4109b09f5fcf124c7f02ca1bead",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10143.png"
+  },
   "pokemon/shiny/10144": {
    "path": "pokemon/shiny/10144.png",
    "bytes": 77281,
    "sha256": "af5de828f57af5e4a31778f1f796a651a98769efc0333de54e341e6b46d6c923",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10144.png"
+  },
+  "pokemon/shiny/10145": {
+   "path": "pokemon/shiny/10145.png",
+   "bytes": 128160,
+   "sha256": "46a91eda1f34d3f6077683683f43867e12866d387a67d1b3f9d07a5913680330",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10145.png"
   },
   "pokemon/shiny/10146": {
    "path": "pokemon/shiny/10146.png",
@@ -75900,6 +76080,12 @@
    "bytes": 142642,
    "sha256": "de0a8e78afcd84e7675dfa1c4afa9d78625554042a78e6de6c020eff392a4a2c",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10147.png"
+  },
+  "pokemon/shiny/10148": {
+   "path": "pokemon/shiny/10148.png",
+   "bytes": 92138,
+   "sha256": "9e84de6d94e1c5bcc0ff70fae0a1ca192fce8adfc78142c7903ec7d4fd5224c6",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10148.png"
   },
   "pokemon/shiny/10149": {
    "path": "pokemon/shiny/10149.png",
@@ -76170,6 +76356,12 @@
    "bytes": 129259,
    "sha256": "d4563f3eb8b2503c0cd644c8a78c88e8e03844afeeccf6d5a9d7e9feedf4c310",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10191.png"
+  },
+  "pokemon/shiny/10192": {
+   "path": "pokemon/shiny/10192.png",
+   "bytes": 142699,
+   "sha256": "0f126de57798f93e9b07e4aa855a76b831698ffe57cf24915e9d4762435e23b3",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10192.png"
   },
   "pokemon/shiny/10193": {
    "path": "pokemon/shiny/10193.png",
@@ -76585,11 +76777,23 @@
    "sha256": "43a7f0752edfa5068f33f92963bf99d0e110565cddedb5d3a05e36f287be1683",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10254.png"
   },
+  "pokemon/shiny/10255": {
+   "path": "pokemon/shiny/10255.png",
+   "bytes": 155689,
+   "sha256": "8059da8c25c4091140fe9f72616a5bb18b3cbfb5b0a877fb9e01526c44e4367f",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10255.png"
+  },
   "pokemon/shiny/10256": {
    "path": "pokemon/shiny/10256.png",
    "bytes": 108567,
    "sha256": "79b4150d1f0ec4f61e60f4b3c60f2908039bd1e4c8dc626f5582d2dedc629895",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10256.png"
+  },
+  "pokemon/shiny/10257": {
+   "path": "pokemon/shiny/10257.png",
+   "bytes": 105234,
+   "sha256": "1eefec13014701b01d51f2a2f545a7827b893f1b04d8dc216a5610cc03e68cec",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10257.png"
   },
   "pokemon/shiny/10258": {
    "path": "pokemon/shiny/10258.png",
@@ -76656,6 +76860,12 @@
    "bytes": 203001,
    "sha256": "610c5c1275902103e1eba1652283cca4b2146f320c9978c4cba0ea239029cbe9",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10276.png"
+  },
+  "pokemon/shiny/10277": {
+   "path": "pokemon/shiny/10277.png",
+   "bytes": 255555,
+   "sha256": "b75a0f0b5290c0ac531dd7bca52e21d3056de9bdb3451e631e2c0513f4b77901",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10277.png"
   },
   "pokemon/shiny/10278": {
    "path": "pokemon/shiny/10278.png",
@@ -76849,6 +77059,12 @@
    "sha256": "903c1947589859a22b29db5548a710dbce11e2ef19f6b780c37330ac2c0f872d",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10308.png"
   },
+  "pokemon/shiny/10309": {
+   "path": "pokemon/shiny/10309.png",
+   "bytes": 108256,
+   "sha256": "e53c6e8846b59d84809da7fdb82a648ad2a07333dc1002dbf6a56e76efd848b6",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10309.png"
+  },
   "pokemon/shiny/10310": {
    "path": "pokemon/shiny/10310.png",
    "bytes": 170752,
@@ -76896,6 +77112,12 @@
    "bytes": 165308,
    "sha256": "d01e9336685fa4246dd4f852e21725deed5035c699a3f12709b19ffce638fb33",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/10317.png"
+  },
+  "pokemon/shiny/10318": {
+   "path": "pokemon/shiny/10318.png",
+   "bytes": 135323,
+   "sha256": "23db4a84bfc587d1880f950749ac65d7fb3d725db5b1dc726c40cf83cfc495ed",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/10318.png"
   },
   "pokemon/shiny/10319": {
    "path": "pokemon/shiny/10319.png",
@@ -78354,6 +78576,270 @@
    "bytes": 129292,
    "sha256": "e3849f28422949d9f29d4ce7ab1f5d2ab78ec952d81275171548b1b1f4dd3057",
    "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/300.png"
+  },
+  "pokemon/shiny/30001": {
+   "path": "pokemon/shiny/30001.png",
+   "bytes": 119119,
+   "sha256": "ff642bb1c0821b026eaf58dbb25f76c2e24514a790b873180ee551e4452a081a",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-fire.png"
+  },
+  "pokemon/shiny/30002": {
+   "path": "pokemon/shiny/30002.png",
+   "bytes": 120963,
+   "sha256": "7b032fb34a6b4a9c9b0be20d73877ce454d554f70d230d9c4828c3990b1c54b5",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-water.png"
+  },
+  "pokemon/shiny/30003": {
+   "path": "pokemon/shiny/30003.png",
+   "bytes": 120463,
+   "sha256": "4a9a71784c6c0c07717f213f0c7d2e4277bf9a960307652d3cfd244dd16a4bf1",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-electric.png"
+  },
+  "pokemon/shiny/30004": {
+   "path": "pokemon/shiny/30004.png",
+   "bytes": 118342,
+   "sha256": "0e02c6423272681b05e8d26db6d0097568c5035b111acec768cf02db74718d79",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-grass.png"
+  },
+  "pokemon/shiny/30005": {
+   "path": "pokemon/shiny/30005.png",
+   "bytes": 119819,
+   "sha256": "b91746a1b1afb8c3e80f8fff93705f406d93de7865f9694a5dd44f40c2f5fb70",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-ice.png"
+  },
+  "pokemon/shiny/30006": {
+   "path": "pokemon/shiny/30006.png",
+   "bytes": 118651,
+   "sha256": "facdabcf18135da9838913361928ab8fbb0653fc12e6345e4a8c700d7cb3c5e6",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-fighting.png"
+  },
+  "pokemon/shiny/30007": {
+   "path": "pokemon/shiny/30007.png",
+   "bytes": 120481,
+   "sha256": "145ba7e7572b9f01e972942807687ff2c7c3b88d3dc4182e3bbf166b2319ca4d",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-poison.png"
+  },
+  "pokemon/shiny/30008": {
+   "path": "pokemon/shiny/30008.png",
+   "bytes": 119878,
+   "sha256": "52b2af64e649c9b46b4c39cc6ce1f8533b6a3eb329143b34d06a8621247b76cc",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-ground.png"
+  },
+  "pokemon/shiny/30009": {
+   "path": "pokemon/shiny/30009.png",
+   "bytes": 119089,
+   "sha256": "2b3bb93988e257c91a68277b25be81dbc7637268f3e502de5b64e938b18fc0fb",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-flying.png"
+  },
+  "pokemon/shiny/30010": {
+   "path": "pokemon/shiny/30010.png",
+   "bytes": 120295,
+   "sha256": "5ceb4d515c66555dd2ecb870968f96e75343f0cdb826987c1f5df363124a1a3f",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-psychic.png"
+  },
+  "pokemon/shiny/30011": {
+   "path": "pokemon/shiny/30011.png",
+   "bytes": 120371,
+   "sha256": "666413d72a031a43229f1901772e4269720077915084de6e3dec85e50a8da742",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-bug.png"
+  },
+  "pokemon/shiny/30012": {
+   "path": "pokemon/shiny/30012.png",
+   "bytes": 120024,
+   "sha256": "ce58336fbb1140cd4d4c10186b4f6ee45c5e2fe6895c200fd814f350576dc8a7",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-rock.png"
+  },
+  "pokemon/shiny/30013": {
+   "path": "pokemon/shiny/30013.png",
+   "bytes": 119919,
+   "sha256": "124d82f1cdb7fddf1eee7ee85418c25f4a829220eea3c0e2c650640dae742d24",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-ghost.png"
+  },
+  "pokemon/shiny/30014": {
+   "path": "pokemon/shiny/30014.png",
+   "bytes": 120623,
+   "sha256": "5ce210f5392e8dad27dbdb9c3633e236815112778a91014fad69293e176c62f4",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-dragon.png"
+  },
+  "pokemon/shiny/30015": {
+   "path": "pokemon/shiny/30015.png",
+   "bytes": 113851,
+   "sha256": "925fa0fd8089050e66395c9d637cf57b25be391d181c9e3c6eb5a85d4f9c33d2",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-dark.png"
+  },
+  "pokemon/shiny/30016": {
+   "path": "pokemon/shiny/30016.png",
+   "bytes": 120076,
+   "sha256": "ca470017616eb433a3b80a68425bdffff014a58be3dbf8214c4713dca2f37578",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-steel.png"
+  },
+  "pokemon/shiny/30017": {
+   "path": "pokemon/shiny/30017.png",
+   "bytes": 119193,
+   "sha256": "91e024fbbbbaa9bd7267d4377930f570b5f8d8beeaff08fba3d2ebcbc49e4d06",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/773-fairy.png"
+  },
+  "pokemon/shiny/30018": {
+   "path": "pokemon/shiny/30018.png",
+   "bytes": 98756,
+   "sha256": "a69128dc31ddb4206f2658970c0d5e37546df0ff8e02179ac0f7148ee1be224a",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-b.png"
+  },
+  "pokemon/shiny/30019": {
+   "path": "pokemon/shiny/30019.png",
+   "bytes": 136630,
+   "sha256": "65cbbb9f6a664007625c965cd4efabff8a27a1bff527b85f915eb845e2719e8a",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-c.png"
+  },
+  "pokemon/shiny/30020": {
+   "path": "pokemon/shiny/30020.png",
+   "bytes": 118733,
+   "sha256": "6d863dc5d1dbb720aa32cca02f0463ab2a13ca8308951b334224f1154c9a6065",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-d.png"
+  },
+  "pokemon/shiny/30021": {
+   "path": "pokemon/shiny/30021.png",
+   "bytes": 109877,
+   "sha256": "54358a5ac5cda8cc30171305cf5bd449839d502caeba4f4c84f86647d710bbfb",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-e.png"
+  },
+  "pokemon/shiny/30022": {
+   "path": "pokemon/shiny/30022.png",
+   "bytes": 124209,
+   "sha256": "3db78b135957c482a4d595feeedbe925793522e59635c4ffe2a7ceede2634cd8",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-f.png"
+  },
+  "pokemon/shiny/30023": {
+   "path": "pokemon/shiny/30023.png",
+   "bytes": 91125,
+   "sha256": "9e0fd2a3cbbb5d2b54a41b4dfd2a1974b6f724936ec493fdafe5301b685b5015",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-g.png"
+  },
+  "pokemon/shiny/30024": {
+   "path": "pokemon/shiny/30024.png",
+   "bytes": 164293,
+   "sha256": "101a9fe633e1a23d26ae77a4de6296a6fa4c64a437a565f346b2f686d3b697dc",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-h.png"
+  },
+  "pokemon/shiny/30025": {
+   "path": "pokemon/shiny/30025.png",
+   "bytes": 77398,
+   "sha256": "01e93c9d80c47cb8bbd1be30fe28511ad7ab077ae8d51e97456ab159e99ca074",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-i.png"
+  },
+  "pokemon/shiny/30026": {
+   "path": "pokemon/shiny/30026.png",
+   "bytes": 98797,
+   "sha256": "b79d63a2b064b396e00d475824e84502c45481ead3ae74a23dcd62000deb5031",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-j.png"
+  },
+  "pokemon/shiny/30027": {
+   "path": "pokemon/shiny/30027.png",
+   "bytes": 92527,
+   "sha256": "7b3438f275933bf9a884d7f745e52a1d54acb1dfdadaad7d0173a3c0693c6041",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-k.png"
+  },
+  "pokemon/shiny/30028": {
+   "path": "pokemon/shiny/30028.png",
+   "bytes": 93270,
+   "sha256": "7cc1e13cff835832e0c8c09d03e5bfe33f975ecfdb2d3dc9258cd71c7ed1fdb1",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-l.png"
+  },
+  "pokemon/shiny/30029": {
+   "path": "pokemon/shiny/30029.png",
+   "bytes": 159346,
+   "sha256": "5a0a284f00cf8f415775a6d69ea8382ebe61b8cd1b282caae70ccb11ffa52245",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-m.png"
+  },
+  "pokemon/shiny/30030": {
+   "path": "pokemon/shiny/30030.png",
+   "bytes": 141491,
+   "sha256": "59c137983e2868a44cbc5c23df5a20236feef27805aa002cfa80d5c2bc677a99",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-n.png"
+  },
+  "pokemon/shiny/30031": {
+   "path": "pokemon/shiny/30031.png",
+   "bytes": 160440,
+   "sha256": "7185c31cef3fbbbe77f68d2afcfb6ae64761ab78daa294147b1cef11ef14425b",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-o.png"
+  },
+  "pokemon/shiny/30032": {
+   "path": "pokemon/shiny/30032.png",
+   "bytes": 94672,
+   "sha256": "f831b718c50a14e4eb2775d3398d9c23d94b508832add849fb32e18cc2737a6b",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-p.png"
+  },
+  "pokemon/shiny/30033": {
+   "path": "pokemon/shiny/30033.png",
+   "bytes": 116930,
+   "sha256": "4dfcbc0e4292297b5beb576e0aa12043478779295803b2247d39f5a17bbee60c",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-q.png"
+  },
+  "pokemon/shiny/30034": {
+   "path": "pokemon/shiny/30034.png",
+   "bytes": 105819,
+   "sha256": "82d643e4d7a2df5f22f1f888da180556c67fc2cf371470792d8499f9629ea485",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-r.png"
+  },
+  "pokemon/shiny/30035": {
+   "path": "pokemon/shiny/30035.png",
+   "bytes": 96213,
+   "sha256": "1a9be3019015340af7fcf982235045ff5ff4abbddd43ed4aa43f2f592784fcf1",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-s.png"
+  },
+  "pokemon/shiny/30036": {
+   "path": "pokemon/shiny/30036.png",
+   "bytes": 104708,
+   "sha256": "2727deca4486f6dac16c79573173b8371e93a96c25e731d3f36e3010d91819aa",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-t.png"
+  },
+  "pokemon/shiny/30037": {
+   "path": "pokemon/shiny/30037.png",
+   "bytes": 141705,
+   "sha256": "1ce7069431ac3f83848b2a1fc580bd4a2ea694e39c7d7d92008c2b0482caca90",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-u.png"
+  },
+  "pokemon/shiny/30038": {
+   "path": "pokemon/shiny/30038.png",
+   "bytes": 121255,
+   "sha256": "6f7544c506d418d6f800a02bb762e50351f53797b7f63fd4a8c72f1ea4d66a30",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-v.png"
+  },
+  "pokemon/shiny/30039": {
+   "path": "pokemon/shiny/30039.png",
+   "bytes": 125904,
+   "sha256": "8534c79235caff12890310d89edfc6ef9c1907ac83656a6b33dabc53ab5d7c51",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-w.png"
+  },
+  "pokemon/shiny/30040": {
+   "path": "pokemon/shiny/30040.png",
+   "bytes": 149368,
+   "sha256": "bb0dc79290b679d96ce508d154a0a07ed0406a11ca37a78effd559d8fab3901d",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-x.png"
+  },
+  "pokemon/shiny/30041": {
+   "path": "pokemon/shiny/30041.png",
+   "bytes": 101039,
+   "sha256": "6e9818a1a161fdb70b66798f65aa4562f33936f9482f62feb9f253f8f4ec7144",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-y.png"
+  },
+  "pokemon/shiny/30042": {
+   "path": "pokemon/shiny/30042.png",
+   "bytes": 100068,
+   "sha256": "1ca14d1d448bef379265d638843a9c3416c48b053b373ba51295e0e15336319d",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-z.png"
+  },
+  "pokemon/shiny/30043": {
+   "path": "pokemon/shiny/30043.png",
+   "bytes": 82077,
+   "sha256": "708a36a3941be37181a0e3dfe42fe906ab02a8b31a24de29feb8b8062467c442",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-exclamation.png"
+  },
+  "pokemon/shiny/30044": {
+   "path": "pokemon/shiny/30044.png",
+   "bytes": 92613,
+   "sha256": "dc4bf3f806e4cf377fa38381737a649d72691f47f0d4d669cf08e2175cf6acc4",
+   "source": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/201-question.png"
   },
   "pokemon/shiny/301": {
    "path": "pokemon/shiny/301.png",
