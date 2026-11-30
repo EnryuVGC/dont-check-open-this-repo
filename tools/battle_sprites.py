@@ -14,6 +14,8 @@ downloaded again, so re-running only fetches what is missing.
 
 Usage: python3 tools/battle_sprites.py <pokemon-showdown checkout> <bot pokedex.json>
 """
+from __future__ import annotations
+
 import json
 import os
 import subprocess
