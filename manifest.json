@@ -86791,6 +86791,12 @@
    "sha256": "c3a1b48a19b4403260fd275a994ca158dd2a5bd441a96c8d45f18740effe1b36",
    "source": "https://t.me/HeXaAssets/173"
   },
+  "ui/battle-start": {
+   "path": "ui/battle-start.jpg",
+   "bytes": 160270,
+   "sha256": "85cd2cbf199f208ec910c61d3add5589122f3764a5a5c4843995f37f568e6ee0",
+   "source": ""
+  },
   "ui/champion-reward": {
    "path": "ui/champion-reward.jpg",
    "bytes": 284078,
