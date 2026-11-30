@@ -409,6 +409,138 @@
    "sha256": "75980183fff71fcf1c2462b8544f2b8f7bc97f49c628f865ba7530f75d8beeea",
    "source": "https://play.pokemonshowdown.com/fx/bg-volcanocave.png"
   },
+  "battle/platforms/cave/far": {
+   "path": "battle/platforms/cave/far.png",
+   "bytes": 1741,
+   "sha256": "9ccac1ce161ea848049fdcff6a9a36fe72d1e6c9bae3f506f3b2123b9037b005",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/cave/near": {
+   "path": "battle/platforms/cave/near.png",
+   "bytes": 1615,
+   "sha256": "5bdfee90166ac783543aef62bb07540c944e9cd316240632ad925821089a8650",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/grass/far": {
+   "path": "battle/platforms/grass/far.png",
+   "bytes": 1462,
+   "sha256": "bb1c1db5be89145ad25a408ac10b6c39ceb50254791f2c26acbc127f7793decf",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/grass/near": {
+   "path": "battle/platforms/grass/near.png",
+   "bytes": 1741,
+   "sha256": "adc052f306a04b7da0fab1e392763fc9306bed4ba08a3b3bfa8bde24a439c9b2",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/ice/far": {
+   "path": "battle/platforms/ice/far.png",
+   "bytes": 1038,
+   "sha256": "ea736faa94d62f8d35cb69501c2b438a1ddc3c878f4e90f6d540ba6916e43037",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/ice/near": {
+   "path": "battle/platforms/ice/near.png",
+   "bytes": 929,
+   "sha256": "32b3aec990aaa0e4991cdaa3f26fde569b31b26aa96d7d404a733ca42ab9a75f",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/indoor/far": {
+   "path": "battle/platforms/indoor/far.png",
+   "bytes": 640,
+   "sha256": "ac9f24516ae496b9ff27da873956f6620231fa2b12d39d40d4fce6bc5ce0e9c0",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/indoor/near": {
+   "path": "battle/platforms/indoor/near.png",
+   "bytes": 570,
+   "sha256": "47d2e6f5099364f7dad58e58a0bf9607bd6591f8c054a0e82ae1d4f364539c85",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/mud/far": {
+   "path": "battle/platforms/mud/far.png",
+   "bytes": 822,
+   "sha256": "2b0e62654d07351ac8e5d8f06e7f452d1a589d77e02d57a8b98a6ec85097c404",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/mud/near": {
+   "path": "battle/platforms/mud/near.png",
+   "bytes": 715,
+   "sha256": "fd8c81e6063ecb6dd6a8038dc91f747519edacefc16defe9cfc88746dabb765d",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/path/far": {
+   "path": "battle/platforms/path/far.png",
+   "bytes": 1088,
+   "sha256": "c41e03264e8a9803eb8ef560e55bc5c4ee7d3a0bd6abdee5907b62b807339cf3",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/path/near": {
+   "path": "battle/platforms/path/near.png",
+   "bytes": 1086,
+   "sha256": "aa9dd63c77e81f52ab2d5c3c0f4fb59ebded90b91886a64ad0a9164d434dd684",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/rocky/far": {
+   "path": "battle/platforms/rocky/far.png",
+   "bytes": 1425,
+   "sha256": "2dea512a37e4e505f4fbef19b32f284deb48bbeb7c7f13a3f37994cf9f3a8e42",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/rocky/near": {
+   "path": "battle/platforms/rocky/near.png",
+   "bytes": 1428,
+   "sha256": "0f4e93e1eb8cc644b18fc00c3ec254950840d13f5fa47f58ecfde1f69b57fec2",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/sand/far": {
+   "path": "battle/platforms/sand/far.png",
+   "bytes": 770,
+   "sha256": "0a92030277a0d0ecacbc2825e8f7fb3cd5f75021768d2c8ea3c2eb64848b07a0",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/sand/near": {
+   "path": "battle/platforms/sand/near.png",
+   "bytes": 718,
+   "sha256": "866834c1e68c5381a5d7aa30a15d9627f7701fb866bfdfa644812c765cc45455",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/snow/far": {
+   "path": "battle/platforms/snow/far.png",
+   "bytes": 931,
+   "sha256": "bd634b7ff1ddc085acd65c1cec7222af5ad2d02c4bf0f3d5d299a6db15987856",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/snow/near": {
+   "path": "battle/platforms/snow/near.png",
+   "bytes": 772,
+   "sha256": "68c2175c9676e534e7f5a8d1afd4e3e03bdb569f22224dc11d46e945d2be9725",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/water/far": {
+   "path": "battle/platforms/water/far.png",
+   "bytes": 859,
+   "sha256": "50a5f7ab5e23c40793e62304d5aef4295e8106c6731494760212d48239840ca6",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/water/near": {
+   "path": "battle/platforms/water/near.png",
+   "bytes": 819,
+   "sha256": "9f5719d0fcb40bab4f8748c15d6910f2fbedd16982004ecc8c0a8d9c4be4129a",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/wet-path/far": {
+   "path": "battle/platforms/wet-path/far.png",
+   "bytes": 1165,
+   "sha256": "a1b4a1574e3179f6c4fc9d3bfc7e9efbba9ba6d704411e7ecb7b9f2312a01d7d",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
+  "battle/platforms/wet-path/near": {
+   "path": "battle/platforms/wet-path/near.png",
+   "bytes": 1175,
+   "sha256": "5ec2f5acca6b794d5773970639a1b6cdd42aad9a0a42c38078433f9dcc079146",
+   "source": "Pokémon Platinum battle bases sheet, ripped by Sunday-Doneko (The Spriters Resource, ds_dsi/pokemonplatinum/asset/18502)"
+  },
   "battle/sprites/back-shiny/1": {
    "path": "battle/sprites/back-shiny/1.png",
    "bytes": 399,
