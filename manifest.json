@@ -87517,6 +87517,12 @@
    "sha256": "dfe9e6933aa1618948ab14ac633d2e2d224f5b92f56aadc8e7688d2b7eb05af1",
    "source": "https://t.me/EclipseSpecialPokemons/584"
   },
+  "trainers/ethan": {
+   "path": "trainers/ethan.png",
+   "bytes": 1415506,
+   "sha256": "f9df85c3b82ab098e901135c6fb5a78ce84ccd4604baa28180827b3c8f3fe5c6",
+   "source": "Ethan (Gold) portrait supplied by the bot owner"
+  },
   "ui/arrest": {
    "path": "ui/arrest.jpg",
    "bytes": 149251,
