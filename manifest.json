@@ -87759,9 +87759,9 @@
   },
   "ui/welcome": {
    "path": "ui/welcome.jpg",
-   "bytes": 13435,
-   "sha256": "aed205fc30640ee3950afc2c6c987c786fd39b79f3b971d36b812cf48644d869",
-   "source": "https://t.me/HeXaAssets/172"
+   "bytes": 312333,
+   "sha256": "1ea98b567bb83942ecb977622e56e2b41838824150def67da7f794fd0112757b",
+   "source": "Welcome art for /start supplied by the bot owner (fan art, artist signature kept)"
   }
  },
  "legacy": {
