@@ -87535,6 +87535,12 @@
    "sha256": "165101d9a50e6d955f7a51c81fb98d1f29b7d4d7a7a6d13a5cd845e57c2d2ac7",
    "source": "Hilda portrait supplied by the bot owner, white background replaced with off-white (drawn brush strokes kept)"
   },
+  "trainers/kris": {
+   "path": "trainers/kris.png",
+   "bytes": 709784,
+   "sha256": "41d4e0df560aecc35ae2ca205653487c3205163c564731588207800449cdf26f",
+   "source": "Kris portrait supplied by the bot owner, pale background replaced with off-white"
+  },
   "trainers/nate": {
    "path": "trainers/nate.png",
    "bytes": 532794,
