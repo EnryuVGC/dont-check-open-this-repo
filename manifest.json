@@ -87525,9 +87525,9 @@
   },
   "trainers/hilbert": {
    "path": "trainers/hilbert.png",
-   "bytes": 786498,
-   "sha256": "2cdf625617f675a81d607c8879f9a6859e6bbc43d612f78df10535d6be96350c",
-   "source": "Hilbert portrait supplied by the bot owner, white background replaced with off-white"
+   "bytes": 422948,
+   "sha256": "083b386665b1f5825211dce5db3c67e48781bfccf2b0d3dc009b282d7cbb31f9",
+   "source": "Hilbert portrait supplied by the bot owner, white and grey background replaced with off-white"
   },
   "trainers/hilda": {
    "path": "trainers/hilda.png",
