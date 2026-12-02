@@ -87541,6 +87541,12 @@
    "sha256": "af15bf2a2b7f3c88b56861eb83cb9c65ac31841658ee018e52ecb64db161f181",
    "source": "Nate portrait supplied by the bot owner, white background replaced with off-white"
   },
+  "trainers/rosa": {
+   "path": "trainers/rosa.png",
+   "bytes": 402005,
+   "sha256": "91c13077ab96b60573267d530583d500bc87d03d6a370aa21991d0241a311a26",
+   "source": "Rosa portrait supplied by the bot owner, white background replaced with off-white"
+  },
   "trainers/steven": {
    "path": "trainers/steven.png",
    "bytes": 176573,
