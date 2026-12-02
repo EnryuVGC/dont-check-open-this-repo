@@ -38,7 +38,7 @@ To change an image, publish a new tag and point the bot at it.
 | `raids/` | World raid bosses | `raids/<boss>` |
 | `events/` | Event-specific art | `events/<event>/<name>` |
 | `ui/` | Menus, banners and screens (`ui/gyms/`, `ui/league/`, `ui/banners/`, `ui/tutor-drop/`, ...) | `ui/...` |
-| `trainers/` | Trainer profile pictures for the trainer card, by character (`ethan`, `steven`), on a plain off-white background | `trainers/<name>` |
+| `trainers/` | Trainer profile pictures for the trainer card, by character (`ethan`, `nate`, `steven`), on a plain off-white background | `trainers/<name>` |
 | `icons/pokemon/` | Small 64×64 menu icons for every Pokédex entry, including forms, megas and G-Max (first frame of the pokeemerald-expansion icon, doubled) | `icons/pokemon/<id>` |
 
 `<id>` is the bot's Pokédex or form id (`25`, `10034`), never zero-padded.

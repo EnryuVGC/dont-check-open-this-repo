@@ -87523,6 +87523,12 @@
    "sha256": "f9df85c3b82ab098e901135c6fb5a78ce84ccd4604baa28180827b3c8f3fe5c6",
    "source": "Ethan (Gold) portrait supplied by the bot owner"
   },
+  "trainers/nate": {
+   "path": "trainers/nate.png",
+   "bytes": 532794,
+   "sha256": "af15bf2a2b7f3c88b56861eb83cb9c65ac31841658ee018e52ecb64db161f181",
+   "source": "Nate portrait supplied by the bot owner, white background replaced with off-white"
+  },
   "trainers/steven": {
    "path": "trainers/steven.png",
    "bytes": 176573,
