@@ -87789,9 +87789,9 @@
   },
   "ui/welcome": {
    "path": "ui/welcome.jpg",
-   "bytes": 312333,
-   "sha256": "1ea98b567bb83942ecb977622e56e2b41838824150def67da7f794fd0112757b",
-   "source": "Welcome art for /start supplied by the bot owner (fan art, artist signature kept)"
+   "bytes": 157768,
+   "sha256": "d68942fbe12a7edc707efb95072fdabdcce6662ac8ddceb1d0eb8dc4744ea586",
+   "source": "Hoenn sea welcome art for /start supplied by the bot owner (fan art)"
   }
  },
  "legacy": {
