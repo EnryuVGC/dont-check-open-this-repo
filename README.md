@@ -49,6 +49,7 @@ To change an image, publish a new tag and point the bot at it.
 - Files keep their original bytes. Nothing is re-encoded or compressed; the format is whatever the source was (`.png` or `.jpg`).
 - Every file is listed in `manifest.json`, and every manifest entry has a file.
 - No file over 20 MB.
+- Pokémon artwork (every `pokemon/` folder except `home/`) is 1024×1024. `tools/upscale.py` brings any other size there: it pads non-square art to a square, upscales smaller art with Real-ESRGAN and shrinks larger art.
 
 ## manifest.json
 
