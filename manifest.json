@@ -38983,11 +38983,101 @@
    "sha256": "d43b4d5d2884cbe69a3f0f96df9a3841a0bbe1359cc17ee2ba9df8f1064c3b0f",
    "source": "gamedata/templates/halloween.png"
   },
+  "events/legend-feather/intro": {
+   "path": "events/legend-feather/intro.jpg",
+   "bytes": 33969,
+   "sha256": "c6dc4e6cfd4815489576be672f219317af2e49e1f5c9fde854d59e446a4d8c98",
+   "source": "https://t.me/HeXaAssets/578"
+  },
+  "events/legend-feather/rainbow-wing": {
+   "path": "events/legend-feather/rainbow-wing.jpg",
+   "bytes": 62368,
+   "sha256": "465bbb8a2128082584b6c3c11f3e019ee9df806b69f9e97b8c5df458b55f75ec",
+   "source": "https://t.me/HeXaAssets/577"
+  },
+  "events/legend-feather/silver-wing": {
+   "path": "events/legend-feather/silver-wing.jpg",
+   "bytes": 39534,
+   "sha256": "d1bf5d8b4a8ce3e024c2ff7df1dffd3753cde1baa01fedb2e016515dd15b0632",
+   "source": "https://t.me/HeXaAssets/576"
+  },
   "events/misty/misty": {
    "path": "events/misty/misty.jpg",
    "bytes": 167186,
    "sha256": "408bd78a1d60af11d421d22cb4aeba80c1f01cb50866af7c735282ab17696de0",
    "source": "https://t.me/HeXaAssets/579"
+  },
+  "events/vampire-castle/armory": {
+   "path": "events/vampire-castle/armory.jpg",
+   "bytes": 77240,
+   "sha256": "e642965d7f4017033bd7cdaeb5db9552383ee33c39d553622a7aeff36cf8ca3c",
+   "source": "https://t.me/HeXaAssets/599"
+  },
+  "events/vampire-castle/ballroom": {
+   "path": "events/vampire-castle/ballroom.jpg",
+   "bytes": 80542,
+   "sha256": "070aafb661c260d0d60422cdd0f79a704eb9cc385987145d63df7001d99a8eb5",
+   "source": "https://t.me/HeXaAssets/597"
+  },
+  "events/vampire-castle/belfry": {
+   "path": "events/vampire-castle/belfry.jpg",
+   "bytes": 92915,
+   "sha256": "b25fcb6468d02f1da9031cccdbd91b6c98b54ac0007e586fdd890699121a663e",
+   "source": "https://t.me/HeXaAssets/600"
+  },
+  "events/vampire-castle/crypt": {
+   "path": "events/vampire-castle/crypt.jpg",
+   "bytes": 81846,
+   "sha256": "1ca1038e27d8cc4fa4198d5c15cf21985729fc6b5c6fc684e6127da30ab7a034",
+   "source": "https://t.me/HeXaAssets/607"
+  },
+  "events/vampire-castle/dungeon": {
+   "path": "events/vampire-castle/dungeon.jpg",
+   "bytes": 76146,
+   "sha256": "98fa70def32caf0af2bf2aba716e3c133d38d99c0eeb8eb4de8884b7fe0d0721",
+   "source": "https://t.me/HeXaAssets/601"
+  },
+  "events/vampire-castle/gate": {
+   "path": "events/vampire-castle/gate.jpg",
+   "bytes": 69108,
+   "sha256": "209b0ce4c3e3da999531d7a5ef132cd07c2565b93bf4611150b05e9655ea7899",
+   "source": "https://t.me/HeXaAssets/596"
+  },
+  "events/vampire-castle/library": {
+   "path": "events/vampire-castle/library.jpg",
+   "bytes": 85135,
+   "sha256": "9e15a598a784d2fdacb435224184beb3d437f42a8eaad85d299fbb5c82c7a2e6",
+   "source": "https://t.me/HeXaAssets/598"
+  },
+  "events/vampire-castle/moat": {
+   "path": "events/vampire-castle/moat.jpg",
+   "bytes": 91473,
+   "sha256": "6e1dd21a0eb4c38fde7dc95e85649740cf59766bc5ed4c7a5f50d4e95857ec60",
+   "source": "https://t.me/HeXaAssets/602"
+  },
+  "events/vampire-castle/pumpkin": {
+   "path": "events/vampire-castle/pumpkin.jpg",
+   "bytes": 94099,
+   "sha256": "3482b8eff71294f9ed643a52304a237862dd7ea4e39f336b02420a2c32e5db7d",
+   "source": "https://t.me/HeXaAssets/603"
+  },
+  "events/vampire-castle/throne": {
+   "path": "events/vampire-castle/throne.jpg",
+   "bytes": 59497,
+   "sha256": "5e5b7a2dfbc81d73f8ba780b49532a47353f6ae00180af267ae32f947874624f",
+   "source": "https://t.me/HeXaAssets/605"
+  },
+  "events/vampire-castle/vault": {
+   "path": "events/vampire-castle/vault.jpg",
+   "bytes": 104181,
+   "sha256": "c162a38ee24f3f64d2b4c6962760abe033c15319a960fd859a1752b5b9c114a6",
+   "source": "https://t.me/HeXaAssets/604"
+  },
+  "events/vampire-castle/visit": {
+   "path": "events/vampire-castle/visit.jpg",
+   "bytes": 115151,
+   "sha256": "3f690492386018cf353f54a9503ea55852515bbeb212c40618633e562007798e",
+   "source": "https://t.me/HeXaAssets/614"
   },
   "guess/1": {
    "path": "guess/1.jpg",
@@ -91987,6 +92077,9 @@
   "https://t.me/HeXaAssets/555": "ui/tutor-drop/17",
   "https://t.me/HeXaAssets/556": "pokemon/normal/krookodile-ash",
   "https://t.me/HeXaAssets/557": "pokemon/shiny/krookodile-ash",
+  "https://t.me/HeXaAssets/576": "events/legend-feather/silver-wing",
+  "https://t.me/HeXaAssets/577": "events/legend-feather/rainbow-wing",
+  "https://t.me/HeXaAssets/578": "events/legend-feather/intro",
   "https://t.me/HeXaAssets/579": "events/misty/misty",
   "https://t.me/HeXaAssets/580": "ui/gyms/unova",
   "https://t.me/HeXaAssets/581": "gyms/unova/cress",
@@ -92002,10 +92095,22 @@
   "https://t.me/HeXaAssets/592": "gyms/unova/roxie",
   "https://t.me/HeXaAssets/593": "gyms/unova/marlon",
   "https://t.me/HeXaAssets/594": "gyms/unova/drayden",
+  "https://t.me/HeXaAssets/596": "events/vampire-castle/gate",
+  "https://t.me/HeXaAssets/597": "events/vampire-castle/ballroom",
+  "https://t.me/HeXaAssets/598": "events/vampire-castle/library",
+  "https://t.me/HeXaAssets/599": "events/vampire-castle/armory",
+  "https://t.me/HeXaAssets/600": "events/vampire-castle/belfry",
+  "https://t.me/HeXaAssets/601": "events/vampire-castle/dungeon",
+  "https://t.me/HeXaAssets/602": "events/vampire-castle/moat",
+  "https://t.me/HeXaAssets/603": "events/vampire-castle/pumpkin",
+  "https://t.me/HeXaAssets/604": "events/vampire-castle/vault",
+  "https://t.me/HeXaAssets/605": "events/vampire-castle/throne",
+  "https://t.me/HeXaAssets/607": "events/vampire-castle/crypt",
   "https://t.me/HeXaAssets/608": "pokemon/halloween/778",
   "https://t.me/HeXaAssets/609": "pokemon/halloween/655",
   "https://t.me/HeXaAssets/610": "pokemon/halloween/10293",
   "https://t.me/HeXaAssets/611": "pokemon/halloween/25",
+  "https://t.me/HeXaAssets/614": "events/vampire-castle/visit",
   "https://t.me/HeXaAssets/622": "raids/alucard",
   "https://t.me/HeXaAssets/624": "raids/pumpkin",
   "https://t.me/HeXaAssets/628": "pokemon/halloween/94",
