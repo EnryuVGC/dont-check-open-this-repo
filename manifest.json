@@ -58015,6 +58015,12 @@
    "sha256": "6f708fe99aa0a121a3dec12f7e9070e8aeab7fb0644f6eb8220024aa8561e7d8",
    "source": "https://t.me/EclipseSpecialPokemons/48"
   },
+  "pokemon/almian/461": {
+   "path": "pokemon/almian/461.png",
+   "bytes": 239700,
+   "sha256": "2fbf499d756940bf5605b85bff57d77c6d343e781f81f27f455ee49587f22152",
+   "source": ""
+  },
   "pokemon/almian/462": {
    "path": "pokemon/almian/462.jpg",
    "bytes": 29038,
