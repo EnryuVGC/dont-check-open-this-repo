@@ -55141,6 +55141,36 @@
    "sha256": "bfa100c8e9f2f39891ba18a11a0279043add52f23c00104e228f515251e0a436",
    "source": "https://t.me/eclipseimage/1355"
   },
+  "league/unova/caitlin": {
+   "path": "league/unova/caitlin.jpg",
+   "bytes": 43172,
+   "sha256": "b71ffbf206b96a2e308cc756af2c08ba499f6bf3a0ab018273eedfe3653aaa11",
+   "source": ""
+  },
+  "league/unova/grimsley": {
+   "path": "league/unova/grimsley.jpg",
+   "bytes": 38238,
+   "sha256": "e248a3719c5675276146aabfe836d25ae09fdc9e2250f3c459dfa28253f41c5c",
+   "source": ""
+  },
+  "league/unova/iris": {
+   "path": "league/unova/iris.jpg",
+   "bytes": 55401,
+   "sha256": "b7571b3c92ee5b44d499a6dc27237f6b0c2a06673fb41c84bec3412958b59853",
+   "source": ""
+  },
+  "league/unova/marshal": {
+   "path": "league/unova/marshal.jpg",
+   "bytes": 37846,
+   "sha256": "6eda0ceec8442c9539b2e03f8096339032d842f9b697d4837212a6fc837db77e",
+   "source": ""
+  },
+  "league/unova/shauntal": {
+   "path": "league/unova/shauntal.jpg",
+   "bytes": 19401,
+   "sha256": "70840e9f85cabe4d304911097ac1c3fa435dba47e5268fa34f2b87b6f8b26bdd",
+   "source": ""
+  },
   "pokemon/almian/1": {
    "path": "pokemon/almian/1.jpg",
    "bytes": 175408,
@@ -95214,6 +95244,12 @@
    "bytes": 82851,
    "sha256": "23bb90059b057385fe0a5b201f8d622053b063d378b53fa66d5c4b56e0ec7433",
    "source": "https://t.me/eclipseimage/1358"
+  },
+  "ui/league/unova": {
+   "path": "ui/league/unova.jpg",
+   "bytes": 79059,
+   "sha256": "02f216ceed96b162fda34e7749e737f43725555e550a2a5efa76c758bbd0ecdd",
+   "source": ""
   },
   "ui/tutor-drop/1": {
    "path": "ui/tutor-drop/1.jpg",
