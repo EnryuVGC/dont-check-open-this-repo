@@ -53973,8 +53973,8 @@
   },
   "items/mega-stones/absolite-z": {
    "path": "items/mega-stones/absolite-z.jpg",
-   "bytes": 3653,
-   "sha256": "d911923d015354802c02e96c68c0df04f85405613c4d8e9258749c7413d22996",
+   "bytes": 88030,
+   "sha256": "01df4d2da5d7e033c71142da942eed349ed1a05ca894e520d5dc4dd92172f14a",
    "source": "https://t.me/HeXaAssets/130"
   },
   "items/mega-stones/absolite": {
@@ -54027,14 +54027,14 @@
   },
   "items/mega-stones/barbaracite": {
    "path": "items/mega-stones/barbaracite.jpg",
-   "bytes": 3856,
-   "sha256": "d70a81a41b0455ced4d6886bd04fb6e70258d941094fdd4ba290d03b0f3a0893",
+   "bytes": 88569,
+   "sha256": "17ad8fafdcbda5e757322c4d175392bc0acc77fa3b418471ba11b91b813d04c3",
    "source": "https://t.me/HeXaAssets/121"
   },
   "items/mega-stones/baxcalibrite": {
    "path": "items/mega-stones/baxcalibrite.jpg",
-   "bytes": 3282,
-   "sha256": "47dee6164aef5d6483188313586611f8528fb8d1221ee94429a556ad92075204",
+   "bytes": 80781,
+   "sha256": "56c443b8bff1f5bea0d0a9c3f979df94fd9df75f8277d0e20c58f53fc3b2da83",
    "source": "https://t.me/HeXaAssets/145"
   },
   "items/mega-stones/beedrillite": {
@@ -54057,8 +54057,8 @@
   },
   "items/mega-stones/blue-orb": {
    "path": "items/mega-stones/blue-orb.jpg",
-   "bytes": 6854,
-   "sha256": "3bd164b5e2f1d3915760cf715808390e8107a76449e9e9ddc77a495afdde2f44",
+   "bytes": 99584,
+   "sha256": "9a7ce4f1657ca24c3254543c37aa840b0339a77d0a0e976886c2e8b19108c301",
    "source": "https://t.me/HeXaAssets/526"
   },
   "items/mega-stones/cameruptite": {
@@ -54069,8 +54069,8 @@
   },
   "items/mega-stones/chandelurite": {
    "path": "items/mega-stones/chandelurite.jpg",
-   "bytes": 3945,
-   "sha256": "89147ac150bee7c50aee2f447fc95b18f31e01f99f62ad0dfeeb961d13d9b729",
+   "bytes": 90552,
+   "sha256": "eed11edfee91b5f5b35255d5fb70b2da7ad4bb984d617832762b2a08ac7d2e95",
    "source": "https://t.me/HeXaAssets/114"
   },
   "items/mega-stones/charizardite-x": {
@@ -54087,38 +54087,38 @@
   },
   "items/mega-stones/chesnaughtite": {
    "path": "items/mega-stones/chesnaughtite.jpg",
-   "bytes": 3196,
-   "sha256": "ab148fc2f7458af8976160640ba79449fcd7bc2f30051a0e20d0c6325075f37a",
+   "bytes": 81682,
+   "sha256": "9f4d3d638efd9eb294502f4816f70e29fc334664ebe92a88c355c0e126dcd2d5",
    "source": "https://t.me/HeXaAssets/115"
   },
   "items/mega-stones/chimechite": {
    "path": "items/mega-stones/chimechite.jpg",
-   "bytes": 3668,
-   "sha256": "cdad20f3865e4276ffc48b8993134e8f77707f0ea180b0ff96975d020559bd2f",
+   "bytes": 90806,
+   "sha256": "6f0bfd86fb9512c54dadd64511aadebdf424b51abe82716d5cd33d01957d7cc1",
    "source": "https://t.me/HeXaAssets/129"
   },
   "items/mega-stones/clefablite": {
    "path": "items/mega-stones/clefablite.jpg",
-   "bytes": 3355,
-   "sha256": "e008fbda7041a02e64c60f0a0c8bac280f479cbcf780fe891ace0ba8e92d2811",
+   "bytes": 77889,
+   "sha256": "8ab83389238eef1d720d27e56740547ee374af28a0530789bc8dc4c5f0a5aa1d",
    "source": "https://t.me/HeXaAssets/101"
   },
   "items/mega-stones/crabominite": {
    "path": "items/mega-stones/crabominite.jpg",
-   "bytes": 2927,
-   "sha256": "3012403e0379095d4f0462bb7528605673bc6aaae63c9927aa9829c7ec319273",
+   "bytes": 77717,
+   "sha256": "529e248a77665f3a257f97a92bb0f4936e02047fc0b19ba062d60f0fc8b25d95",
    "source": "https://t.me/HeXaAssets/138"
   },
   "items/mega-stones/darkranite": {
    "path": "items/mega-stones/darkranite.jpg",
-   "bytes": 3992,
-   "sha256": "ba15793e9275663343aa38d638e860c170605bbef3f77dc7384c78ce36ca90f6",
+   "bytes": 91137,
+   "sha256": "b3af5f50ce2791a842ede13889cee3118e08b727402b10f2c0a3146a85ffa028",
    "source": "https://t.me/HeXaAssets/135"
   },
   "items/mega-stones/delphoxite": {
    "path": "items/mega-stones/delphoxite.jpg",
-   "bytes": 3853,
-   "sha256": "76eedf7b63febc5cc863e47a5738f6341ff1dc24310cabf1395389eebb2082a9",
+   "bytes": 88629,
+   "sha256": "972cf26c6c5e32bb3b3e4754280cf0d9b4e3fafaf68af87f512363f7568c98a7",
    "source": "https://t.me/HeXaAssets/116"
   },
   "items/mega-stones/diancite": {
@@ -54129,62 +54129,62 @@
   },
   "items/mega-stones/dragalgite": {
    "path": "items/mega-stones/dragalgite.jpg",
-   "bytes": 3540,
-   "sha256": "6705bf7348d57d08cd609a783c7ac5abb935e7be739ea017f59f35a8330c90bd",
+   "bytes": 83747,
+   "sha256": "c850d0255262f36841b4927fc85ec688f8f42a2fd3624f8ebc2f7a3d7480afa3",
    "source": "https://t.me/HeXaAssets/122"
   },
   "items/mega-stones/dragoninite": {
    "path": "items/mega-stones/dragoninite.jpg",
-   "bytes": 3464,
-   "sha256": "0a5cf6773c53070ce6c0126fa5dd0784a88a569a2f83b1fd1244e6992966fd00",
+   "bytes": 84747,
+   "sha256": "9917b117518b697a4e8478bacdf5507f3ea1ebbdd2edf4997bea4eae1d244aff",
    "source": "https://t.me/HeXaAssets/104"
   },
   "items/mega-stones/drampanite": {
    "path": "items/mega-stones/drampanite.jpg",
-   "bytes": 3423,
-   "sha256": "c88a98fd44545ed3c288527f3ee1593aa961c06bd5f23c63e0bbfd10424f32a1",
+   "bytes": 82157,
+   "sha256": "05d14b6d18651cab6c854f7429a6f6d3dd2ee58ca33e2d8dae7d11772a36adc1",
    "source": "https://t.me/HeXaAssets/125"
   },
   "items/mega-stones/eelektrossite": {
    "path": "items/mega-stones/eelektrossite.jpg",
-   "bytes": 3129,
-   "sha256": "3f78f933b047c23c9d9afd249de7a857be2c30c41655b29f8a79ea150f7d3576",
+   "bytes": 78059,
+   "sha256": "2a0814219586adfb23984400818a345143543498ec3157834434cc9ecdb321a7",
    "source": "https://t.me/HeXaAssets/113"
   },
   "items/mega-stones/emboarite": {
    "path": "items/mega-stones/emboarite.jpg",
-   "bytes": 3827,
-   "sha256": "0dc60b7f9a89667382621269088f866722cc3dd10b2069e657dd733648e52690",
+   "bytes": 90178,
+   "sha256": "fd7346264205be71c9868652c8222f2cd66869f4f67f7e667d9ab225feb245dd",
    "source": "https://t.me/HeXaAssets/109"
   },
   "items/mega-stones/excadrite": {
    "path": "items/mega-stones/excadrite.jpg",
-   "bytes": 3131,
-   "sha256": "939a2273c16a697110e789b77cf8d753853548e0e1749573917992093517bf94",
+   "bytes": 79142,
+   "sha256": "c74182ccb1d0ec25f5c61d166f9e45b7469ad0ebbfc41133cd5467f5545e2bdd",
    "source": "https://t.me/HeXaAssets/110"
   },
   "items/mega-stones/falinksite": {
    "path": "items/mega-stones/falinksite.jpg",
-   "bytes": 4015,
-   "sha256": "f9c8fb50d94c2d775e057a1c725de512d6223aa5dbb02a9fc9ad9df30ef6b047",
+   "bytes": 94140,
+   "sha256": "640beedd9c6d0f02f38c422afa7041a88306178491299134e06c51db8be0476c",
    "source": "https://t.me/HeXaAssets/126"
   },
   "items/mega-stones/feraligite": {
    "path": "items/mega-stones/feraligite.jpg",
-   "bytes": 3821,
-   "sha256": "199235ad20aa248afb71946ab73771f465ea0d3754c612033cc89d7cc4d60272",
+   "bytes": 89602,
+   "sha256": "5bd26395904a4ab6dc876ae54d16070c54af66b23066b411d5ef103921d57cba",
    "source": "https://t.me/HeXaAssets/106"
   },
   "items/mega-stones/floettite": {
    "path": "items/mega-stones/floettite.jpg",
-   "bytes": 3568,
-   "sha256": "0835bb47f517fba6458c41ab515bbd2e2dc04c792fbdbb6408d42d1ca08a9f53",
+   "bytes": 86001,
+   "sha256": "c00c0667e59087339812a4fa51709857a21393b4f266c8e744e3f79c9518f4ea",
    "source": "https://t.me/HeXaAssets/119"
   },
   "items/mega-stones/froslassite": {
    "path": "items/mega-stones/froslassite.jpg",
-   "bytes": 3440,
-   "sha256": "7252d091659f48040dd810ef7806f06263cfd10ba245788815dfd4759bd60925",
+   "bytes": 80970,
+   "sha256": "d3b42c8c387b84c2ec2f6f6b77bd59967f37300b2f9265a06044f82105173148",
    "source": "https://t.me/HeXaAssets/108"
   },
   "items/mega-stones/galladite": {
@@ -54195,8 +54195,8 @@
   },
   "items/mega-stones/garchompite-z": {
    "path": "items/mega-stones/garchompite-z.jpg",
-   "bytes": 3812,
-   "sha256": "6fa08043c79a772f2365d8b55fb374bf3b6ba23f8cf691487fe7db7ea517a76f",
+   "bytes": 87903,
+   "sha256": "9efd08a994b8482f5c6af600a4292a5275d407f9a2755d5b54e704f7b414cd44",
    "source": "https://t.me/HeXaAssets/132"
   },
   "items/mega-stones/garchompite": {
@@ -54225,26 +54225,26 @@
   },
   "items/mega-stones/glimmoranite": {
    "path": "items/mega-stones/glimmoranite.jpg",
-   "bytes": 3970,
-   "sha256": "6360b6dc8197977b1485d0e74d238cfe769153906bda9c0e59c4ca74de06be1e",
+   "bytes": 90843,
+   "sha256": "ef7b9ec78599f90ced9c2c9aa743ee15792c201a1327fcb8cf7e11ec2ed02460",
    "source": "https://t.me/HeXaAssets/143"
   },
   "items/mega-stones/golisopite": {
    "path": "items/mega-stones/golisopite.jpg",
-   "bytes": 3508,
-   "sha256": "0d5de0eef865ed7898bb13125d3e2c0687b124812032e2c19aa15c047892436d",
+   "bytes": 85547,
+   "sha256": "60d912e3218fd70d73334aedd4b7c49ee0edb7674234466340cf9811dc8a6cb6",
    "source": "https://t.me/HeXaAssets/139"
   },
   "items/mega-stones/golurkite": {
    "path": "items/mega-stones/golurkite.jpg",
-   "bytes": 3550,
-   "sha256": "884b71b800c1feba779844bc23b3c0e7f39a211e2798daa3415752621978d302",
+   "bytes": 87164,
+   "sha256": "a3c589933217ecf58665c215f2b1839617a118741642bf1bc5642c027e856d64",
    "source": "https://t.me/HeXaAssets/136"
   },
   "items/mega-stones/greninjite": {
    "path": "items/mega-stones/greninjite.jpg",
-   "bytes": 3906,
-   "sha256": "a7b0c0042ddc1bcf37eac8bf5986b7d5c2c268395f0e005449696d7daf6c5c77",
+   "bytes": 90163,
+   "sha256": "42ecf2583325c3100c12980e09e3ea2c046c85f2e40bb88f4c15b7d3c26a0a3c",
    "source": "https://t.me/HeXaAssets/117"
   },
   "items/mega-stones/gyaradosite": {
@@ -54255,14 +54255,14 @@
   },
   "items/mega-stones/hawluchanite": {
    "path": "items/mega-stones/hawluchanite.jpg",
-   "bytes": 3926,
-   "sha256": "20680bf7d9431f05aec974ab1c72ee490e369a0e41acbaf7c687370ad63f58bb",
+   "bytes": 91332,
+   "sha256": "66de0559ef7ef804609ce99277098f4b95273f58c36d42d3f12bc1f4fead1637",
    "source": "https://t.me/HeXaAssets/123"
   },
   "items/mega-stones/heatranite": {
    "path": "items/mega-stones/heatranite.jpg",
-   "bytes": 4064,
-   "sha256": "4b59a8e267827cbbf0b939aecd04fbb10a878fcd033836bf3d7f9e6da4a45012",
+   "bytes": 90751,
+   "sha256": "152d57c7442f73bd25eb50d7b358839af46a30585de9637d27f222937c21ff58",
    "source": "https://t.me/HeXaAssets/134"
   },
   "items/mega-stones/heracronite": {
@@ -54279,14 +54279,14 @@
   },
   "items/mega-stones/iceroot-carrot": {
    "path": "items/mega-stones/iceroot-carrot.jpg",
-   "bytes": 1620,
-   "sha256": "c61a331048385dac673a5a5c01bfec81f80f6c92fba002e53ff5ab9ae63effe0",
+   "bytes": 131063,
+   "sha256": "1253d2e3e4cd1888933889c80d57926c0f7abb080d4a9a29784e594ce56fa088",
    "source": "https://t.me/HeXaAssets/241"
   },
   "items/mega-stones/jade-orb": {
    "path": "items/mega-stones/jade-orb.jpg",
-   "bytes": 46671,
-   "sha256": "53745b9d758bf31d3a9b9418b3ba11592b48cd31ecf68bfceaee8e35983126bc",
+   "bytes": 128695,
+   "sha256": "cd1cf0ccece701f5f64a699e1cf3dc5ee77c516fb32a6c6465b4490c68150548",
    "source": "https://t.me/HeXaAssets/147"
   },
   "items/mega-stones/kangaskhanite": {
@@ -54315,8 +54315,8 @@
   },
   "items/mega-stones/lucarionite-z": {
    "path": "items/mega-stones/lucarionite-z.jpg",
-   "bytes": 3323,
-   "sha256": "de9f72529eac065c9bd2b4196a3b5f7d4565629490e7b072a1b4f3e077a972ab",
+   "bytes": 86272,
+   "sha256": "e81233e04d56cf4ff04a46c3ee2bcb0dd65873cd31f8c655565250798c861f4d",
    "source": "https://t.me/HeXaAssets/133"
   },
   "items/mega-stones/lucarionite": {
@@ -54327,14 +54327,14 @@
   },
   "items/mega-stones/magearnite": {
    "path": "items/mega-stones/magearnite.jpg",
-   "bytes": 4042,
-   "sha256": "4fe68dc248a749c2d1136a9199fc4569c321cfa376e85e8a481d0316a91c6b51",
+   "bytes": 89036,
+   "sha256": "c0d952ac764aa815301ee2a4fb35ceea6d3368241114267b988e8c63d1681772",
    "source": "https://t.me/HeXaAssets/140"
   },
   "items/mega-stones/malamarite": {
    "path": "items/mega-stones/malamarite.jpg",
-   "bytes": 3444,
-   "sha256": "e5baaa11f0abf77bd5bffab650f497cfc4807a52e1d940c7a3a2fe2561d9f5f9",
+   "bytes": 83502,
+   "sha256": "6eb79953ed0f5ba6173346ad5172b97ef357c33e271ce952991b07473da1af2b",
    "source": "https://t.me/HeXaAssets/120"
   },
   "items/mega-stones/manectite": {
@@ -54357,14 +54357,14 @@
   },
   "items/mega-stones/meganiumite": {
    "path": "items/mega-stones/meganiumite.jpg",
-   "bytes": 3380,
-   "sha256": "cf0b85670535e49e4ea7bdf71cf2c145474bb68fb72f5a9fb1213cfc3ef264c1",
+   "bytes": 85878,
+   "sha256": "24a0ec5b323aa3f8f1b5fa4ce4e6412992505b4bfa50bdecc8199a5e2430fe2e",
    "source": "https://t.me/HeXaAssets/105"
   },
   "items/mega-stones/meowsticite": {
    "path": "items/mega-stones/meowsticite.jpg",
-   "bytes": 4238,
-   "sha256": "206a19acbe5f91a741e78494f39ef01765ccfcb920833936e5fcea6af322d82c",
+   "bytes": 92470,
+   "sha256": "ba28c41d4baacfac870df0f22d56438e4ca0568448af6db24437c97005b2bae7",
    "source": "https://t.me/HeXaAssets/137"
   },
   "items/mega-stones/metagrossite": {
@@ -54399,38 +54399,38 @@
   },
   "items/mega-stones/pyroarite": {
    "path": "items/mega-stones/pyroarite.jpg",
-   "bytes": 4289,
-   "sha256": "6bd17daf4ec31b95ea9b2b49b3119653836ae711a5de340a03d753d057dcdb3b",
+   "bytes": 93465,
+   "sha256": "b44f556dea76d59e10eceacee2ab55359dba2997e7ba1ff828eb1724141b6dc1",
    "source": "https://t.me/HeXaAssets/118"
   },
   "items/mega-stones/raichunite-x": {
    "path": "items/mega-stones/raichunite-x.jpg",
-   "bytes": 3856,
-   "sha256": "b4b94c250daf35ef9ad001bca1d92b678c477edc52fd125742f10a6981623332",
+   "bytes": 91754,
+   "sha256": "630eb48ae98c4328b226e9f845843665a5a805a2945d1e0891674afddab7e0c2",
    "source": "https://t.me/HeXaAssets/127"
   },
   "items/mega-stones/raichunite-y": {
    "path": "items/mega-stones/raichunite-y.jpg",
-   "bytes": 3832,
-   "sha256": "d53ae3f1da41bbd7fcab963d68e45822350371037b00155d2c4756fc199be394",
+   "bytes": 88830,
+   "sha256": "cee964ddae3bde9d00e073826d445b2e2c81f8d4755f11be7439e33294124da4",
    "source": "https://t.me/HeXaAssets/128"
   },
   "items/mega-stones/red-orb": {
    "path": "items/mega-stones/red-orb.jpg",
-   "bytes": 8200,
-   "sha256": "63abddada47cdbad6e41722cf00971027d120254a3d07108e4394e99bdce57f0",
+   "bytes": 105894,
+   "sha256": "646d00214cd75318f7bc95d9144354c34917a0c93b5cda8a8cd222cbde5ff763",
    "source": "https://t.me/HeXaAssets/527"
   },
   "items/mega-stones/rusted-shield": {
    "path": "items/mega-stones/rusted-shield.jpg",
-   "bytes": 24084,
-   "sha256": "9470d788f2364cdc76fafc90ec713c719e555e63bdbb28907893cd32f5ccaa9d",
+   "bytes": 126573,
+   "sha256": "d8c7fa1f3c1847f65d641607b994a4e3cf6e6b8c310f257d31e91d30f9958566",
    "source": "https://t.me/HeXaAssets/238"
   },
   "items/mega-stones/rusted-sword": {
    "path": "items/mega-stones/rusted-sword.jpg",
-   "bytes": 19076,
-   "sha256": "872fabf5ebe8ad462c3c1fe823d50bed5dcf7bd530da3f78cc54f8306038c581",
+   "bytes": 126508,
+   "sha256": "44444eefa8995056b3393e5831999108506c258f9ee69860b1d9b46a34dc5ab2",
    "source": "https://t.me/HeXaAssets/239"
   },
   "items/mega-stones/sablenite": {
@@ -54459,26 +54459,26 @@
   },
   "items/mega-stones/scolipite": {
    "path": "items/mega-stones/scolipite.jpg",
-   "bytes": 3221,
-   "sha256": "ca92d41d825f85e70bdcb2fba961d2288668ed4b69cfe508e591fe4bce7e7359",
+   "bytes": 79636,
+   "sha256": "6d79481ad84c15fe0392bc36d5dcdce3dee5680938efb16e6532a4ab362601a7",
    "source": "https://t.me/HeXaAssets/111"
   },
   "items/mega-stones/scovillainite": {
    "path": "items/mega-stones/scovillainite.jpg",
-   "bytes": 3464,
-   "sha256": "d0441b26d616d27c20de843044fd9576bf0067fd3ee5df11b63e67b5cf212baa",
+   "bytes": 88646,
+   "sha256": "c3334bbef7e2926e445bd41a30a97e5a64b17a9bedba2cc313bf40590546bb2a",
    "source": "https://t.me/HeXaAssets/142"
   },
   "items/mega-stones/scraftinite": {
    "path": "items/mega-stones/scraftinite.jpg",
-   "bytes": 2893,
-   "sha256": "3ff86e65d9a00663ba4527648bda36d2679282dd098474ee1819930a4204f6f7",
+   "bytes": 77245,
+   "sha256": "632129367fbaa974ee51b5abb9bfffe797e7b70ab2648bfe78f2d471282ad849",
    "source": "https://t.me/HeXaAssets/112"
   },
   "items/mega-stones/shaderoot-carrot": {
    "path": "items/mega-stones/shaderoot-carrot.jpg",
-   "bytes": 1534,
-   "sha256": "3eec9012cbafd50018e91e5a2295a0de60ff25b59d96c74449337b99d9e75b87",
+   "bytes": 87425,
+   "sha256": "c3b1566fb938b0089868dd66408dfb6d10c0ee18eae9ee798c8387fd011b3620",
    "source": "https://t.me/HeXaAssets/240"
   },
   "items/mega-stones/sharpedonite": {
@@ -54489,8 +54489,8 @@
   },
   "items/mega-stones/skarmorite": {
    "path": "items/mega-stones/skarmorite.jpg",
-   "bytes": 3735,
-   "sha256": "a74e44f14d10c785f09f4510f3c6e11fec0faf79622cf2b96a0fe59fbab49388",
+   "bytes": 91154,
+   "sha256": "9bcd61eaebf51d15225f9f644f71067ef305c0265a62ce65a16831cd8f035476",
    "source": "https://t.me/HeXaAssets/107"
   },
   "items/mega-stones/slowbronite": {
@@ -54501,14 +54501,14 @@
   },
   "items/mega-stones/staraptite": {
    "path": "items/mega-stones/staraptite.jpg",
-   "bytes": 3335,
-   "sha256": "e13a9d732fc63cc75e65e51b945ae9c9cf24fd4780cef2ec7ec2f334f125b747",
+   "bytes": 82709,
+   "sha256": "6dcd43cb21924f0bfcae82fbaf6ed4662d3d7cad96ce3ba63e0e9c10efbe4a85",
    "source": "https://t.me/HeXaAssets/131"
   },
   "items/mega-stones/starminite": {
    "path": "items/mega-stones/starminite.jpg",
-   "bytes": 3925,
-   "sha256": "423dd61afa3e2322be2d3614beffcd66cf813df004e51e7dca0a610740d8182b",
+   "bytes": 91071,
+   "sha256": "9d6fba467660319234f12e3ee087b5438fcd7da54d8109340d38c49d6dc33914",
    "source": "https://t.me/HeXaAssets/103"
   },
   "items/mega-stones/steelixite": {
@@ -54525,8 +54525,8 @@
   },
   "items/mega-stones/tatsugirinite": {
    "path": "items/mega-stones/tatsugirinite.jpg",
-   "bytes": 3983,
-   "sha256": "1d5dcde1239ea531c7183ad39086fe55b44dafe398d9d4ef073e39c1b5ba34ed",
+   "bytes": 93815,
+   "sha256": "da2cd8362eb6c78150ab598fa4a494fee2d91f3818626034afc097f1591c6017",
    "source": "https://t.me/HeXaAssets/144"
   },
   "items/mega-stones/tyranitarite": {
@@ -54543,20 +54543,20 @@
   },
   "items/mega-stones/victreebelite": {
    "path": "items/mega-stones/victreebelite.jpg",
-   "bytes": 2965,
-   "sha256": "1dc9248580609e61dbf2fdc5888174fdd14202ab2057bd43fc5c24ae27313aa3",
+   "bytes": 82007,
+   "sha256": "bf3e0df4041303fc5125961bf00c0386c21ad7d06fd1fdec7ca68e03567788ed",
    "source": "https://t.me/HeXaAssets/102"
   },
   "items/mega-stones/zeraorite": {
    "path": "items/mega-stones/zeraorite.jpg",
-   "bytes": 3838,
-   "sha256": "ea3b595cbf381ac010508ff2a34da10d1aea32e83579ff1b75123e876844f83f",
+   "bytes": 90830,
+   "sha256": "6438f98b88d3830f2b67887ed0dd2e5634133883c3cb06a9ae64fcef0eec1b61",
    "source": "https://t.me/HeXaAssets/141"
   },
   "items/mega-stones/zygardite": {
    "path": "items/mega-stones/zygardite.jpg",
-   "bytes": 3888,
-   "sha256": "e0548f34caf5f1418e9a984459336f6c0eee51d97ee68c52a49458341b2ad728",
+   "bytes": 92040,
+   "sha256": "a0f0e2033684e55b35c782e989f4ad299ee668de0110dc127151b142d79c9276",
    "source": "https://t.me/HeXaAssets/124"
   },
   "items/orbs/10182": {
