@@ -17,6 +17,7 @@ To change an image, publish a new tag and point the bot at it.
 | `pokemon/normal/` | Default artwork | `pokemon/normal/<id>` |
 | `pokemon/shiny/` | Shiny artwork | `pokemon/shiny/<id>` |
 | `pokemon/<variant>/` | Variant artwork: `pink`, `crystal`, `lunar`, `tidal`, `galactic`, `eclipse`, `almian`, `vampiric`, `monsoon-water`, `monsoon-ghost`, `monsoon-electric`, `prism`, `halloween`, `custom`. Mega, Mega-Z and G-Max art uses that form's own Pokédex id | `pokemon/<variant>/<id>` |
+| `pokemon/home/<normal\|shiny>/` | Pokémon HOME 3D renders for the trainer card's team tiles, shrunk from PokéAPI's 512×512 to 256×256. Fetched by `tools/home_models.py` | `pokemon/home/<normal\|shiny>/<id>` |
 | `skins/` | Old skin art no longer used by the game, kept because old database records may still link to it | `skins/<id>` |
 | `guess/` | Guess-the-Pokémon images | `guess/<dex>` |
 | `items/mega-stones/` | Mega stone cards | `items/mega-stones/<stone>` |
@@ -46,7 +47,7 @@ To change an image, publish a new tag and point the bot at it.
 ## Rules
 
 - Paths are lowercase letters, digits and hyphens only: no spaces, no underscores, no leading zeros.
-- Files keep their original bytes. Nothing is re-encoded or compressed; the format is whatever the source was (`.png` or `.jpg`).
+- Files keep their original bytes. Nothing is re-encoded or compressed; the format is whatever the source was (`.png` or `.jpg`), except where a tool says it resizes them (`tools/upscale.py`, `tools/home_models.py`).
 - Every file is listed in `manifest.json`, and every manifest entry has a file.
 - No file over 20 MB.
 - Pokémon artwork (every `pokemon/` folder except `home/`) is 1024×1024. `tools/upscale.py` brings any other size there: it pads non-square art to a square, upscales smaller art with Real-ESRGAN and shrinks larger art.
