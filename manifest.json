@@ -95185,6 +95185,144 @@
    "sha256": "c6c1671a0baf023630b76989c93fbb66f640e308eb6a908cf928bb01c6c53d94",
    "source": "https://raw.githubusercontent.com/EnryuVGC/PokeEclipse-Images/main/vampiric/998.png"
   },
+  "pokemon/xmas/10060": {
+   "path": "pokemon/xmas/10060.jpg",
+   "bytes": 234703,
+   "sha256": "6e2640e288c6f2e9a1b90f292819a6185820bfebcb03b5964d5fc7b0f949c71c",
+   "source": ""
+  },
+  "pokemon/xmas/10074": {
+   "path": "pokemon/xmas/10074.jpg",
+   "bytes": 191681,
+   "sha256": "e5cfbacd2ee50a6baaf3dd2563cd979a923e03cb99d89b74f7ea5769030dc1d2",
+   "source": ""
+  },
+  "pokemon/xmas/10178": {
+   "path": "pokemon/xmas/10178.jpg",
+   "bytes": 164411,
+   "sha256": "b457d999e3a0089e9f325ed28095622c6c6d6d20d60b3988c62d93edaf16732f",
+   "source": ""
+  },
+  "pokemon/xmas/10206": {
+   "path": "pokemon/xmas/10206.jpg",
+   "bytes": 181521,
+   "sha256": "955a62a35ce6f359c8992934bbda1d0e40ef18611e55fee71880d36fff3f3618",
+   "source": ""
+  },
+  "pokemon/xmas/124": {
+   "path": "pokemon/xmas/124.jpg",
+   "bytes": 210782,
+   "sha256": "d9e7efc504c820f628e717ef845329c63bd0c56c56ed6d2861529e5ef481ec8b",
+   "source": ""
+  },
+  "pokemon/xmas/131": {
+   "path": "pokemon/xmas/131.jpg",
+   "bytes": 182230,
+   "sha256": "b643c3d147f8eeef5d6c1e2a1ce7736b4622e67e0fa22c7d06a17fd5bf9f2f2b",
+   "source": ""
+  },
+  "pokemon/xmas/143": {
+   "path": "pokemon/xmas/143.jpg",
+   "bytes": 113039,
+   "sha256": "38979c2f46ae48caa24f58a226a3e1f64bb05022f5657c3f8b8543e4d72db8fb",
+   "source": ""
+  },
+  "pokemon/xmas/144": {
+   "path": "pokemon/xmas/144.jpg",
+   "bytes": 215948,
+   "sha256": "abe8374e7e9fc59894aaae0b97843df94b7c4a13f154f3136584f4cecc2f75e1",
+   "source": ""
+  },
+  "pokemon/xmas/225": {
+   "path": "pokemon/xmas/225.jpg",
+   "bytes": 184586,
+   "sha256": "939ec67d70139a3a31ee38d39750d559aa98432486b811ebf8bed02de58310da",
+   "source": ""
+  },
+  "pokemon/xmas/234": {
+   "path": "pokemon/xmas/234.jpg",
+   "bytes": 159382,
+   "sha256": "158f0fb1a111a00427b9cb2a59d67225523b0197a3d47219a16048f9f160da36",
+   "source": ""
+  },
+  "pokemon/xmas/289": {
+   "path": "pokemon/xmas/289.jpg",
+   "bytes": 215485,
+   "sha256": "92004cd2f28ce6120e96b7f9d21e44b316711f81e07366cbfaad2d8fc409a210",
+   "source": ""
+  },
+  "pokemon/xmas/362": {
+   "path": "pokemon/xmas/362.jpg",
+   "bytes": 213336,
+   "sha256": "ac86d803d83c89e1ae7b1e9e44221e67fc3489f241dd9d348b0c012809e05069",
+   "source": ""
+  },
+  "pokemon/xmas/365": {
+   "path": "pokemon/xmas/365.jpg",
+   "bytes": 205317,
+   "sha256": "aff463105ec202b65380b8103f0d77bf1bfc7f141bb6c8fe2bc6fc4dc558d3d1",
+   "source": ""
+  },
+  "pokemon/xmas/378": {
+   "path": "pokemon/xmas/378.jpg",
+   "bytes": 254949,
+   "sha256": "edbc01fded8bb95f734b43206236bc8be81d97a79fb6606ff05befc16d4ce2b6",
+   "source": ""
+  },
+  "pokemon/xmas/460": {
+   "path": "pokemon/xmas/460.jpg",
+   "bytes": 226539,
+   "sha256": "53c6a149c72511323dafc1c1055320acee8c08cc1923b50033db14951e2e482c",
+   "source": ""
+  },
+  "pokemon/xmas/461": {
+   "path": "pokemon/xmas/461.jpg",
+   "bytes": 189744,
+   "sha256": "c9d70cfe7fb9eeac1b04c2d3ad4a31b7687ead6dafd412e96229404dd29e2942",
+   "source": ""
+  },
+  "pokemon/xmas/473": {
+   "path": "pokemon/xmas/473.jpg",
+   "bytes": 198969,
+   "sha256": "127bd8d313d49da88f018b9dcbd3e17799c1202aa83c1626ecaef2730e905782",
+   "source": ""
+  },
+  "pokemon/xmas/585": {
+   "path": "pokemon/xmas/585.jpg",
+   "bytes": 144661,
+   "sha256": "56b55b03f34fc319f84e8034d807c57c997ea74941900270d8883a8acf8192d0",
+   "source": ""
+  },
+  "pokemon/xmas/614": {
+   "path": "pokemon/xmas/614.jpg",
+   "bytes": 212948,
+   "sha256": "482a5430217cb325e922ee58e410755a28d424fa942e267007ca90164cdad25c",
+   "source": ""
+  },
+  "pokemon/xmas/699": {
+   "path": "pokemon/xmas/699.jpg",
+   "bytes": 183893,
+   "sha256": "b539cfb74993c87ef390df66ac316d84f2a6d3edc5533de365319f7da7a45471",
+   "source": ""
+  },
+  "pokemon/xmas/713": {
+   "path": "pokemon/xmas/713.jpg",
+   "bytes": 218459,
+   "sha256": "7227c89c256caf3f31d7da6b7117e3c9e75e63e65dd749c47fe4d8fcd2872e23",
+   "source": ""
+  },
+  "pokemon/xmas/740": {
+   "path": "pokemon/xmas/740.jpg",
+   "bytes": 153287,
+   "sha256": "4e83b9f51a63c7c7cf238b45ab7249e8112e71842688573f0a0a58b2ffe7d4a9",
+   "source": ""
+  },
+  "pokemon/xmas/899": {
+   "path": "pokemon/xmas/899.jpg",
+   "bytes": 141249,
+   "sha256": "e61e782a655593989aa5c8b49a7226e132a1fbee25e02b66d7d5bba6c5be7188",
+   "source": ""
+  },
   "raids/alucard": {
    "path": "raids/alucard.jpg",
    "bytes": 68968,
