@@ -38983,6 +38983,72 @@
    "sha256": "d43b4d5d2884cbe69a3f0f96df9a3841a0bbe1359cc17ee2ba9df8f1064c3b0f",
    "source": "gamedata/templates/halloween.png"
   },
+  "events/frostfall/aurora-ridge": {
+   "path": "events/frostfall/aurora-ridge.jpg",
+   "bytes": 154504,
+   "sha256": "dac46d46efd404ea72927aadd8c27f5c48c06aa020236052d8572eeb73123d33",
+   "source": ""
+  },
+  "events/frostfall/candy-cane-lane": {
+   "path": "events/frostfall/candy-cane-lane.jpg",
+   "bytes": 288691,
+   "sha256": "9f3c4262c3850e95e24450973f988c64dc16f32fa2fa58656cb993f229f217fb",
+   "source": ""
+  },
+  "events/frostfall/frozen-lake": {
+   "path": "events/frostfall/frozen-lake.jpg",
+   "bytes": 176230,
+   "sha256": "a5797e576d180f938ad5eb598e2d5bedff7fc5a4dd36b0c709f5f11b530ddace",
+   "source": ""
+  },
+  "events/frostfall/glacier-cave": {
+   "path": "events/frostfall/glacier-cave.jpg",
+   "bytes": 218316,
+   "sha256": "3e526a1c56cbb14c2abe8c3d5087d10c526bf0b347ceeb3b5a2592b28611be0e",
+   "source": ""
+  },
+  "events/frostfall/hot-cocoa-lodge": {
+   "path": "events/frostfall/hot-cocoa-lodge.jpg",
+   "bytes": 229192,
+   "sha256": "6401adc0bbb4dbe85fbfcd4701e70f65f792fb8a69add8b42703b227800ec67f",
+   "source": ""
+  },
+  "events/frostfall/pine-forest": {
+   "path": "events/frostfall/pine-forest.jpg",
+   "bytes": 247087,
+   "sha256": "8e201c29be3df2684ffbcb1b79106a936abf21c1a5c6ffaf3bd822356bd55fcc",
+   "source": ""
+  },
+  "events/frostfall/reindeer-stables": {
+   "path": "events/frostfall/reindeer-stables.jpg",
+   "bytes": 217245,
+   "sha256": "1bcc865a6c54f44f9efba10052d8e4c8868798f8350ea5bdd1de911e72c7f56e",
+   "source": ""
+  },
+  "events/frostfall/santas-summit": {
+   "path": "events/frostfall/santas-summit.jpg",
+   "bytes": 168284,
+   "sha256": "b12810f1f1d5fab88f28249327838c5909dc9a4c2cb70bac128e65cb59735740",
+   "source": ""
+  },
+  "events/frostfall/snowy-gate": {
+   "path": "events/frostfall/snowy-gate.jpg",
+   "bytes": 215232,
+   "sha256": "6acae8d93f5aed2536155f6e5ceb71d602876c061022a6fee78383fa48cffad3",
+   "source": ""
+  },
+  "events/frostfall/toy-workshop": {
+   "path": "events/frostfall/toy-workshop.jpg",
+   "bytes": 278013,
+   "sha256": "3a3ca8c9116a094aeae180bad758f290a03983545951a1f1a2b8aab85fabda47",
+   "source": ""
+  },
+  "events/frostfall/village": {
+   "path": "events/frostfall/village.jpg",
+   "bytes": 250522,
+   "sha256": "bc3754d51aec411c4249a5e1cc700e6e05ab40fa267b73ec05cb51c61035c90d",
+   "source": ""
+  },
   "events/legend-feather/intro": {
    "path": "events/legend-feather/intro.jpg",
    "bytes": 33969,
@@ -45231,56 +45297,62 @@
   },
   "gyms/frostfall/bram": {
    "path": "gyms/frostfall/bram.jpg",
-   "bytes": 134938,
-   "sha256": "7affc0ef6b600da35476ad0d91cee096bf2fe170a77d2564d226f7846523655d",
+   "bytes": 103543,
+   "sha256": "05471285cc09b5e637db5748fa0ae41c5e19babf28175a90750719ed9706a63a",
    "source": ""
   },
   "gyms/frostfall/ember": {
    "path": "gyms/frostfall/ember.jpg",
-   "bytes": 120761,
-   "sha256": "1cf3390b0d3a916ae9e8810a4957bfeceea55d17c12c6102442376a283899ed1",
+   "bytes": 92540,
+   "sha256": "bc6cb879808e13940a2f699c98ca6405d818efad4da2023d3caaf413c48130d1",
    "source": ""
   },
   "gyms/frostfall/grisha": {
    "path": "gyms/frostfall/grisha.jpg",
-   "bytes": 161168,
-   "sha256": "5eb478f61dae6ff97fe073c2d9f3b36633ee2877c919cd13f50d3c44b618df4c",
+   "bytes": 123190,
+   "sha256": "1d83a22d10735ab45aa04693404715b2791abe0a6697dd125a71ae3481854702",
    "source": ""
   },
   "gyms/frostfall/holly": {
    "path": "gyms/frostfall/holly.jpg",
-   "bytes": 123163,
-   "sha256": "85a57351ea61ceb74fbc0da90190d16f075a054d02c9ec8f55ae5b891bacb978",
+   "bytes": 94997,
+   "sha256": "948785954a36b81385a88106db42e758766cf19c045509d5b3b8e896e5f23966",
+   "source": ""
+  },
+  "gyms/frostfall/krampus": {
+   "path": "gyms/frostfall/krampus.jpg",
+   "bytes": 161177,
+   "sha256": "ea11d55003736bdc3cc6c37ce620ebdb6db269522c3162ee266978d98c1c8352",
    "source": ""
   },
   "gyms/frostfall/lumi": {
    "path": "gyms/frostfall/lumi.jpg",
-   "bytes": 155596,
-   "sha256": "a38de73d2677c9d2a9971317cadd4b21ceb1f2b097e90d45221ebed8f4ea7288",
+   "bytes": 118572,
+   "sha256": "c4e20aa38435a4de675fc4c927cf5870679107368a94368acb9964ec4042ef8d",
    "source": ""
   },
   "gyms/frostfall/nils": {
    "path": "gyms/frostfall/nils.jpg",
-   "bytes": 112974,
-   "sha256": "d809be17179602f9a01edfe488273ba2ae5e31ff0d9a7313f612a2df97a078ed",
+   "bytes": 87180,
+   "sha256": "32e4be459b8917e2dff61d1972927e7f5c622fc4fd0b0b5a7c200f4090572c2a",
    "source": ""
   },
   "gyms/frostfall/pip": {
    "path": "gyms/frostfall/pip.jpg",
-   "bytes": 139838,
-   "sha256": "a4fe8cce7820a931b053fffd2c815e251ae4dbddf48ec4feb909b763c4a79f3d",
+   "bytes": 106767,
+   "sha256": "3dbff557f040d12f37b4c3bc7dd5e90a842c624afb299ecb426133324d63a6e0",
    "source": ""
   },
   "gyms/frostfall/rudi": {
    "path": "gyms/frostfall/rudi.jpg",
-   "bytes": 141238,
-   "sha256": "0bdb02a46a8c8568a0691007de85ce9361d810060a23c9421ae633e56bb8ffab",
+   "bytes": 108311,
+   "sha256": "3c3fcb335a4cb1430b0d1d723b487a92d0c015b1849b6a1f094043e913951726",
    "source": ""
   },
   "gyms/frostfall/tinker": {
    "path": "gyms/frostfall/tinker.jpg",
-   "bytes": 148817,
-   "sha256": "83db46ed5044a9f6b328d2be677b984643ded501141bb3410aef2f5e4729f853",
+   "bytes": 114159,
+   "sha256": "6bf5d77a459d7344a6715293187eb76dea3ee8fbcd27e4135731c1dcf548d47c",
    "source": ""
   },
   "gyms/hoenn/brawly": {
