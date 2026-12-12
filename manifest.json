@@ -45229,6 +45229,60 @@
    "sha256": "89da51eb039d6f7048b597a0dd7721deffc33e62d136e68a12ed531f7584960d",
    "source": "https://t.me/guessimages/1000"
   },
+  "gyms/frostfall/bram": {
+   "path": "gyms/frostfall/bram.jpg",
+   "bytes": 134938,
+   "sha256": "7affc0ef6b600da35476ad0d91cee096bf2fe170a77d2564d226f7846523655d",
+   "source": ""
+  },
+  "gyms/frostfall/ember": {
+   "path": "gyms/frostfall/ember.jpg",
+   "bytes": 120761,
+   "sha256": "1cf3390b0d3a916ae9e8810a4957bfeceea55d17c12c6102442376a283899ed1",
+   "source": ""
+  },
+  "gyms/frostfall/grisha": {
+   "path": "gyms/frostfall/grisha.jpg",
+   "bytes": 161168,
+   "sha256": "5eb478f61dae6ff97fe073c2d9f3b36633ee2877c919cd13f50d3c44b618df4c",
+   "source": ""
+  },
+  "gyms/frostfall/holly": {
+   "path": "gyms/frostfall/holly.jpg",
+   "bytes": 123163,
+   "sha256": "85a57351ea61ceb74fbc0da90190d16f075a054d02c9ec8f55ae5b891bacb978",
+   "source": ""
+  },
+  "gyms/frostfall/lumi": {
+   "path": "gyms/frostfall/lumi.jpg",
+   "bytes": 155596,
+   "sha256": "a38de73d2677c9d2a9971317cadd4b21ceb1f2b097e90d45221ebed8f4ea7288",
+   "source": ""
+  },
+  "gyms/frostfall/nils": {
+   "path": "gyms/frostfall/nils.jpg",
+   "bytes": 112974,
+   "sha256": "d809be17179602f9a01edfe488273ba2ae5e31ff0d9a7313f612a2df97a078ed",
+   "source": ""
+  },
+  "gyms/frostfall/pip": {
+   "path": "gyms/frostfall/pip.jpg",
+   "bytes": 139838,
+   "sha256": "a4fe8cce7820a931b053fffd2c815e251ae4dbddf48ec4feb909b763c4a79f3d",
+   "source": ""
+  },
+  "gyms/frostfall/rudi": {
+   "path": "gyms/frostfall/rudi.jpg",
+   "bytes": 141238,
+   "sha256": "0bdb02a46a8c8568a0691007de85ce9361d810060a23c9421ae633e56bb8ffab",
+   "source": ""
+  },
+  "gyms/frostfall/tinker": {
+   "path": "gyms/frostfall/tinker.jpg",
+   "bytes": 148817,
+   "sha256": "83db46ed5044a9f6b328d2be677b984643ded501141bb3410aef2f5e4729f853",
+   "source": ""
+  },
   "gyms/hoenn/brawly": {
    "path": "gyms/hoenn/brawly.jpg",
    "bytes": 8621,
