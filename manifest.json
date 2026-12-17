@@ -463,6 +463,12 @@
    "sha256": "cfa39418df954a0cb2404bdb04a2318f1a84277458f9ac854ecda312da818afa",
    "source": "https://play.pokemonshowdown.com/fx/weather-sandstorm.png"
   },
+  "battle/effects/strong-winds": {
+   "path": "battle/effects/strong-winds.png",
+   "bytes": 24880,
+   "sha256": "99bd7782e737cf5249b5d33d19e6d43a6782884fdfb3f48c1a42839267cb560b",
+   "source": "https://play.pokemonshowdown.com/fx/weather-strongwind.png"
+  },
   "battle/effects/sun": {
    "path": "battle/effects/sun.jpg",
    "bytes": 24355,
