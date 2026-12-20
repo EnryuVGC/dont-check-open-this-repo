@@ -104731,6 +104731,12 @@
    "sha256": "2b195188273677c17aa05e44fe92ccbc80e3dde79df649e562865a178b9f61d0",
    "source": "https://t.me/HeXaAssets/177"
   },
+  "ui/banners/mart": {
+   "path": "ui/banners/mart.jpg",
+   "bytes": 253818,
+   "sha256": "c5d8bb0859b710cacc8467a4a296d61c2bc595af5f170b5c9d1a8768a1dedd7b",
+   "source": ""
+  },
   "ui/banners/readme": {
    "path": "ui/banners/readme.png",
    "bytes": 1067699,
