@@ -104647,6 +104647,12 @@
    "sha256": "e61e782a655593989aa5c8b49a7226e132a1fbee25e02b66d7d5bba6c5be7188",
    "source": ""
   },
+  "pokemon/xmas/901": {
+   "path": "pokemon/xmas/901.jpg",
+   "bytes": 232764,
+   "sha256": "a9a695425f88f365e5df3fd1865d4537e18cdb48c0b0bcf0f450e67f0cc10f51",
+   "source": ""
+  },
   "raids/alucard": {
    "path": "raids/alucard.jpg",
    "bytes": 68968,
