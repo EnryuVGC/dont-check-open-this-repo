@@ -104659,6 +104659,12 @@
    "sha256": "fa794f08350e857434d3f3fce264a860ecc984db5537c396359351b3b680c3bc",
    "source": "https://t.me/HeXaAssets/622"
   },
+  "raids/evilsanta": {
+   "path": "raids/evilsanta.jpg",
+   "bytes": 701195,
+   "sha256": "3d0400912c14cc17983ea166a9a0c3a8e256e21665d0feb7fedb1e05de5345d2",
+   "source": ""
+  },
   "raids/pumpkin": {
    "path": "raids/pumpkin.jpg",
    "bytes": 141888,
