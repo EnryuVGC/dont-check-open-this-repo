@@ -36,6 +36,8 @@ To change an image, publish a new tag and point the bot at it.
 | `battle/effects/` | Weather, terrain and room overlays drawn over a battlefield, from Pokémon Showdown: `rain`, `sun`, `sandstorm`, `hail`, `electric-terrain`, `grassy-terrain`, `misty-terrain`, `psychic-terrain`, `trick-room`, `wonder-room`, `magic-room`, `gravity` | `battle/effects/<effect>` |
 | `battle/platforms/` | Battle pads the Pokémon stand on, from Pokémon Platinum (daytime): `far` (the opponent's, a whole oval) and `near` (the player's, cut off at the bottom) per terrain | `battle/platforms/<terrain>/<far\|near>` |
 | `battle/sprites/` | Battle sprites, Pokémon Showdown's gen5 style: `front`, `back`, `front-shiny`, `back-shiny`. A form Showdown has no sprite for uses its base species' sprite. Fetched by `tools/battle_sprites.py` | `battle/sprites/<view>/<id>` |
+| `battle/animated/<view>/` | Animated battle sprites (GIF) for the battle clips, Pokémon Showdown's gen5 style, mostly generations 1-5; the clips draw `battle/sprites/` for the rest. Fetched by `tools/battle_animated.py` | `battle/animated/<view>/<id>` |
+| `battle/fx/` | The pictures move animations are made of, from Pokémon Showdown (CC0), with our own lightning, icicle and bone. Fetched by `tools/battle_animated.py`. The animations are in the bot, converted by `tools/move_anims.mjs` | `battle/fx/<name>` |
 | `raids/` | World raid bosses | `raids/<boss>` |
 | `events/` | Event-specific art | `events/<event>/<name>` |
 | `ui/` | Menus, banners and screens (`ui/gyms/`, `ui/league/`, `ui/banners/`, `ui/tutor-drop/`, ...) | `ui/...` |
