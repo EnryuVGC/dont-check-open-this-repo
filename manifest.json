@@ -27885,9 +27885,9 @@
   },
   "battle/sprites/back-shiny/10116": {
    "path": "battle/sprites/back-shiny/10116.png",
-   "bytes": 839,
-   "sha256": "8ae9b148b807d025367e53b655ff7475bcd8f1f08ad9fc4274423e76a527c3ec",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/greninja.png"
+   "bytes": 7018,
+   "sha256": "223c040ecf99c0f483ad77b13610d0f732b7a814abd37b439dc0918d5f10f617",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/greninja-bond.png"
   },
   "battle/sprites/back-shiny/10117": {
    "path": "battle/sprites/back-shiny/10117.png",
@@ -28629,9 +28629,9 @@
   },
   "battle/sprites/back-shiny/10228": {
    "path": "battle/sprites/back-shiny/10228.png",
-   "bytes": 896,
-   "sha256": "348f1159a85a08eed0447cd51968886a5d7a22c3b54fe29996573ef8732c26ba",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/toxtricity.png"
+   "bytes": 1687,
+   "sha256": "f3704a25ee6008aa274b6d2589d4d8a9b18c389152ba9cc083c03ace7d9fbbe4",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/toxtricity-lowkeygmax.png"
   },
   "battle/sprites/back-shiny/10229": {
    "path": "battle/sprites/back-shiny/10229.png",
@@ -29007,21 +29007,21 @@
   },
   "battle/sprites/back-shiny/10288": {
    "path": "battle/sprites/back-shiny/10288.png",
-   "bytes": 1136,
-   "sha256": "c1fc69b071c64f34a5e9589b7a5bc8956ee2dcddd7b48562ac98984f18fc8170",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/scolipede.png"
+   "bytes": 8842,
+   "sha256": "b9b3566d833bf944210229483384c69e9bcbb1c810c39a1472c71cab1d5d0fee",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/scolipede-mega.png"
   },
   "battle/sprites/back-shiny/10289": {
    "path": "battle/sprites/back-shiny/10289.png",
-   "bytes": 629,
-   "sha256": "83dc637766d14d51346baa8c81745f10c0baeee3df15e65d96206a1140b99e84",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/scrafty.png"
+   "bytes": 8059,
+   "sha256": "b94519376bf67e57cd3b5d7984faa1b63e278027f8c77ac64f277b4145cc2860",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/scrafty-mega.png"
   },
   "battle/sprites/back-shiny/10290": {
    "path": "battle/sprites/back-shiny/10290.png",
-   "bytes": 912,
-   "sha256": "6d287da56be86b60a3e14e1d23b5b10212b0e1c5cdd563095055ffde225e5b24",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/eelektross.png"
+   "bytes": 7249,
+   "sha256": "5bc47956bdb4114939742c049ff79d6a6dcee928849dabe2c0d0e37b5c588835",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/eelektross-mega.png"
   },
   "battle/sprites/back-shiny/10291": {
    "path": "battle/sprites/back-shiny/10291.png",
@@ -29049,9 +29049,9 @@
   },
   "battle/sprites/back-shiny/10295": {
    "path": "battle/sprites/back-shiny/10295.png",
-   "bytes": 783,
-   "sha256": "f07f2af5311e390c1df3aba73598750493c6c0504d10e769cc180fe1d07b51e5",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/pyroar.png"
+   "bytes": 10216,
+   "sha256": "db0b72f112f72d19e4bf2554e47cd53e11f61ab8f79c6418d5d04ef2173cbc85",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/pyroar-mega.png"
   },
   "battle/sprites/back-shiny/10296": {
    "path": "battle/sprites/back-shiny/10296.png",
@@ -29061,21 +29061,21 @@
   },
   "battle/sprites/back-shiny/10297": {
    "path": "battle/sprites/back-shiny/10297.png",
-   "bytes": 997,
-   "sha256": "261fb05d727c2772103737d43abdb93282bf9b039ba5c473e272d2e9476f11d0",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/malamar.png"
+   "bytes": 7177,
+   "sha256": "f4225927b45e917f1cea9b807e88d9cafcc2c3baee67f0981336046a6a8006e0",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/malamar-mega.png"
   },
   "battle/sprites/back-shiny/10298": {
    "path": "battle/sprites/back-shiny/10298.png",
-   "bytes": 1105,
-   "sha256": "715f7b2d464c3dee31afc38b0dce4f88739e84274af5f003f7c00fccbbddd779",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/barbaracle.png"
+   "bytes": 10871,
+   "sha256": "5db2a70e9e7819cbf338787f31cdb1f7e543fbd9bf544ade2f800fb96a792e33",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/barbaracle-mega.png"
   },
   "battle/sprites/back-shiny/10299": {
    "path": "battle/sprites/back-shiny/10299.png",
-   "bytes": 914,
-   "sha256": "33f36a5e86fa1698223fb281e19d8363ee461333e50f0c9b289f8f3ed828f5ca",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/dragalge.png"
+   "bytes": 9886,
+   "sha256": "581c80ca0a037f6980f397ddafe914e6b61f2436983c94ad64abd70b1e2b37be",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/dragalge-mega.png"
   },
   "battle/sprites/back-shiny/103": {
    "path": "battle/sprites/back-shiny/103.png",
@@ -29091,9 +29091,9 @@
   },
   "battle/sprites/back-shiny/10301": {
    "path": "battle/sprites/back-shiny/10301.png",
-   "bytes": 873,
-   "sha256": "7292eb4d212d9fd190e52265f020ccd0f553250137275c42a0947dc78f14bf77",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/zygarde.png"
+   "bytes": 9170,
+   "sha256": "a3447b803b2403edd5b0bd148807212d2bbf5ae55fab0e0fba851d8de1ee66e1",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/zygarde-mega.png"
   },
   "battle/sprites/back-shiny/10302": {
    "path": "battle/sprites/back-shiny/10302.png",
@@ -29103,21 +29103,21 @@
   },
   "battle/sprites/back-shiny/10303": {
    "path": "battle/sprites/back-shiny/10303.png",
-   "bytes": 697,
-   "sha256": "d11dc2fae387130c6995b9c278a107a35358cea6e51204387e634c51c6cc64e6",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/falinks.png"
+   "bytes": 7891,
+   "sha256": "394cbd4563644c59e07e352498966fe604e9dc2a6c911474fe8f296e48cc29d9",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/falinks-mega.png"
   },
   "battle/sprites/back-shiny/10304": {
    "path": "battle/sprites/back-shiny/10304.png",
-   "bytes": 767,
-   "sha256": "d770fe26ad0ab4dcd22885256ad7dbe7765bfec9a6d73f057b566a5ab8cf6cd8",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/raichu.png"
+   "bytes": 8397,
+   "sha256": "95b465b41c22334ddaf6ffe5981d04cc525e8ffd2fc5803e8a963cb443ed325d",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/raichu-megax.png"
   },
   "battle/sprites/back-shiny/10305": {
    "path": "battle/sprites/back-shiny/10305.png",
-   "bytes": 767,
-   "sha256": "d770fe26ad0ab4dcd22885256ad7dbe7765bfec9a6d73f057b566a5ab8cf6cd8",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/raichu.png"
+   "bytes": 8509,
+   "sha256": "e7d1d710b1ad342a55035b514a6493808f0fc627780f20a3002ef1e7effb451b",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/raichu-megay.png"
   },
   "battle/sprites/back-shiny/10306": {
    "path": "battle/sprites/back-shiny/10306.png",
@@ -29127,39 +29127,39 @@
   },
   "battle/sprites/back-shiny/10307": {
    "path": "battle/sprites/back-shiny/10307.png",
-   "bytes": 648,
-   "sha256": "7ce2f5e2ba168cc4f4bb496b21be07a8ac3dd82e9d583d5595668dd44def84c0",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/absol.png"
+   "bytes": 10913,
+   "sha256": "6d9811acbe204d652437545a959d8e52f6df581ab61d7551adbc0351b72eacb5",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/absol-megaz.png"
   },
   "battle/sprites/back-shiny/10308": {
    "path": "battle/sprites/back-shiny/10308.png",
-   "bytes": 712,
-   "sha256": "40bdecbe7946bfc9f0f39136eaa6dea981595a230ecac449f012a4345f5b12b7",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/staraptor.png"
+   "bytes": 11200,
+   "sha256": "e724991a36f56cacd9dbc93754255648499e78fd8aab054ef03b4e2c63c82471",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/staraptor-mega.png"
   },
   "battle/sprites/back-shiny/10309": {
    "path": "battle/sprites/back-shiny/10309.png",
-   "bytes": 889,
-   "sha256": "900fb33a99ce04c8a0775bb44dbb6d5df10bdf22a925620c1d1e3e5b08fbdf84",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/garchomp.png"
+   "bytes": 7155,
+   "sha256": "9866db0011d9b9c67e56bc6bb974a9f66682a029a85dc7f7a2f439e8824b4491",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/garchomp-megaz.png"
   },
   "battle/sprites/back-shiny/10310": {
    "path": "battle/sprites/back-shiny/10310.png",
-   "bytes": 672,
-   "sha256": "25e98fe993ac11088adb751e30f9dc1d05aa3f2e39bbb82ab365adf30f735c37",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/lucario.png"
+   "bytes": 10376,
+   "sha256": "e40f3d9ff63473bb72a08a3fe8bb2281aeb9f4bdf36a670d4c8d63e69cecc115",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/lucario-megaz.png"
   },
   "battle/sprites/back-shiny/10311": {
    "path": "battle/sprites/back-shiny/10311.png",
-   "bytes": 925,
-   "sha256": "1234c9edfef6ef6da20f7b5512e9c7e6a0b00084c0349c2c6de245e13f4e5f4d",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/heatran.png"
+   "bytes": 11274,
+   "sha256": "3f590eb75f9d5fba3429ec024201a15931c367debd69a3797e8f13c065d942e5",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/heatran-mega.png"
   },
   "battle/sprites/back-shiny/10312": {
    "path": "battle/sprites/back-shiny/10312.png",
-   "bytes": 710,
-   "sha256": "8b789223b88d402e405b1f82c2f28bbc863e9ce5a76ce0679d8beecb5b8ea62c",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/darkrai.png"
+   "bytes": 5019,
+   "sha256": "f9bccbd642ae6e8b78770b59da9a36f1fcf717810aec261fe29dd3cd6fd56b8d",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/darkrai-mega.png"
   },
   "battle/sprites/back-shiny/10313": {
    "path": "battle/sprites/back-shiny/10313.png",
@@ -29181,27 +29181,27 @@
   },
   "battle/sprites/back-shiny/10316": {
    "path": "battle/sprites/back-shiny/10316.png",
-   "bytes": 1121,
-   "sha256": "3a0ec1a43c1ab5d8dc1981005a53aae54e8727d086bab7eed0973cec8590e6b4",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/golisopod.png"
+   "bytes": 13685,
+   "sha256": "839d0e01525c6c32274f3364054c8d272b781dac0d1c20aba7eb11cff6779cf1",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/golisopod-mega.png"
   },
   "battle/sprites/back-shiny/10317": {
    "path": "battle/sprites/back-shiny/10317.png",
-   "bytes": 698,
-   "sha256": "22562a4f3fd24b0e1bcd84c320fc714997509fb6eb7c59c15c13d8a6edd384e1",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/magearna.png"
+   "bytes": 8961,
+   "sha256": "5dbefb048dccd1dfecbb829219b6df7d5ace3fe268353e6ac13ba78c88a36c87",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/magearna-mega.png"
   },
   "battle/sprites/back-shiny/10318": {
    "path": "battle/sprites/back-shiny/10318.png",
-   "bytes": 698,
-   "sha256": "22562a4f3fd24b0e1bcd84c320fc714997509fb6eb7c59c15c13d8a6edd384e1",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/magearna.png"
+   "bytes": 10070,
+   "sha256": "b3f05486ff75014aa516f484dd25278ebd2220f7e6fc0793af0e7d4b55ea3b4d",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/magearna-originalmega.png"
   },
   "battle/sprites/back-shiny/10319": {
    "path": "battle/sprites/back-shiny/10319.png",
-   "bytes": 861,
-   "sha256": "660095cd3e20f81cb2db2d3720c84a51e15c582cd42ca339193cefcd18cd1363",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/zeraora.png"
+   "bytes": 9006,
+   "sha256": "645935bf2f67f563ffa6d33e40e326dbbc3d350a856e25366062cea9834913d2",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/zeraora-mega.png"
   },
   "battle/sprites/back-shiny/10320": {
    "path": "battle/sprites/back-shiny/10320.png",
@@ -29217,27 +29217,27 @@
   },
   "battle/sprites/back-shiny/10322": {
    "path": "battle/sprites/back-shiny/10322.png",
-   "bytes": 409,
-   "sha256": "33a82393e945376e03bc56ce2a9ef2e86211e003c4d1822a9d9cc71c99be7f3e",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/tatsugiri.png"
+   "bytes": 10048,
+   "sha256": "6ad907da061e5050f348066f035ebcc9dcd185fa33319acf528c5a4b0638374a",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/tatsugiri-curlymega.png"
   },
   "battle/sprites/back-shiny/10323": {
    "path": "battle/sprites/back-shiny/10323.png",
-   "bytes": 409,
-   "sha256": "33a82393e945376e03bc56ce2a9ef2e86211e003c4d1822a9d9cc71c99be7f3e",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/tatsugiri.png"
+   "bytes": 10048,
+   "sha256": "a2bfc71d972bb09bc4b6ff31440754381d54bca4a5a764ea9745ec2e6108718a",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/tatsugiri-droopymega.png"
   },
   "battle/sprites/back-shiny/10324": {
    "path": "battle/sprites/back-shiny/10324.png",
-   "bytes": 409,
-   "sha256": "33a82393e945376e03bc56ce2a9ef2e86211e003c4d1822a9d9cc71c99be7f3e",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/tatsugiri.png"
+   "bytes": 10048,
+   "sha256": "fe5919d019389f3c10ba816918277efabda736e5d4313a1dccb14f559b8dab3c",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/tatsugiri-stretchymega.png"
   },
   "battle/sprites/back-shiny/10325": {
    "path": "battle/sprites/back-shiny/10325.png",
-   "bytes": 967,
-   "sha256": "1306cc9acc3c1b0f5306b931c460034ffd2bd966d51c1aabd51e788399c11c60",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/baxcalibur.png"
+   "bytes": 6615,
+   "sha256": "76b78846f681592df3d1e4ff8700ca364a36a8f377e262062b6506ac56975319",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back-shiny/baxcalibur-mega.png"
   },
   "battle/sprites/back-shiny/104": {
    "path": "battle/sprites/back-shiny/104.png",
@@ -36351,9 +36351,9 @@
   },
   "battle/sprites/back/10116": {
    "path": "battle/sprites/back/10116.png",
-   "bytes": 839,
-   "sha256": "df7d573fd298b762e870a9c21cae55f404da150fca486886f1840fd06db7978e",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/greninja.png"
+   "bytes": 7657,
+   "sha256": "a37bbec2e056d7af523dc217906405143ae12771165b34c91fa0f6c9b5f597c1",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/greninja-bond.png"
   },
   "battle/sprites/back/10117": {
    "path": "battle/sprites/back/10117.png",
@@ -37095,9 +37095,9 @@
   },
   "battle/sprites/back/10228": {
    "path": "battle/sprites/back/10228.png",
-   "bytes": 896,
-   "sha256": "8896fffa46507759f7d7aff0b49f5aedeea991c1169ceed958f77892243578e2",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/toxtricity.png"
+   "bytes": 1687,
+   "sha256": "6c8403d2586ade3e988476a09ba4425283e2ce382b99a35a40cfb2db046faee5",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/toxtricity-lowkeygmax.png"
   },
   "battle/sprites/back/10229": {
    "path": "battle/sprites/back/10229.png",
@@ -37473,21 +37473,21 @@
   },
   "battle/sprites/back/10288": {
    "path": "battle/sprites/back/10288.png",
-   "bytes": 1136,
-   "sha256": "1155e32cf4a0109e8bcafd078b71fd8a8dd21cefef7cde8a431a1318a06a4601",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/scolipede.png"
+   "bytes": 8775,
+   "sha256": "535013a772a7f708c67a29d5c68ddacc6d534f8e4bb60465af796f485248ca3a",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/scolipede-mega.png"
   },
   "battle/sprites/back/10289": {
    "path": "battle/sprites/back/10289.png",
-   "bytes": 629,
-   "sha256": "c1de4fdc7efa7960f13c4ff08c6d1fc63107daec6e304a1c5548a5310129cbea",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/scrafty.png"
+   "bytes": 8226,
+   "sha256": "de38128ad89d1a79f7d54bf28dac43bd7d0fa9fdb9195f7d208d023527916d35",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/scrafty-mega.png"
   },
   "battle/sprites/back/10290": {
    "path": "battle/sprites/back/10290.png",
-   "bytes": 912,
-   "sha256": "b56b6dc4c9c752740e8494ac199a5ff26146a393b0b7e5ccd33854cc09939f85",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/eelektross.png"
+   "bytes": 7230,
+   "sha256": "67b23ae3999fd223fd973f5f281c341ee65e4dd9c95b07597d8aa9cf4576e161",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/eelektross-mega.png"
   },
   "battle/sprites/back/10291": {
    "path": "battle/sprites/back/10291.png",
@@ -37515,9 +37515,9 @@
   },
   "battle/sprites/back/10295": {
    "path": "battle/sprites/back/10295.png",
-   "bytes": 797,
-   "sha256": "b4ed4c051e930b99bdf190dfe1c02594efd4f31d1d4985bdaa8912627c94fa77",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/pyroar.png"
+   "bytes": 9749,
+   "sha256": "bfa0cf6613468866e1f5e7d34d34bf314239e5d6099464c1ad450a4c29a09513",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/pyroar-mega.png"
   },
   "battle/sprites/back/10296": {
    "path": "battle/sprites/back/10296.png",
@@ -37527,21 +37527,21 @@
   },
   "battle/sprites/back/10297": {
    "path": "battle/sprites/back/10297.png",
-   "bytes": 997,
-   "sha256": "c7575bd13a18120ab689257544eca26dcdacddfb8157500f769590e3774b6b15",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/malamar.png"
+   "bytes": 7221,
+   "sha256": "5ebaed0619c0f1b6cb3bf3a4415c5acdcd18c03a13542393c8dd0ce98001dd6d",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/malamar-mega.png"
   },
   "battle/sprites/back/10298": {
    "path": "battle/sprites/back/10298.png",
-   "bytes": 1104,
-   "sha256": "a98e3c04b42be44c5b968c542a81042a39908f1eef1dbd98c63899a94cfa21dc",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/barbaracle.png"
+   "bytes": 10159,
+   "sha256": "c656b997346aac0a09946ccc81fe11822eed85b66e9f357b87e39e7d8a249cfe",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/barbaracle-mega.png"
   },
   "battle/sprites/back/10299": {
    "path": "battle/sprites/back/10299.png",
-   "bytes": 912,
-   "sha256": "c67b75b8fad67311a99e7595c95c5b963da5bb0333302dc979a35d32b660b941",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/dragalge.png"
+   "bytes": 9824,
+   "sha256": "fe8279dac92d57d1a08f25a9ea4a84db9c92ea9ef088743ecae78805374a471a",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/dragalge-mega.png"
   },
   "battle/sprites/back/103": {
    "path": "battle/sprites/back/103.png",
@@ -37557,9 +37557,9 @@
   },
   "battle/sprites/back/10301": {
    "path": "battle/sprites/back/10301.png",
-   "bytes": 886,
-   "sha256": "7b710767cb409fb4a0ab50a8882aca87278bd37afcaf68b048f48be9006f551e",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/zygarde.png"
+   "bytes": 10068,
+   "sha256": "c440b41ce84855aad1e49e5a31699c1fdae05c01c7aa9648d465722e358a68ff",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/zygarde-mega.png"
   },
   "battle/sprites/back/10302": {
    "path": "battle/sprites/back/10302.png",
@@ -37569,21 +37569,21 @@
   },
   "battle/sprites/back/10303": {
    "path": "battle/sprites/back/10303.png",
-   "bytes": 696,
-   "sha256": "ff2dc8db7867977df84535e310d1ca082302180342f610fa038ccecfec03f795",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/falinks.png"
+   "bytes": 7945,
+   "sha256": "d8cc9d2118546be3068e96157dfb1373b8c6fa2cfb89965f0c5072239036e9c8",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/falinks-mega.png"
   },
   "battle/sprites/back/10304": {
    "path": "battle/sprites/back/10304.png",
-   "bytes": 768,
-   "sha256": "fde0278a29fdf2de553e7df02445da3d2ab3a3d57f5dea31d8a50b52bc78a606",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/raichu.png"
+   "bytes": 8424,
+   "sha256": "bbdcf050aea8201a30b15dc602653a6dfe40ca5959265b3e6217af10f4fda91a",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/raichu-megax.png"
   },
   "battle/sprites/back/10305": {
    "path": "battle/sprites/back/10305.png",
-   "bytes": 768,
-   "sha256": "fde0278a29fdf2de553e7df02445da3d2ab3a3d57f5dea31d8a50b52bc78a606",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/raichu.png"
+   "bytes": 8544,
+   "sha256": "1e6c6360cc84e9f93379edb022e9415af7458277defa31e24571ab2deca782e4",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/raichu-megay.png"
   },
   "battle/sprites/back/10306": {
    "path": "battle/sprites/back/10306.png",
@@ -37593,39 +37593,39 @@
   },
   "battle/sprites/back/10307": {
    "path": "battle/sprites/back/10307.png",
-   "bytes": 648,
-   "sha256": "e2802dab15fcec10546c729328d8eac5d075625129f470f4c4a8ea340e374b58",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/absol.png"
+   "bytes": 10638,
+   "sha256": "a05bfb27e974de9084f616f19178671e999ba05f1267893a0e70dab4384be0fd",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/absol-megaz.png"
   },
   "battle/sprites/back/10308": {
    "path": "battle/sprites/back/10308.png",
-   "bytes": 713,
-   "sha256": "4f84c9dd54678464846294ca95e8cc35ca4e1be35c07a7e38efc1b63746f01ce",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/staraptor.png"
+   "bytes": 11077,
+   "sha256": "62f5d362e3fab708ca290b1ffb1c162f3fa27eaec4c4a8f6a3afa50bdef39a34",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/staraptor-mega.png"
   },
   "battle/sprites/back/10309": {
    "path": "battle/sprites/back/10309.png",
-   "bytes": 889,
-   "sha256": "8f074fa17c5c07241b4a5c3b7d8272d0422b6322f4e3016c1f92423063d3dd37",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/garchomp.png"
+   "bytes": 7261,
+   "sha256": "f146f7d97cf3d041164aa130a8737fb4dc97364adb400ec6e9ee31507b1ca609",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/garchomp-megaz.png"
   },
   "battle/sprites/back/10310": {
    "path": "battle/sprites/back/10310.png",
-   "bytes": 673,
-   "sha256": "98a1e4e24ab768826b93c4cedcfc3e23a2dbbbbce64db98a3e1fdd611f063075",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/lucario.png"
+   "bytes": 10270,
+   "sha256": "5149535e04f6e4318ff14cbe65fb7f7c004e0fe8fc863a56e0ee107a5b628056",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/lucario-megaz.png"
   },
   "battle/sprites/back/10311": {
    "path": "battle/sprites/back/10311.png",
-   "bytes": 925,
-   "sha256": "6d8522665bfcecf586a00814d24b61b23c638a4da2c3909f4e2a4d7d6219a5e0",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/heatran.png"
+   "bytes": 10999,
+   "sha256": "a9db3bc964d3ae65f4f987394db550315854157bbda390345609f0d2e780008d",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/heatran-mega.png"
   },
   "battle/sprites/back/10312": {
    "path": "battle/sprites/back/10312.png",
-   "bytes": 710,
-   "sha256": "dbeb951a080d7e4c9f64a7b39e6fe17459959f9f5c6f85beac5d8950721afe35",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/darkrai.png"
+   "bytes": 4139,
+   "sha256": "089ad986e087f91ed12543ab5d2d1bdbe44ef21d40093f2d8b24ea2253573728",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/darkrai-mega.png"
   },
   "battle/sprites/back/10313": {
    "path": "battle/sprites/back/10313.png",
@@ -37647,27 +37647,27 @@
   },
   "battle/sprites/back/10316": {
    "path": "battle/sprites/back/10316.png",
-   "bytes": 1121,
-   "sha256": "e689435872a41b157e006809fbb033327e308d8174dd6e997f2f9994625d0fc1",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/golisopod.png"
+   "bytes": 13005,
+   "sha256": "41b96749f75489e554a525a77887cae5fbe8f2b043bfb9597cc9540b958a9f7e",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/golisopod-mega.png"
   },
   "battle/sprites/back/10317": {
    "path": "battle/sprites/back/10317.png",
-   "bytes": 695,
-   "sha256": "181e5476ec250eefea5db3ac31958ccbc9a89944bb984231566adbbc94c90283",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/magearna.png"
+   "bytes": 10059,
+   "sha256": "b2e0ec2c0144c5f8641565f936fa5010e4efaf346a487157531397a8399a025a",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/magearna-mega.png"
   },
   "battle/sprites/back/10318": {
    "path": "battle/sprites/back/10318.png",
-   "bytes": 695,
-   "sha256": "181e5476ec250eefea5db3ac31958ccbc9a89944bb984231566adbbc94c90283",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/magearna.png"
+   "bytes": 10184,
+   "sha256": "2c587659abde46d991bca7fb5ffd1fbc056360a4f53f0157da9da4e0b9b79345",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/magearna-originalmega.png"
   },
   "battle/sprites/back/10319": {
    "path": "battle/sprites/back/10319.png",
-   "bytes": 861,
-   "sha256": "f57e64a19b2299813a24fc5f47588f514e0792dd683920c06c49d4792ea36572",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/zeraora.png"
+   "bytes": 9009,
+   "sha256": "e3d29bcb4006e22a71395a4b5b2c0825fb55ab15f924cc4a85d8fcc0a54de7f8",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/zeraora-mega.png"
   },
   "battle/sprites/back/10320": {
    "path": "battle/sprites/back/10320.png",
@@ -37683,27 +37683,27 @@
   },
   "battle/sprites/back/10322": {
    "path": "battle/sprites/back/10322.png",
-   "bytes": 409,
-   "sha256": "ab6105b76ebb9c8f08925542c3989fbaee28ad1f65babfaac6a9c2429a46fe42",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/tatsugiri.png"
+   "bytes": 10067,
+   "sha256": "5bd8b7a84c290ec7f315d89ce0459674d68e52734dbc9855cecb57a2eb2cf33e",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/tatsugiri-curlymega.png"
   },
   "battle/sprites/back/10323": {
    "path": "battle/sprites/back/10323.png",
-   "bytes": 409,
-   "sha256": "ab6105b76ebb9c8f08925542c3989fbaee28ad1f65babfaac6a9c2429a46fe42",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/tatsugiri.png"
+   "bytes": 10073,
+   "sha256": "f788c7df856e7d861c4ea8215d2228efd793951e200016274864798e4b98f984",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/tatsugiri-droopymega.png"
   },
   "battle/sprites/back/10324": {
    "path": "battle/sprites/back/10324.png",
-   "bytes": 409,
-   "sha256": "ab6105b76ebb9c8f08925542c3989fbaee28ad1f65babfaac6a9c2429a46fe42",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/tatsugiri.png"
+   "bytes": 10066,
+   "sha256": "2184f189e3802ff15f0d3af0e033a50d0147c29f263af1b916848255dd868e19",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/tatsugiri-stretchymega.png"
   },
   "battle/sprites/back/10325": {
    "path": "battle/sprites/back/10325.png",
-   "bytes": 967,
-   "sha256": "df072d370da6a74e5c6edb462beb05ad3105af4adaec3e2a4450a36f57ff3964",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/baxcalibur.png"
+   "bytes": 6576,
+   "sha256": "cf12a613e7104cfb648bd4c331770dc4a23f4b7f20beafd5ff3ddeaa57ac3ff9",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-back/baxcalibur-mega.png"
   },
   "battle/sprites/back/104": {
    "path": "battle/sprites/back/104.png",
@@ -48117,9 +48117,9 @@
   },
   "battle/sprites/front-shiny/10116": {
    "path": "battle/sprites/front-shiny/10116.png",
-   "bytes": 1001,
-   "sha256": "5481d19e49c95bdc3c3f51cc82dfa6650c02bb92bd9c2c02cb58bad4407eb4ff",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/greninja.png"
+   "bytes": 6978,
+   "sha256": "d2ec118c91dfb8445325cef1b95bb298e30630d752d7275701602fcf44d2288a",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/greninja-bond.png"
   },
   "battle/sprites/front-shiny/10117": {
    "path": "battle/sprites/front-shiny/10117.png",
@@ -48459,8 +48459,8 @@
   },
   "battle/sprites/front-shiny/10168": {
    "path": "battle/sprites/front-shiny/10168.png",
-   "bytes": 13916,
-   "sha256": "a409f2c82a15e735d24fd47200f0a1fdc28ade8d8d9b1fbbec27af652d575817",
+   "bytes": 1185,
+   "sha256": "b7a18c413e56303949c46a264aa3b0afc06b2e8099fd97bb2e3b4185bc300565",
    "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/mrmime-galar.png"
   },
   "battle/sprites/front-shiny/10169": {
@@ -48861,9 +48861,9 @@
   },
   "battle/sprites/front-shiny/10228": {
    "path": "battle/sprites/front-shiny/10228.png",
-   "bytes": 993,
-   "sha256": "930a65d4156b63dc49939de4ad4c61d240566cd7587b68ef166e75fd51cc00b9",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/toxtricity.png"
+   "bytes": 1423,
+   "sha256": "9d45e596e49625161d7420c6e0a160a7764a2c608ca4fd9b18dbdfdc4edc99f5",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/toxtricity-lowkeygmax.png"
   },
   "battle/sprites/front-shiny/10229": {
    "path": "battle/sprites/front-shiny/10229.png",
@@ -49239,21 +49239,21 @@
   },
   "battle/sprites/front-shiny/10288": {
    "path": "battle/sprites/front-shiny/10288.png",
-   "bytes": 1187,
-   "sha256": "587bb4a8c209844e029952158136409f3958f6ab9fd224dedbeb98bf305ac82e",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/scolipede.png"
+   "bytes": 8894,
+   "sha256": "f873f5452a9d9448c93adf531698c24709fc2107955986744a3cecedd35c8ce4",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/scolipede-mega.png"
   },
   "battle/sprites/front-shiny/10289": {
    "path": "battle/sprites/front-shiny/10289.png",
-   "bytes": 711,
-   "sha256": "8a006417ed0a73818110da7b3a442fe19794dae3227d5ca229df4bfef2ebf3b4",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/scrafty.png"
+   "bytes": 8059,
+   "sha256": "0276d9495608a66d6f079a6290bb8a8c9a8d41dcd1bd7354ffe0bd3beb0d5275",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/scrafty-mega.png"
   },
   "battle/sprites/front-shiny/10290": {
    "path": "battle/sprites/front-shiny/10290.png",
-   "bytes": 1016,
-   "sha256": "b43fc92bddc25e3f92c5f9d90d0fde1512d748143ac9316e5e6040d093ad7b10",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/eelektross.png"
+   "bytes": 7225,
+   "sha256": "3748e163ed7c4f479b0be0ce5e2ab66bde7c898bcb7d9d64c02f754f3cf5536f",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/eelektross-mega.png"
   },
   "battle/sprites/front-shiny/10291": {
    "path": "battle/sprites/front-shiny/10291.png",
@@ -49281,9 +49281,9 @@
   },
   "battle/sprites/front-shiny/10295": {
    "path": "battle/sprites/front-shiny/10295.png",
-   "bytes": 981,
-   "sha256": "e9337dc68372824df02aef6e0700358040e621e2838c2789133698d089734f92",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/pyroar.png"
+   "bytes": 10196,
+   "sha256": "6a98f9b03913fcf92786d7dae0bc36b67d305eaf4e2c6b843f3973fdbebe1f3c",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/pyroar-mega.png"
   },
   "battle/sprites/front-shiny/10296": {
    "path": "battle/sprites/front-shiny/10296.png",
@@ -49293,21 +49293,21 @@
   },
   "battle/sprites/front-shiny/10297": {
    "path": "battle/sprites/front-shiny/10297.png",
-   "bytes": 1022,
-   "sha256": "4ba975dcb63a8d3d3292ee4782aa9be4f53b80277fc5b7f11588c38e898e5cdc",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/malamar.png"
+   "bytes": 7215,
+   "sha256": "53fd351f8c349d8ab7d50dd8a62e2844fdc9806f7503f9a4bcfb987b137c7321",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/malamar-mega.png"
   },
   "battle/sprites/front-shiny/10298": {
    "path": "battle/sprites/front-shiny/10298.png",
-   "bytes": 1318,
-   "sha256": "54763d47aae117aa8fbf792e29ce59f1c74c74d3ae1ac9caf42eb3ccc2570f5a",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/barbaracle.png"
+   "bytes": 10874,
+   "sha256": "bda7cd277002b44abf53274cfdc65882fc746ca2684dfc11860f1883b79d9d55",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/barbaracle-mega.png"
   },
   "battle/sprites/front-shiny/10299": {
    "path": "battle/sprites/front-shiny/10299.png",
-   "bytes": 987,
-   "sha256": "ce44084e3454dcf05376d4c526372db64e44b19250fea4013b117a4a89b0586b",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/dragalge.png"
+   "bytes": 9889,
+   "sha256": "7d3ec81d2cec7b261dacf789675cab7372b7782f387db19ae5a5564bb1d3d14d",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/dragalge-mega.png"
   },
   "battle/sprites/front-shiny/103": {
    "path": "battle/sprites/front-shiny/103.png",
@@ -49323,9 +49323,9 @@
   },
   "battle/sprites/front-shiny/10301": {
    "path": "battle/sprites/front-shiny/10301.png",
-   "bytes": 1152,
-   "sha256": "42ce1f26efd2c8895ec29f2113627a71e33cf05342d9482a547c2571ca07a3b2",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/zygarde.png"
+   "bytes": 9311,
+   "sha256": "65d00c399983595f19d3ed9db7df0f18890e196209e8c9c46b14e84ff323e553",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/zygarde-mega.png"
   },
   "battle/sprites/front-shiny/10302": {
    "path": "battle/sprites/front-shiny/10302.png",
@@ -49335,21 +49335,21 @@
   },
   "battle/sprites/front-shiny/10303": {
    "path": "battle/sprites/front-shiny/10303.png",
-   "bytes": 897,
-   "sha256": "b1aea13bc516da1b5ddcaf7e449d0a2c8e0449c33fb9b37a678c2a5929dd4d4e",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/falinks.png"
+   "bytes": 7857,
+   "sha256": "51bc8dacb0523d914ba80fb065bc8e543c8dfc739792f9ae48145712b7088284",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/falinks-mega.png"
   },
   "battle/sprites/front-shiny/10304": {
    "path": "battle/sprites/front-shiny/10304.png",
-   "bytes": 819,
-   "sha256": "3f6a85ef34084c2e4a7a02f8fd38c6ff61151314a2480492339fbe966a595713",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/raichu.png"
+   "bytes": 8417,
+   "sha256": "488f56afe4cc1e47690ff90d89bc03c1f191e49d67a7a5907146e82af2297f47",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/raichu-megax.png"
   },
   "battle/sprites/front-shiny/10305": {
    "path": "battle/sprites/front-shiny/10305.png",
-   "bytes": 819,
-   "sha256": "3f6a85ef34084c2e4a7a02f8fd38c6ff61151314a2480492339fbe966a595713",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/raichu.png"
+   "bytes": 8417,
+   "sha256": "3c82f19c4a229cbc25a81f43acef042f7e628e366ba20a05dce9637732b035b0",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/raichu-megay.png"
   },
   "battle/sprites/front-shiny/10306": {
    "path": "battle/sprites/front-shiny/10306.png",
@@ -49365,9 +49365,9 @@
   },
   "battle/sprites/front-shiny/10308": {
    "path": "battle/sprites/front-shiny/10308.png",
-   "bytes": 846,
-   "sha256": "244d1f726870231a8d0e8ea898138699e42dab5ece0d41c06c7a64d06f5ed265",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/staraptor.png"
+   "bytes": 11173,
+   "sha256": "8aaf98e8a52b9e30a54fc2b8d00916ce16c264203c3f7b0b85211c2ac9458eae",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/staraptor-mega.png"
   },
   "battle/sprites/front-shiny/10309": {
    "path": "battle/sprites/front-shiny/10309.png",
@@ -49383,15 +49383,15 @@
   },
   "battle/sprites/front-shiny/10311": {
    "path": "battle/sprites/front-shiny/10311.png",
-   "bytes": 1031,
-   "sha256": "632ab5e6d52dd589a7c37163d9e51864a2b71a74c9c6f2e36e5cb5d619a9a749",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/heatran.png"
+   "bytes": 11211,
+   "sha256": "d05b710abe555de841ab3a2598db6fff419ba48e424cb1b081392a18af5e3c1e",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/heatran-mega.png"
   },
   "battle/sprites/front-shiny/10312": {
    "path": "battle/sprites/front-shiny/10312.png",
-   "bytes": 820,
-   "sha256": "5766358289985f749cce2e65ca9050b158b940efda14377cdf1f4f41f203580c",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/darkrai.png"
+   "bytes": 5040,
+   "sha256": "ee7498b219e1f7e6b136cb50af48d6d8214bd49df2e4edccab0dce16b95b7bc0",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/darkrai-mega.png"
   },
   "battle/sprites/front-shiny/10313": {
    "path": "battle/sprites/front-shiny/10313.png",
@@ -49419,21 +49419,21 @@
   },
   "battle/sprites/front-shiny/10317": {
    "path": "battle/sprites/front-shiny/10317.png",
-   "bytes": 768,
-   "sha256": "8e1ed7037788a8db062fdd793dfc7ee23b047e9f01fced51fa3ad4df1c4bd1d1",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/magearna.png"
+   "bytes": 8900,
+   "sha256": "bdb5da76a1a4e05f605379a14db4ba9b5d0d6e1dd09fae005f5dc454737a776c",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/magearna-mega.png"
   },
   "battle/sprites/front-shiny/10318": {
    "path": "battle/sprites/front-shiny/10318.png",
-   "bytes": 768,
-   "sha256": "8e1ed7037788a8db062fdd793dfc7ee23b047e9f01fced51fa3ad4df1c4bd1d1",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/magearna.png"
+   "bytes": 10126,
+   "sha256": "39ca9b61111f55c0229112c2a22710a37147fe2276ff8b3774e3226b1c2277fe",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/magearna-originalmega.png"
   },
   "battle/sprites/front-shiny/10319": {
    "path": "battle/sprites/front-shiny/10319.png",
-   "bytes": 1036,
-   "sha256": "f30348a9a3381b06c824182073d1c6ba29e2e30d6e6d3d7e9931554d950c1845",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/zeraora.png"
+   "bytes": 8988,
+   "sha256": "f4a41d198eb73455e6d86ee0b76c16449e7f9b3a7cc96a3b1bfd396a046daf13",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/zeraora-mega.png"
   },
   "battle/sprites/front-shiny/10320": {
    "path": "battle/sprites/front-shiny/10320.png",
@@ -49449,21 +49449,21 @@
   },
   "battle/sprites/front-shiny/10322": {
    "path": "battle/sprites/front-shiny/10322.png",
-   "bytes": 411,
-   "sha256": "55e7469f4fea82f9ab1b693138b829faabb9e3901eee5d361c76cb7665a09b39",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/tatsugiri.png"
+   "bytes": 9963,
+   "sha256": "8fffbbd5951f537143384b4d26c99c9bc89422852e86ea71464e4f12dcf78d96",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/tatsugiri-curlymega.png"
   },
   "battle/sprites/front-shiny/10323": {
    "path": "battle/sprites/front-shiny/10323.png",
-   "bytes": 411,
-   "sha256": "55e7469f4fea82f9ab1b693138b829faabb9e3901eee5d361c76cb7665a09b39",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/tatsugiri.png"
+   "bytes": 9961,
+   "sha256": "9159006cb2a1f135bf699902329b9cc292caac7d4bc6b734522683f891faaaa7",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/tatsugiri-droopymega.png"
   },
   "battle/sprites/front-shiny/10324": {
    "path": "battle/sprites/front-shiny/10324.png",
-   "bytes": 411,
-   "sha256": "55e7469f4fea82f9ab1b693138b829faabb9e3901eee5d361c76cb7665a09b39",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/tatsugiri.png"
+   "bytes": 9961,
+   "sha256": "4821b10d83dad5364f55066e25020d6038753bd1d49b7548b4b12a360df9785a",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5-shiny/tatsugiri-stretchymega.png"
   },
   "battle/sprites/front-shiny/10325": {
    "path": "battle/sprites/front-shiny/10325.png",
@@ -56583,9 +56583,9 @@
   },
   "battle/sprites/front/10116": {
    "path": "battle/sprites/front/10116.png",
-   "bytes": 984,
-   "sha256": "7d4986d5646a61ee426e7eb5eabfe7f9d656b34d6d95792336d10af07198d071",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/greninja.png"
+   "bytes": 7558,
+   "sha256": "a0fb43145e5247866090d8bcfc99b3bd375d96b093cd329f09c6643485c51b35",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/greninja-bond.png"
   },
   "battle/sprites/front/10117": {
    "path": "battle/sprites/front/10117.png",
@@ -57327,9 +57327,9 @@
   },
   "battle/sprites/front/10228": {
    "path": "battle/sprites/front/10228.png",
-   "bytes": 993,
-   "sha256": "7ac219c2ab001ea74d26b935a60b722988faeb8e6dd3f5e3f3ae90e19df26671",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/toxtricity.png"
+   "bytes": 1423,
+   "sha256": "66a868e536cc75d9a076098342ce56ed98fd19eb38a85087ffe9e91484f71e01",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/toxtricity-lowkeygmax.png"
   },
   "battle/sprites/front/10229": {
    "path": "battle/sprites/front/10229.png",
@@ -57705,21 +57705,21 @@
   },
   "battle/sprites/front/10288": {
    "path": "battle/sprites/front/10288.png",
-   "bytes": 1181,
-   "sha256": "d73eef7a67ee74f46bd4cd6aff4e081b66afea423ccd77ef6adfd4b5ffa9d76f",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/scolipede.png"
+   "bytes": 8699,
+   "sha256": "9539f80d71acb9b4cad7c77d7aab6464f95168351a8adff52c93606f0db77735",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/scolipede-mega.png"
   },
   "battle/sprites/front/10289": {
    "path": "battle/sprites/front/10289.png",
-   "bytes": 706,
-   "sha256": "d00eaa0d081ab0dcf9c38da6d5d2bcd9e6fa814cfc67a6c0560e83c2a039bd99",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/scrafty.png"
+   "bytes": 8226,
+   "sha256": "c5856cf2e5b525ea23bc4c001646333f839c532e29dc1d1e74fc25dae84de037",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/scrafty-mega.png"
   },
   "battle/sprites/front/10290": {
    "path": "battle/sprites/front/10290.png",
-   "bytes": 1010,
-   "sha256": "638b0dddf32c53dd0b370f5bb7944486c5aa61e3c687732b70dbc0550906ff18",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/eelektross.png"
+   "bytes": 7251,
+   "sha256": "9fef0d6134820c869ac5b7313a8e7632f0d00cbae2851b66928c1bd490367d4b",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/eelektross-mega.png"
   },
   "battle/sprites/front/10291": {
    "path": "battle/sprites/front/10291.png",
@@ -57747,9 +57747,9 @@
   },
   "battle/sprites/front/10295": {
    "path": "battle/sprites/front/10295.png",
-   "bytes": 981,
-   "sha256": "5b9c793eff8e975c14262bd51062c08f84a52374c4df42f9e8d0938aefb5bd71",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/pyroar.png"
+   "bytes": 9728,
+   "sha256": "4b0642d7d790dc74c8aa288f96405b98fbe4ffc6e91d4e8de9cc18d150b9a3be",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/pyroar-mega.png"
   },
   "battle/sprites/front/10296": {
    "path": "battle/sprites/front/10296.png",
@@ -57759,21 +57759,21 @@
   },
   "battle/sprites/front/10297": {
    "path": "battle/sprites/front/10297.png",
-   "bytes": 1022,
-   "sha256": "c7b821693a6b226b4a2b8c5e2533dae468e2dda0a21996a351e925fb6db00e4f",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/malamar.png"
+   "bytes": 7222,
+   "sha256": "4e33db0623e767e6758b3d66d0df28a0448ca3235abec9a5885c0ed69deac9b6",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/malamar-mega.png"
   },
   "battle/sprites/front/10298": {
    "path": "battle/sprites/front/10298.png",
-   "bytes": 1318,
-   "sha256": "07e2b798da6337f55d93cc11e8ee0f1ef2edc13d18ad0df444239d4279cab492",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/barbaracle.png"
+   "bytes": 10161,
+   "sha256": "e7458816833cbd9cc759d5cb97f22066b5862e9ffb3dfc5f2b0658519ec1004c",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/barbaracle-mega.png"
   },
   "battle/sprites/front/10299": {
    "path": "battle/sprites/front/10299.png",
-   "bytes": 987,
-   "sha256": "45bd23a962a573e038338c11be9db9d85e2735403003ad2929ce9e030ea64540",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/dragalge.png"
+   "bytes": 9821,
+   "sha256": "745967c40c594e91357575350530764c1ab9d2f216deed996f1de08e633acdd9",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/dragalge-mega.png"
   },
   "battle/sprites/front/103": {
    "path": "battle/sprites/front/103.png",
@@ -57789,9 +57789,9 @@
   },
   "battle/sprites/front/10301": {
    "path": "battle/sprites/front/10301.png",
-   "bytes": 1152,
-   "sha256": "96d1bb6a8dece8f34eddc6c1e592b63d19e7a7b44873e43542d5709b88a2d43f",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/zygarde.png"
+   "bytes": 10078,
+   "sha256": "a2d778ce2a9194c8d1de2bad60b8d49299edf18214cb5003c97d175693eb3a0e",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/zygarde-mega.png"
   },
   "battle/sprites/front/10302": {
    "path": "battle/sprites/front/10302.png",
@@ -57801,21 +57801,21 @@
   },
   "battle/sprites/front/10303": {
    "path": "battle/sprites/front/10303.png",
-   "bytes": 897,
-   "sha256": "ed59b3ad6dd0fa756ae2e6fa5f9af7f6b4119be9ab9f2b5f84491c7525de1425",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/falinks.png"
+   "bytes": 7885,
+   "sha256": "23b05d45989797b17c1f7d9fa4a52e349b21c0740966aa9b757cf55baaf6d071",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/falinks-mega.png"
   },
   "battle/sprites/front/10304": {
    "path": "battle/sprites/front/10304.png",
-   "bytes": 814,
-   "sha256": "3a5ab73e2d0b6e3e4ffecf39024d94505eb567ef27989a45f852fdeef04d8ec2",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/raichu.png"
+   "bytes": 8450,
+   "sha256": "e86276fa1386acd58ac629ab9de0424a28c38e1647d0f7702f0f31ad2c84c6eb",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/raichu-megax.png"
   },
   "battle/sprites/front/10305": {
    "path": "battle/sprites/front/10305.png",
-   "bytes": 814,
-   "sha256": "3a5ab73e2d0b6e3e4ffecf39024d94505eb567ef27989a45f852fdeef04d8ec2",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/raichu.png"
+   "bytes": 8477,
+   "sha256": "777d1b04085b3d776c91820a92c69d2faeadb6f45678347aca1ae1592466ab68",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/raichu-megay.png"
   },
   "battle/sprites/front/10306": {
    "path": "battle/sprites/front/10306.png",
@@ -57831,9 +57831,9 @@
   },
   "battle/sprites/front/10308": {
    "path": "battle/sprites/front/10308.png",
-   "bytes": 844,
-   "sha256": "2c7c30aaf625cca016350ef5cb65ca3a6e03f551e05fbb8f1742f247e4c52062",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/staraptor.png"
+   "bytes": 11037,
+   "sha256": "0728d9f64c8d0b4973edc1e20aa2a0186ba7ffe6487a8ad3e07734a497fbf394",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/staraptor-mega.png"
   },
   "battle/sprites/front/10309": {
    "path": "battle/sprites/front/10309.png",
@@ -57849,15 +57849,15 @@
   },
   "battle/sprites/front/10311": {
    "path": "battle/sprites/front/10311.png",
-   "bytes": 1027,
-   "sha256": "9026ffd66b89c52e5988860c05c7f68279c6d3034b97fb1437ec34ba70cf0ed0",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/heatran.png"
+   "bytes": 10953,
+   "sha256": "885f75af07422b78859bdbfe89a3bc7231f9c00496b385f3f1ef6bca90a7932f",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/heatran-mega.png"
   },
   "battle/sprites/front/10312": {
    "path": "battle/sprites/front/10312.png",
-   "bytes": 818,
-   "sha256": "c39530d5727b0f596af5ecd244010407c7d984970d282fbabdbea4b91aed6cac",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/darkrai.png"
+   "bytes": 4168,
+   "sha256": "b2174583d5cbc7cc9de8fb98d06852de1b846d6de960c55f8b36fab4d0291261",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/darkrai-mega.png"
   },
   "battle/sprites/front/10313": {
    "path": "battle/sprites/front/10313.png",
@@ -57885,21 +57885,21 @@
   },
   "battle/sprites/front/10317": {
    "path": "battle/sprites/front/10317.png",
-   "bytes": 768,
-   "sha256": "78212574c86ff5e242467288d1c7141268031758b302656b36e13e2db3c82c5f",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/magearna.png"
+   "bytes": 10117,
+   "sha256": "f80025c44aadd0107b443465794fe5a7f8436927dccae4b3d87d611265f3c977",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/magearna-mega.png"
   },
   "battle/sprites/front/10318": {
    "path": "battle/sprites/front/10318.png",
-   "bytes": 768,
-   "sha256": "78212574c86ff5e242467288d1c7141268031758b302656b36e13e2db3c82c5f",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/magearna.png"
+   "bytes": 10316,
+   "sha256": "beccb2cb9b0345dd5f7530b301d08cfa882aec93c3a6ba9bd881440b8d89d930",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/magearna-originalmega.png"
   },
   "battle/sprites/front/10319": {
    "path": "battle/sprites/front/10319.png",
-   "bytes": 1035,
-   "sha256": "24b8ad6fb92108370c3dcaa35b71381f39e5325037cdf8cb1afa755c14941b52",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/zeraora.png"
+   "bytes": 9091,
+   "sha256": "9097568ec28bb2fe9b2b32f37505eb38cfbe278f13f745b7ce157eb3dc289f52",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/zeraora-mega.png"
   },
   "battle/sprites/front/10320": {
    "path": "battle/sprites/front/10320.png",
@@ -57915,21 +57915,21 @@
   },
   "battle/sprites/front/10322": {
    "path": "battle/sprites/front/10322.png",
-   "bytes": 411,
-   "sha256": "a368e38bb4ac77016ca81f51ccd7826f27c7f98fc9567993a5e0992e85f21810",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/tatsugiri.png"
+   "bytes": 9931,
+   "sha256": "657e49fc3bb7234f28b7ad9c666681eb4e9bb91c45935482c4aaaa8734cb61a5",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/tatsugiri-curlymega.png"
   },
   "battle/sprites/front/10323": {
    "path": "battle/sprites/front/10323.png",
-   "bytes": 411,
-   "sha256": "a368e38bb4ac77016ca81f51ccd7826f27c7f98fc9567993a5e0992e85f21810",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/tatsugiri.png"
+   "bytes": 9932,
+   "sha256": "547714a750a9277bfe042242eec03d01357acada658af8240929340de0d61206",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/tatsugiri-droopymega.png"
   },
   "battle/sprites/front/10324": {
    "path": "battle/sprites/front/10324.png",
-   "bytes": 411,
-   "sha256": "a368e38bb4ac77016ca81f51ccd7826f27c7f98fc9567993a5e0992e85f21810",
-   "source": "https://play.pokemonshowdown.com/sprites/gen5/tatsugiri.png"
+   "bytes": 9934,
+   "sha256": "d94f101089ba24632b7e87e1aa19dce528cb8b5b63438739b0f4a394bf221bd8",
+   "source": "https://play.pokemonshowdown.com/sprites/gen5/tatsugiri-stretchymega.png"
   },
   "battle/sprites/front/10325": {
    "path": "battle/sprites/front/10325.png",

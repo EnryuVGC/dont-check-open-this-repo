@@ -9,8 +9,9 @@ version. Every bot Pokédex entry gets four files, keyed by its Pokédex id:
 
 The sprite name comes from Showdown's own data (`spriteid`), found through the
 `showdown` field of the bot's pokedex.json. When Showdown has no sprite for a
-form, its base species' sprite is used. Files that already exist aren't
-downloaded again, so re-running only fetches what is missing.
+form, its base species' sprite is used. Re-running fetches what is missing, and
+checks again for the forms that have their base species' sprite: Showdown may
+have added theirs since.
 
 Usage: python3 tools/battle_sprites.py <pokemon-showdown checkout> <bot pokedex.json>
 """
@@ -70,18 +71,15 @@ def fetch(url: str, method: str = "GET") -> bytes | None:
     raise RuntimeError(f"giving up on {url}")
 
 
-def download(job: tuple[str, str, list[str]]) -> tuple[str, str | None]:
-    """Fetches the first of the candidate sprite ids that exists; returns (path, source)."""
+def download(job: tuple[str, str, list[str]], recorded: dict[str, str]) -> tuple[str, str | None]:
+    """Fetches the first of the candidate sprite ids that exists; returns (path, source).
+    `recorded` is where each file came from, by key."""
     kind, dex_id, candidates = job
     rel = f"battle/sprites/{kind}/{dex_id}.png"
     dest = os.path.join(ROOT, rel)
-    if os.path.exists(dest):
-        # Already downloaded: find which candidate it came from.
-        for sprite in candidates[:-1]:
-            url = f"{BASE}/{KINDS[kind]}/{sprite}.png"
-            if fetch(url, "HEAD") is not None:
-                return rel, url
-        return rel, f"{BASE}/{KINDS[kind]}/{candidates[-1]}.png"
+    wanted = f"{BASE}/{KINDS[kind]}/{candidates[0]}.png"
+    if os.path.exists(dest) and recorded.get(os.path.splitext(rel)[0]) == wanted:
+        return rel, wanted
     for sprite in candidates:
         url = f"{BASE}/{KINDS[kind]}/{sprite}.png"
         data = fetch(url)
@@ -114,9 +112,11 @@ def main() -> int:
         candidates = [sprite] if sprite == base else [sprite, base]
         jobs += [(kind, dex_id, candidates) for kind in KINDS]
 
+    with open(os.path.join(ROOT, "manifest.json"), encoding="utf-8") as f:
+        recorded = {key: entry["source"] for key, entry in json.load(f)["images"].items()}
     sources, missing = {}, []
     with ThreadPoolExecutor(WORKERS) as pool:
-        for rel, source in pool.map(download, jobs):
+        for rel, source in pool.map(lambda job: download(job, recorded), jobs):
             if source is None:
                 missing.append(rel)
             else:
